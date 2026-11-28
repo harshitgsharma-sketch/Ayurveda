@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ayurveda Daily</title>
+  <meta name="description" content="A daily Ayurveda companion: find your type, follow the rhythm of the day and seasons, and learn the guide one card at a time.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="#/"><span aria-hidden="true">🌿</span> Ayurveda Daily</a>
+    <nav class="nav" aria-label="Main">
+      <a data-nav="today" href="#/"><span class="nav-icon" aria-hidden="true">◐</span><span>Today</span></a>
+      <a data-nav="quiz" href="#/quiz"><span class="nav-icon" aria-hidden="true">✦</span><span>My type</span></a>
+      <a data-nav="learn" href="#/learn"><span class="nav-icon" aria-hidden="true">❖</span><span>Learn</span></a>
+      <a data-nav="evidence" href="#/evidence"><span class="nav-icon" aria-hidden="true">◎</span><span>Evidence</span></a>
+    </nav>
+    <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme">☾</button>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <footer class="footer">
+    <p>Educational, not medical advice. Check with a doctor before starting herbs or cleanses. Your quiz answers and checklist stay in this browser.</p>
+  </footer>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
