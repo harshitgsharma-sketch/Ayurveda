@@ -18,6 +18,10 @@ Adapted from the Politics / Automobiles / Time-Cycles skill of the same name. Th
 - Count **calls to action** (paid workshops, challenges, own products such as enema kits): they matter for the bias check.
 - Every `navigate` reloads the page, so paste the extractor into each `javascript_tool` call (4 videos per `browser_batch`).
 - Check the channel (handle, subscribers, video count) in the header before reading.
+- **Many big Indian channels turn captions off** (Swami Ramdev, MishraVeda, Vidya Sagar, Rajiv Dixit's older uploads). Expect 30–50% of videos to return NO TRANSCRIPT; try newer uploads, and fall back to titles for those channels. Say how many were readable.
+- Shorts run up to 3 minutes, so the inventory flags anything under 3:01 as a Short; `/shorts/` in the URL after navigating also gives it away.
+- To keep calls small, store the extractor once with `localStorage.__x = \`(async()=>{...})()\`` and call `await eval(localStorage.__x)` after each `navigate` (same origin, survives reloads).
+- Auto-captions in Telugu/Tamil sometimes come out as garbled Hindi; skip those and say so.
 
 ## 1. Inventory
 
@@ -40,6 +44,10 @@ Before writing, read `README.md`, `03-food-and-digestion.md`, `07-safety-and-evi
 - `knowledge/README.md`: the channels-studied row.
 - Don't edit the guide chapters themselves; list proposed guide changes in the channel file and let the user decide.
 
-## 5. Deliver
+## 5. Several channels at once
+
+For "the top N creators": find candidates with YouTube's channel search (`/results?search_query=<q>&sp=EgIQAg%253D%253D`, parse `channelRenderer` for subscriber counts), keep channels whose main subject is Ayurveda, rank by subscribers, run the inventories in parallel in the background, read about 5 videos per channel (top-viewed, a disease-cure video, a theory or routine video), and write `knowledge/comparison.md` with a table across channels.
+
+## 6. Deliver
 
 Summarise in chat (framework, what's useful, what's risky, how it compares with the guide) and commit locally. Don't push unless asked.

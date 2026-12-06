@@ -5,7 +5,7 @@ Usage: python3 -I inventory.py <handle> <queries.txt> <out.csv> [raw_dir]
 
 For each query line it fetches https://www.youtube.com/@<handle>/search?query=<q>, parses ytInitialData and
 collects videoRenderer entries (id, title, age, views, length). Videos found by several queries keep all of them in
-the `queries` column. Shorts are flagged (length under 2:00). Age is "N units ago"; approx_date converts it.
+the `queries` column. Shorts are flagged (length up to 3:00; YouTube Shorts can run 3 minutes). Age is "N units ago"; approx_date converts it.
 """
 import csv, datetime as dt, json, re, sys, time, urllib.parse, urllib.request
 
@@ -103,7 +103,7 @@ def main():
         for v in sorted(allv.values(), key=lambda v: -(views_int(v["views"]) or 0)):
             s = secs(v["length"])
             w.writerow([v["id"], approx_date(v["age"], today), v["age"], views_int(v["views"]), v["length"], s,
-                        int(0 < s < 120), v["title"], "; ".join(v["queries"])])
+                        int(0 < s < 181), v["title"], "; ".join(v["queries"])])
     print(len(allv), "videos ->", out_csv, file=sys.stderr)
 
 
