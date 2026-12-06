@@ -51,7 +51,7 @@ Studied 2026-12-06. The 10 largest channels whose main subject is Ayurveda, foun
 - **The worst risks are specific.** Look for advice to (1) stop or replace prescribed medicine (diabetes, BP, thyroid), (2) self-dose a potent herb (sarpagandha, ashwagandha in pregnancy, shilajit), (3) do something physically harmful (sun gazing, eating lime, daily enemas), or (4) treat cancer or kidney disease at home.
 - **Captions off hides the content:** Ramdev, MishraVeda and Vidya Sagar block most transcripts, so their claims can't be checked beyond the titles.
 
-## Proposed additions to the guide (not yet made)
+## Additions made to the guide (December 2026)
 
 1. [07 §D practice safety](../07-safety-and-evidence.md): never gaze at the sun; never eat *chuna* (edible lime) as a supplement; Kapalbhati exclusions (pregnancy, hernia, uncontrolled BP, epilepsy, heart disease); daily enemas aren't Ayurvedic *basti*.
 2. [07 §C interactions](../07-safety-and-evidence.md): add **sarpagandha (Rauvolfia)** (BP drugs, depression) and **cassia cinnamon** (coumarin, liver) to the table.

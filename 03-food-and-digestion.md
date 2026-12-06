@@ -120,6 +120,23 @@ A practical "Ayurvedic plate" for lunch, the main meal:
 
 Dinner: same idea but **smaller and lighter**. Soup, kitchari, or vegetables with a little grain.
 
+**Getting enough protein as a vegetarian.** Aim for a protein food at every meal, not only dal at lunch. Rough amounts per serving:
+
+| Food | Serving | Protein (approx.) |
+|------|---------|-------------------|
+| Cooked dal, chana or rajma | 1 cup | 12–15 g |
+| Paneer or tofu | 100 g | 15–18 g (paneer), 8–15 g (tofu) |
+| Curd or Greek yogurt | 1 cup | 8–20 g |
+| Milk | 1 glass | 8 g |
+| Roasted peanuts | 30 g (a handful) | 7–8 g |
+| Sattu (roasted gram flour) | 2 tbsp in water | 6–7 g |
+| Sprouted moong or horse gram | 1 cup | 7–10 g |
+| Green peas, cooked | 1 cup | 8 g |
+
+Heavier protein foods (rajma, chana, paneer) suit lunch, when Agni is strongest. Soak, sprout or spice legumes with hing, cumin and ginger so they digest well.
+
+**Rice if you have diabetes.** The classical texts favour **old (aged) rice**, which they call lighter than new rice, and many practitioners also wash it well and drain the excess water. Combine it with dal and vegetables and keep the portion to about ¼ of the plate. Two cautions: thin rice gruel (*peya / manda*) is easy to digest but raises blood sugar *faster* than whole cooked rice, so keep it for illness or recovery days; and check your own response with a glucometer rather than trusting any method blindly.
+
 ## 3.8 Fasting the Ayurvedic way (Laṅghana)
 
 Ayurveda supports **lightening**, but not harsh starvation for everyone:

@@ -56,7 +56,7 @@ Ayurveda works by **rhythm and accumulation**. Don't try to change everything at
 | Problem | Likely dosha | Try for 2–4 weeks |
 |---------|-------------|--------------------|
 | Bloating, gas | Vata | Warm cooked meals at regular times; CCF tea; ajwain or fennel after meals; hing in legumes; less raw food and fewer cold drinks |
-| Constipation | Vata | Warm water on waking; 1–2 tsp ghee in warm milk or water at night; stewed apple or prunes; soaked raisins; regular toilet time; walking. Triphala short-term only if needed |
+| Constipation | Vata | Warm water on waking; 1–2 tsp ghee in warm milk or water at night; stewed apple or prunes; soaked raisins; regular toilet time; a small footstool under your feet on a Western toilet (knees above hips, a squat-like position); walking. Triphala short-term only if needed |
 | Acidity, heartburn | Pitta | Don't skip meals; reduce chilli, coffee, alcohol, sour and fried food; CCF tea; coconut water; fennel; small dinner early. See a doctor if persistent |
 | Loose stools (chronic) | Pitta/Vata | Rice, mung, buttermilk with cumin, nutmeg; avoid spicy, raw and cold food. See a doctor if >2 weeks or there is blood |
 | Sluggish after meals, weight gain | Kapha | Smaller lunch and dinner; no snacking; ginger before meals; walk after eating; morning exercise; reduce dairy and sweets |

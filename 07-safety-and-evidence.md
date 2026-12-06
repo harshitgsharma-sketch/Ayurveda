@@ -62,11 +62,16 @@ Ratings: 🟢 good or consistent support · 🟡 some support, limited or mixed 
 | Guggulu | Thyroid medication, statins, blood thinners |
 | Licorice (*yaṣṭimadhu*) | Raises blood pressure, lowers potassium; interacts with diuretics, BP medication, digoxin |
 | Triphala, senna-containing products | Laxative effects; electrolyte issues with prolonged use |
+| Sarpagandha (*Rauvolfia serpentina*) | The source of the drug reserpine. Adds to BP medication (BP can fall too low), can cause or worsen depression, and interacts with antidepressants. **Never self-dose it for blood pressure**; only under a doctor who knows your other medicines |
+| Cinnamon (cassia, the common supermarket kind) | Contains coumarin, which can harm the liver at supplement doses and adds to blood thinners. A pinch in food is fine; daily teaspoons "for diabetes" are not. Ceylon cinnamon has far less coumarin |
 
 **Always tell your doctor and pharmacist which herbs you take.**
 
 ### D. Practice-specific safety
-- **Forceful breathing** (*Kapālabhāti*, *Bhastrikā*, breath retention): avoid in pregnancy, hypertension, heart disease, epilepsy, glaucoma, hernia, and after recent surgery.
+- **Forceful breathing** (*Kapālabhāti*, *Bhastrikā*, breath retention): avoid in pregnancy, hypertension, heart disease, epilepsy, glaucoma, hernia, and after recent surgery. It is not "for everyone", whatever a teacher on TV says; start slowly and stop if you feel dizzy.
+- **Sun gazing:** never look at the sun, at sunrise or any other time. It can burn the retina and permanently damage central vision. Morning daylight on the skin and eyes (without looking at the sun) is the healthy version.
+- **Edible lime (*chūnā*, calcium hydroxide):** do not eat it as a "natural calcium" supplement. It is caustic and can burn the mouth and gut. Get calcium from food (dairy, ragi, sesame, greens) or a tested supplement your doctor recommends.
+- **Enemas:** a daily home water or coffee enema is not Ayurvedic *basti*. Classical *basti* is a measured medicated oil or decoction given in a supervised course. Frequent home enemas can upset electrolytes and the gut's own rhythm.
 - **Fasting and cleanses:** not for pregnancy, diabetes on medication, eating disorders, underweight, frailty, or adolescents.
 - **Nasya / ear oil:** not with a perforated eardrum, ear infection or acute sinusitis.
 - **Pañcakarma:** only at a reputable centre with a qualified physician and medical screening.
@@ -92,6 +97,15 @@ Ratings: 🟢 good or consistent support · 🟡 some support, limited or mixed 
 - Elsewhere, Ayurvedic practitioners are often unregulated. Ask about their training, whether they coordinate with your doctor, and how they test product quality.
 - **Good signs:** they emphasise diet and lifestyle first, are open to modern diagnosis, use tested products, and don't promise cures.
 - **Red flags:** claims to cure cancer, diabetes or autoimmune disease; advice to stop medication; selling large quantities of their own unlabelled preparations.
+
+### Watching Ayurveda on YouTube
+
+Most popular Ayurveda channels mix good routine advice with cure promises (see the [channel study](knowledge/comparison.md)). Before acting on a video, ask four questions:
+
+1. **Is the speaker selling it?** A remedy that links to their own shop needs extra scepticism.
+2. **Does it promise a cure?** "Cured from the root", "in 7 days", "never take medicine again" are titles written for clicks. Diabetes, BP, thyroid disease and cancer are managed, not cured by a home remedy.
+3. **Does it tell you to stop or cut medication?** If yes, don't, unless your own doctor agrees (see 7.3 above).
+4. **Does it give a dose, a duration and who should avoid it?** Good teachers do. "Nothing in Ayurveda has side effects" is a red flag on its own.
 
 ---
 
