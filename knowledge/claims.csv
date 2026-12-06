@@ -1,0 +1,19 @@
+date,channel,video_id,claim,category,guide_view,evidence,risk,notes
+2018-12-06,SatvicMovement,xO5FBjz474g,One plant-based living-food diet can cure every disease,cure,goes-further,none,medium,07 §7.4 red flag
+2019-04-23,SatvicMovement,bu1AOCnfto4,All disease is waste stuck in the body; no disease survives in a clean body,theory,goes-further,none,medium,Literal version of Ama
+2019-05-23,SatvicMovement,b-n5H-jpSLc,Eat raw before cooked; whole coconut not coconut oil; dates/jaggery not sugar,diet,contradicts,none,low,Guide: warm cooked food + some ghee/oil (Ch.3 rule 8)
+2019-06-24,SatvicMovement,pqK-OMChLFU,Gaze at the sun 15–20 min daily at sunrise; no UV then; improves eyesight,practice,contradicts,red,high,Solar retinopathy risk
+2019-06-24,SatvicMovement,pqK-OMChLFU,30 min morning sunbath daily,practice,agrees,yellow,low,Vitamin D and circadian; watch sunburn
+2020-10-22,SatvicMovement,QN2arSLKqS8,Reverse diabetes in 21 days with 5-step plan,cure,goes-further,yellow,high,T2D remission possible with weight loss; T1D not; hypoglycaemia if meds unchanged
+2020-12-09,SatvicMovement,BdHLpCv006E,Eliminate high blood pressure in 21 days,cure,goes-further,yellow,medium,Diet/weight/salt lower BP; don't stop meds unmonitored
+2020-12-25,SatvicMovement,8a5N-aoocjA,Reverse thyroid issues in 3 months,cure,goes-further,none,medium,Hashimoto's not reversed by diet
+2021-01-15,SatvicMovement,wD7R9BWZIw4,Eliminate PCOD in 3 months,cure,goes-further,yellow,medium,Weight loss improves PCOS symptoms; not a cure
+2021-08-13,SatvicMovement,zKEz9a9RCZ8,16-hour daily fast suits everyone; digestion uses 70% of energy,practice,goes-further,yellow,medium,Guide: Langhana with exclusions; 70% figure unsupported
+2021-08-22,SatvicMovement,cYQHp-MIJdk,Regular home enemas for healthy and sick alike,practice,contradicts,red,medium,Classical basti is supervised therapy
+2021-11-05,SatvicMovement,HaUrqiBSjYM,Tea and coffee leach calcium and cause osteoporosis,food,goes-further,red,low,Overstated
+2025-06-20,SatvicMovement,pGxxoV019CM,Finish dinner by 7 pm; digestion follows the sun,routine,agrees,yellow,low,Ch.2 / Ch.3 rule 12
+2025-07-04,SatvicMovement,NPmX5gF0JWU,Footstool squat posture eases constipation,practice,new,yellow,low,Propose for Ch.8.3
+2025-08-01,SatvicMovement,r2Al7rG4aag,Vata types need warm oily heavy food; avoid long fasts,dosha,agrees,none,low,Matches Ch.3.3; reverses channel's older raw-first rule
+2025-10-17,SatvicMovement,TqR6uaWvmm0,Dairy is mucus-forming and causes acne; most people lactose intolerant,food,contradicts,yellow,low,Acne link and lactose intolerance real; mucus claim not
+2026-04-10,SatvicMovement,FDEgZzJlY7s,Plant foods can meet even 120 g/day protein needs,nutrition,new,green,low,Propose plate table
+2026-11-27,SatvicMovement,YlNxoxZ0z58,Melamine plates leach with hot food; use steel or glass,household,new,yellow,low,
