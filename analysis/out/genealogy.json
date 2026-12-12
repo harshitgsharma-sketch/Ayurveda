@@ -1,0 +1,1851 @@
+{
+ "n_pairs": 371,
+ "n_pair_videos": 708,
+ "gini_views": 0.7641422429809577,
+ "concentration": {
+  "top10": {
+   "videos": 0.04943502824858757,
+   "views": 0.39570010837135194
+  },
+  "top20": {
+   "videos": 0.08757062146892655,
+   "views": 0.5155090894875568
+  },
+  "top50": {
+   "videos": 0.23022598870056496,
+   "views": 0.7050861985374562
+  }
+ },
+ "canon_5plus_channels": [
+  {
+   "remedy": "milk",
+   "condition": "bones",
+   "videos": 5,
+   "channels": 5,
+   "views": 10088374,
+   "cure_share": 0.0,
+   "first_year": 2023,
+   "first_channels": [
+    "AyurvedaforEveryoneOfficial",
+    "DrRobinSharma"
+   ],
+   "spread": [
+    [
+     "AyurvedaforEveryoneOfficial",
+     2023
+    ],
+    [
+     "DrRobinSharma",
+     2023
+    ],
+    [
+     "RajivdixitjiOfficial",
+     2024
+    ],
+    [
+     "DrMuraliManoharChirumamilla",
+     2026
+    ],
+    [
+     "goyalsahabkenuskhe",
+     2026
+    ]
+   ],
+   "top_video": "zrlI4Jqy_p0"
+  },
+  {
+   "remedy": "arjuna",
+   "condition": "heart",
+   "videos": 10,
+   "channels": 5,
+   "views": 8934957,
+   "cure_share": 0.0,
+   "first_year": 2018,
+   "first_channels": [
+    "NityanandamAyurveda",
+    "RajivdixitjiOfficial"
+   ],
+   "spread": [
+    [
+     "NityanandamAyurveda",
+     2018
+    ],
+    [
+     "RajivdixitjiOfficial",
+     2018
+    ],
+    [
+     "AyurvedaforEveryoneOfficial",
+     2023
+    ],
+    [
+     "DrMuraliManoharChirumamilla",
+     2025
+    ],
+    [
+     "goyalsahabkenuskhe",
+     2026
+    ]
+   ],
+   "top_video": "H1YYuVRMnzs"
+  },
+  {
+   "remedy": "neem",
+   "condition": "skin",
+   "videos": 8,
+   "channels": 5,
+   "views": 1566665,
+   "cure_share": 0.125,
+   "first_year": 2020,
+   "first_channels": [
+    "DrMuraliManoharChirumamilla",
+    "Mishraveda"
+   ],
+   "spread": [
+    [
+     "DrMuraliManoharChirumamilla",
+     2020
+    ],
+    [
+     "Mishraveda",
+     2020
+    ],
+    [
+     "DrRobinSharma",
+     2023
+    ],
+    [
+     "SwamiRamdevOfficial",
+     2023
+    ],
+    [
+     "RajivdixitjiOfficial",
+     2026
+    ]
+   ],
+   "top_video": "JE-zfNsG-xU"
+  },
+  {
+   "remedy": "honey",
+   "condition": "respiratory",
+   "videos": 12,
+   "channels": 5,
+   "views": 1237817,
+   "cure_share": 0.3333333333333333,
+   "first_year": 2021,
+   "first_channels": [
+    "DrMuraliManoharChirumamilla"
+   ],
+   "spread": [
+    [
+     "DrMuraliManoharChirumamilla",
+     2021
+    ],
+    [
+     "Mishraveda",
+     2022
+    ],
+    [
+     "DrRobinSharma",
+     2023
+    ],
+    [
+     "RajivdixitjiOfficial",
+     2023
+    ],
+    [
+     "goyalsahabkenuskhe",
+     2026
+    ]
+   ],
+   "top_video": "ugBaUWDi6N8"
+  },
+  {
+   "remedy": "ajwain",
+   "condition": "acidity",
+   "videos": 9,
+   "channels": 5,
+   "views": 1125882,
+   "cure_share": 0.0,
+   "first_year": 2019,
+   "first_channels": [
+    "DrMuraliManoharChirumamilla"
+   ],
+   "spread": [
+    [
+     "DrMuraliManoharChirumamilla",
+     2019
+    ],
+    [
+     "Mishraveda",
+     2021
+    ],
+    [
+     "DrRobinSharma",
+     2023
+    ],
+    [
+     "RajivdixitjiOfficial",
+     2024
+    ],
+    [
+     "AyurvedaforEveryoneOfficial",
+     2025
+    ]
+   ],
+   "top_video": "wrNuDyQ1OWQ"
+  },
+  {
+   "remedy": "ghee",
+   "condition": "mental",
+   "videos": 10,
+   "channels": 5,
+   "views": 644430,
+   "cure_share": 0.0,
+   "first_year": 2017,
+   "first_channels": [
+    "RajivdixitjiOfficial"
+   ],
+   "spread": [
+    [
+     "RajivdixitjiOfficial",
+     2017
+    ],
+    [
+     "DrMuraliManoharChirumamilla",
+     2019
+    ],
+    [
+     "DrRobinSharma",
+     2023
+    ],
+    [
+     "SwamiRamdevOfficial",
+     2025
+    ],
+    [
+     "goyalsahabkenuskhe",
+     2026
+    ]
+   ],
+   "top_video": "AiHfxB-EJAQ"
+  }
+ ],
+ "pairs_3plus_channels": 32,
+ "pairs_1_channel": 263,
+ "lead_lag": {
+  "AyurvedaforEveryoneOfficial": {
+   "pairs": 17,
+   "mean_rank": 0.4803921568627451
+  },
+  "DrRobinSharma": {
+   "pairs": 20,
+   "mean_rank": 0.4583333333333333
+  },
+  "RajivdixitjiOfficial": {
+   "pairs": 14,
+   "mean_rank": 0.49404761904761907
+  },
+  "DrMuraliManoharChirumamilla": {
+   "pairs": 25,
+   "mean_rank": 0.49666666666666665
+  },
+  "goyalsahabkenuskhe": {
+   "pairs": 11,
+   "mean_rank": 1.0
+  },
+  "NityanandamAyurveda": {
+   "pairs": 9,
+   "mean_rank": 0.16666666666666666
+  },
+  "Mishraveda": {
+   "pairs": 10,
+   "mean_rank": 0.30833333333333335
+  },
+  "SwamiRamdevOfficial": {
+   "pairs": 6,
+   "mean_rank": 0.6527777777777778
+  },
+  "SatvicMovement": {
+   "pairs": 2,
+   "mean_rank": 0.75
+  },
+  "Sanyasi_Ayurveda": {
+   "pairs": 2,
+   "mean_rank": 1.0
+  }
+ },
+ "channel_similarity": {
+  "AyurvedaforEveryoneOfficial|DrMuraliManoharChirumamilla": 0.11607142857142858,
+  "AyurvedaforEveryoneOfficial|DrRobinSharma": 0.08522727272727272,
+  "AyurvedaforEveryoneOfficial|Mishraveda": 0.07476635514018691,
+  "AyurvedaforEveryoneOfficial|NityanandamAyurveda": 0.06422018348623854,
+  "AyurvedaforEveryoneOfficial|RajivdixitjiOfficial": 0.043478260869565216,
+  "AyurvedaforEveryoneOfficial|Sanyasi_Ayurveda": 0.012048192771084338,
+  "AyurvedaforEveryoneOfficial|SatvicMovement": 0.01282051282051282,
+  "AyurvedaforEveryoneOfficial|SwamiRamdevOfficial": 0.02197802197802198,
+  "AyurvedaforEveryoneOfficial|goyalsahabkenuskhe": 0.042105263157894736,
+  "DrMuraliManoharChirumamilla|DrRobinSharma": 0.15725806451612903,
+  "DrMuraliManoharChirumamilla|Mishraveda": 0.04455445544554455,
+  "DrMuraliManoharChirumamilla|NityanandamAyurveda": 0.03414634146341464,
+  "DrMuraliManoharChirumamilla|RajivdixitjiOfficial": 0.08542713567839195,
+  "DrMuraliManoharChirumamilla|Sanyasi_Ayurveda": 0.00558659217877095,
+  "DrMuraliManoharChirumamilla|SatvicMovement": 0.011560693641618497,
+  "DrMuraliManoharChirumamilla|SwamiRamdevOfficial": 0.04419889502762431,
+  "DrMuraliManoharChirumamilla|goyalsahabkenuskhe": 0.059782608695652176,
+  "DrRobinSharma|Mishraveda": 0.05555555555555555,
+  "DrRobinSharma|NityanandamAyurveda": 0.033783783783783786,
+  "DrRobinSharma|RajivdixitjiOfficial": 0.06802721088435375,
+  "DrRobinSharma|Sanyasi_Ayurveda": 0.025423728813559324,
+  "DrRobinSharma|SatvicMovement": 0.008695652173913044,
+  "DrRobinSharma|SwamiRamdevOfficial": 0.04,
+  "DrRobinSharma|goyalsahabkenuskhe": 0.07086614173228346,
+  "Mishraveda|NityanandamAyurveda": 0.06944444444444445,
+  "Mishraveda|RajivdixitjiOfficial": 0.06578947368421052,
+  "Mishraveda|Sanyasi_Ayurveda": 0.0,
+  "Mishraveda|SatvicMovement": 0.0,
+  "Mishraveda|SwamiRamdevOfficial": 0.018867924528301886,
+  "Mishraveda|goyalsahabkenuskhe": 0.05263157894736842,
+  "NityanandamAyurveda|RajivdixitjiOfficial": 0.0379746835443038,
+  "NityanandamAyurveda|Sanyasi_Ayurveda": 0.0,
+  "NityanandamAyurveda|SatvicMovement": 0.0,
+  "NityanandamAyurveda|SwamiRamdevOfficial": 0.0,
+  "NityanandamAyurveda|goyalsahabkenuskhe": 0.03389830508474576,
+  "RajivdixitjiOfficial|Sanyasi_Ayurveda": 0.02040816326530612,
+  "RajivdixitjiOfficial|SatvicMovement": 0.022727272727272728,
+  "RajivdixitjiOfficial|SwamiRamdevOfficial": 0.05357142857142857,
+  "RajivdixitjiOfficial|goyalsahabkenuskhe": 0.1016949152542373,
+  "Sanyasi_Ayurveda|SatvicMovement": 0.0,
+  "Sanyasi_Ayurveda|SwamiRamdevOfficial": 0.045454545454545456,
+  "Sanyasi_Ayurveda|goyalsahabkenuskhe": 0.0,
+  "SatvicMovement|SwamiRamdevOfficial": 0.058823529411764705,
+  "SatvicMovement|goyalsahabkenuskhe": 0.0,
+  "SwamiRamdevOfficial|goyalsahabkenuskhe": 0.05555555555555555
+ },
+ "remedy_breadth": [
+  [
+   "milk",
+   16,
+   15917733
+  ],
+  [
+   "curd",
+   15,
+   11225837
+  ],
+  [
+   "ghee",
+   13,
+   13145809
+  ],
+  [
+   "ashwagandha",
+   13,
+   2918536
+  ],
+  [
+   "jaggery",
+   13,
+   5727767
+  ],
+  [
+   "honey",
+   12,
+   3139751
+  ],
+  [
+   "amla",
+   12,
+   6668208
+  ],
+  [
+   "fenugreek",
+   12,
+   6539708
+  ],
+  [
+   "turmeric",
+   12,
+   1230683
+  ],
+  [
+   "ginger",
+   11,
+   4592653
+  ],
+  [
+   "garlic",
+   10,
+   2965085
+  ],
+  [
+   "cumin",
+   10,
+   4010816
+  ],
+  [
+   "onion",
+   10,
+   1840586
+  ],
+  [
+   "triphala",
+   9,
+   3418933
+  ],
+  [
+   "coriander",
+   9,
+   4600089
+  ],
+  [
+   "pomegranate",
+   8,
+   736994
+  ],
+  [
+   "lemon",
+   8,
+   1715351
+  ],
+  [
+   "tulsi",
+   8,
+   410401
+  ],
+  [
+   "dates",
+   8,
+   976119
+  ],
+  [
+   "neem",
+   7,
+   3670871
+  ],
+  [
+   "aloe",
+   7,
+   20363747
+  ],
+  [
+   "fennel",
+   7,
+   1537539
+  ],
+  [
+   "giloy",
+   7,
+   2339956
+  ],
+  [
+   "moringa",
+   7,
+   1453202
+  ],
+  [
+   "hing",
+   7,
+   1091507
+  ],
+  [
+   "cinnamon",
+   7,
+   2428922
+  ],
+  [
+   "haritaki",
+   7,
+   1722118
+  ],
+  [
+   "ajwain",
+   6,
+   2888975
+  ],
+  [
+   "licorice",
+   6,
+   4717276
+  ],
+  [
+   "arjuna",
+   5,
+   15168056
+  ],
+  [
+   "almonds",
+   5,
+   7857970
+  ],
+  [
+   "kalonji",
+   5,
+   3423113
+  ],
+  [
+   "millets",
+   5,
+   1063341
+  ],
+  [
+   "coconut",
+   4,
+   26171612
+  ],
+  [
+   "punarnava",
+   4,
+   3531828
+  ],
+  [
+   "sesame",
+   4,
+   1012864
+  ],
+  [
+   "castor",
+   4,
+   11972607
+  ],
+  [
+   "flaxseed",
+   4,
+   4131979
+  ],
+  [
+   "barley",
+   4,
+   940806
+  ],
+  [
+   "isabgol",
+   4,
+   2803594
+  ],
+  [
+   "clove",
+   4,
+   469974
+  ],
+  [
+   "shatavari",
+   4,
+   862058
+  ],
+  [
+   "jamun",
+   3,
+   391949
+  ],
+  [
+   "black_pepper",
+   3,
+   1810327
+  ],
+  [
+   "raisins",
+   3,
+   2527490
+  ],
+  [
+   "shilajit",
+   3,
+   395937
+  ],
+  [
+   "makhana",
+   3,
+   1472117
+  ],
+  [
+   "banana",
+   3,
+   160901
+  ],
+  [
+   "buttermilk",
+   2,
+   400337
+  ],
+  [
+   "bel",
+   2,
+   127804
+  ],
+  [
+   "saffron",
+   2,
+   131870
+  ],
+  [
+   "bryophyllum",
+   2,
+   11418432
+  ],
+  [
+   "chuna",
+   2,
+   2309859
+  ],
+  [
+   "chyawanprash",
+   2,
+   521060
+  ],
+  [
+   "bitter_gourd",
+   2,
+   116653
+  ],
+  [
+   "gokshura",
+   1,
+   1041817
+  ],
+  [
+   "guava",
+   1,
+   477693
+  ],
+  [
+   "peepal",
+   1,
+   105762
+  ],
+  [
+   "cardamom",
+   1,
+   91207
+  ],
+  [
+   "brahmi",
+   1,
+   28416
+  ],
+  [
+   "sarpagandha",
+   1,
+   5320
+  ]
+ ],
+ "top_pairs": [
+  {
+   "remedy": "coconut",
+   "condition": "hair",
+   "videos": 4,
+   "channels": 4,
+   "views": 19956378,
+   "cure_share": 0.0,
+   "first_year": 2020,
+   "spread": [
+    [
+     "DrMuraliManoharChirumamilla",
+     2020
+    ],
+    [
+     "DrRobinSharma",
+     2023
+    ],
+    [
+     "AyurvedaforEveryoneOfficial",
+     2025
+    ],
+    [
+     "SatvicMovement",
+     2026
+    ]
+   ],
+   "top_video": "KyIbSgMNFYg"
+  },
+  {
+   "remedy": "aloe",
+   "condition": "skin",
+   "videos": 6,
+   "channels": 4,
+   "views": 15570186,
+   "cure_share": 0.16666666666666666,
+   "first_year": 2021,
+   "spread": [
+    [
+     "DrMuraliManoharChirumamilla",
+     2021
+    ],
+    [
+     "SatvicMovement",
+     2022
+    ],
+    [
+     "SwamiRamdevOfficial",
+     2022
+    ],
+    [
+     "RajivdixitjiOfficial",
+     2023
+    ]
+   ],
+   "top_video": "3asqW40ip7g"
+  },
+  {
+   "remedy": "milk",
+   "condition": "bones",
+   "videos": 5,
+   "channels": 5,
+   "views": 10088374,
+   "cure_share": 0.0,
+   "first_year": 2023,
+   "spread": [
+    [
+     "AyurvedaforEveryoneOfficial",
+     2023
+    ],
+    [
+     "DrRobinSharma",
+     2023
+    ],
+    [
+     "RajivdixitjiOfficial",
+     2024
+    ],
+    [
+     "DrMuraliManoharChirumamilla",
+     2026
+    ],
+    [
+     "goyalsahabkenuskhe",
+     2026
+    ]
+   ],
+   "top_video": "zrlI4Jqy_p0"
+  },
+  {
+   "remedy": "arjuna",
+   "condition": "heart",
+   "videos": 10,
+   "channels": 5,
+   "views": 8934957,
+   "cure_share": 0.0,
+   "first_year": 2018,
+   "spread": [
+    [
+     "NityanandamAyurveda",
+     2018
+    ],
+    [
+     "RajivdixitjiOfficial",
+     2018
+    ],
+    [
+     "AyurvedaforEveryoneOfficial",
+     2023
+    ],
+    [
+     "DrMuraliManoharChirumamilla",
+     2025
+    ],
+    [
+     "goyalsahabkenuskhe",
+     2026
+    ]
+   ],
+   "top_video": "H1YYuVRMnzs"
+  },
+  {
+   "remedy": "castor",
+   "condition": "joints",
+   "videos": 4,
+   "channels": 2,
+   "views": 7753557,
+   "cure_share": 0.0,
+   "first_year": 2023,
+   "spread": [
+    [
+     "AyurvedaforEveryoneOfficial",
+     2023
+    ],
+    [
+     "DrMuraliManoharChirumamilla",
+     2026
+    ]
+   ],
+   "top_video": "mUn4ZK88uT4"
+  },
+  {
+   "remedy": "curd",
+   "condition": "bones",
+   "videos": 1,
+   "channels": 1,
+   "views": 7122911,
+   "cure_share": 0.0,
+   "first_year": 2024,
+   "spread": [
+    [
+     "RajivdixitjiOfficial",
+     2024
+    ]
+   ],
+   "top_video": "zrlI4Jqy_p0"
+  },
+  {
+   "remedy": "ghee",
+   "condition": "bones",
+   "videos": 1,
+   "channels": 1,
+   "views": 7122911,
+   "cure_share": 0.0,
+   "first_year": 2024,
+   "spread": [
+    [
+     "RajivdixitjiOfficial",
+     2024
+    ]
+   ],
+   "top_video": "zrlI4Jqy_p0"
+  },
+  {
+   "remedy": "arjuna",
+   "condition": "acidity",
+   "videos": 2,
+   "channels": 1,
+   "views": 5789448,
+   "cure_share": 0.0,
+   "first_year": 2018,
+   "spread": [
+    [
+     "RajivdixitjiOfficial",
+     2018
+    ]
+   ],
+   "top_video": "H1YYuVRMnzs"
+  },
+  {
+   "remedy": "bryophyllum",
+   "condition": "kidney",
+   "videos": 1,
+   "channels": 1,
+   "views": 5709216,
+   "cure_share": 0.0,
+   "first_year": 2017,
+   "spread": [
+    [
+     "NityanandamAyurveda",
+     2017
+    ]
+   ],
+   "top_video": "-L2BBbf9V2c"
+  },
+  {
+   "remedy": "bryophyllum",
+   "condition": "stones",
+   "videos": 1,
+   "channels": 1,
+   "views": 5709216,
+   "cure_share": 0.0,
+   "first_year": 2017,
+   "spread": [
+    [
+     "NityanandamAyurveda",
+     2017
+    ]
+   ],
+   "top_video": "-L2BBbf9V2c"
+  },
+  {
+   "remedy": "fenugreek",
+   "condition": "weight",
+   "videos": 7,
+   "channels": 3,
+   "views": 3829883,
+   "cure_share": 0.0,
+   "first_year": 2018,
+   "spread": [
+    [
+     "RajivdixitjiOfficial",
+     2018
+    ],
+    [
+     "DrMuraliManoharChirumamilla",
+     2026
+    ],
+    [
+     "DrRobinSharma",
+     2026
+    ]
+   ],
+   "top_video": "tS4NrXeJPQs"
+  },
+  {
+   "remedy": "castor",
+   "condition": "hair",
+   "videos": 2,
+   "channels": 1,
+   "views": 3358847,
+   "cure_share": 0.0,
+   "first_year": 2024,
+   "spread": [
+    [
+     "AyurvedaforEveryoneOfficial",
+     2024
+    ]
+   ],
+   "top_video": "kNPb6e1hHLE"
+  },
+  {
+   "remedy": "almonds",
+   "condition": "mental",
+   "videos": 2,
+   "channels": 2,
+   "views": 3264699,
+   "cure_share": 0.0,
+   "first_year": 2025,
+   "spread": [
+    [
+     "AyurvedaforEveryoneOfficial",
+     2025
+    ],
+    [
+     "DrRobinSharma",
+     2026
+    ]
+   ],
+   "top_video": "QH8DsoaKS60"
+  },
+  {
+   "remedy": "jaggery",
+   "condition": "weight",
+   "videos": 2,
+   "channels": 1,
+   "views": 3254127,
+   "cure_share": 0.0,
+   "first_year": 2019,
+   "spread": [
+    [
+     "RajivdixitjiOfficial",
+     2019
+    ]
+   ],
+   "top_video": "HoiITPN1VgY"
+  },
+  {
+   "remedy": "milk",
+   "condition": "skin",
+   "videos": 7,
+   "channels": 2,
+   "views": 2839854,
+   "cure_share": 0.0,
+   "first_year": 2021,
+   "spread": [
+    [
+     "DrMuraliManoharChirumamilla",
+     2021
+    ],
+    [
+     "RajivdixitjiOfficial",
+     2023
+    ]
+   ],
+   "top_video": "Ldq42BqJNho"
+  },
+  {
+   "remedy": "almonds",
+   "condition": "skin",
+   "videos": 2,
+   "channels": 2,
+   "views": 2550829,
+   "cure_share": 0.0,
+   "first_year": 2023,
+   "spread": [
+    [
+     "Sanyasi_Ayurveda",
+     2023
+    ],
+    [
+     "AyurvedaforEveryoneOfficial",
+     2025
+    ]
+   ],
+   "top_video": "EOhMx69texs"
+  },
+  {
+   "remedy": "ghee",
+   "condition": "respiratory",
+   "videos": 2,
+   "channels": 1,
+   "views": 2400857,
+   "cure_share": 0.0,
+   "first_year": 2023,
+   "spread": [
+    [
+     "DrRobinSharma",
+     2023
+    ]
+   ],
+   "top_video": "DL7_fDCV65g"
+  },
+  {
+   "remedy": "coconut",
+   "condition": "respiratory",
+   "videos": 1,
+   "channels": 1,
+   "views": 2306869,
+   "cure_share": 0.0,
+   "first_year": 2023,
+   "spread": [
+    [
+     "DrRobinSharma",
+     2023
+    ]
+   ],
+   "top_video": "ZQMNdv3lmWc"
+  },
+  {
+   "remedy": "coconut",
+   "condition": "weight",
+   "videos": 1,
+   "channels": 1,
+   "views": 2306869,
+   "cure_share": 0.0,
+   "first_year": 2023,
+   "spread": [
+    [
+     "DrRobinSharma",
+     2023
+    ]
+   ],
+   "top_video": "ZQMNdv3lmWc"
+  },
+  {
+   "remedy": "chuna",
+   "condition": "stones",
+   "videos": 1,
+   "channels": 1,
+   "views": 2274697,
+   "cure_share": 0.0,
+   "first_year": 2017,
+   "spread": [
+    [
+     "NityanandamAyurveda",
+     2017
+    ]
+   ],
+   "top_video": "JOCCqetHRLs"
+  },
+  {
+   "remedy": "punarnava",
+   "condition": "liver",
+   "videos": 5,
+   "channels": 3,
+   "views": 2092944,
+   "cure_share": 0.0,
+   "first_year": 2018,
+   "spread": [
+    [
+     "NityanandamAyurveda",
+     2018
+    ],
+    [
+     "DrRobinSharma",
+     2022
+    ],
+    [
+     "AyurvedaforEveryoneOfficial",
+     2024
+    ]
+   ],
+   "top_video": "wcS8H7tyoP0"
+  },
+  {
+   "remedy": "flaxseed",
+   "condition": "weight",
+   "videos": 2,
+   "channels": 2,
+   "views": 2038159,
+   "cure_share": 0.0,
+   "first_year": 2023,
+   "spread": [
+    [
+     "DrRobinSharma",
+     2023
+    ],
+    [
+     "DrMuraliManoharChirumamilla",
+     2026
+    ]
+   ],
+   "top_video": "-UHrNj-yvhw"
+  },
+  {
+   "remedy": "licorice",
+   "condition": "constipation",
+   "videos": 2,
+   "channels": 1,
+   "views": 1987464,
+   "cure_share": 0.5,
+   "first_year": 2024,
+   "spread": [
+    [
+     "AyurvedaforEveryoneOfficial",
+     2024
+    ]
+   ],
+   "top_video": "GKDRculskpA"
+  },
+  {
+   "remedy": "flaxseed",
+   "condition": "constipation",
+   "videos": 1,
+   "channels": 1,
+   "views": 1925953,
+   "cure_share": 0.0,
+   "first_year": 2023,
+   "spread": [
+    [
+     "DrRobinSharma",
+     2023
+    ]
+   ],
+   "top_video": "-UHrNj-yvhw"
+  },
+  {
+   "remedy": "cinnamon",
+   "condition": "liver",
+   "videos": 1,
+   "channels": 1,
+   "views": 1919839,
+   "cure_share": 0.0,
+   "first_year": 2026,
+   "spread": [
+    [
+     "DrRobinSharma",
+     2026
+    ]
+   ],
+   "top_video": "hdZit5HYNKU"
+  },
+  {
+   "remedy": "licorice",
+   "condition": "acidity",
+   "videos": 2,
+   "channels": 2,
+   "views": 1899030,
+   "cure_share": 0.0,
+   "first_year": 2021,
+   "spread": [
+    [
+     "Mishraveda",
+     2021
+    ],
+    [
+     "AyurvedaforEveryoneOfficial",
+     2024
+    ]
+   ],
+   "top_video": "GKDRculskpA"
+  },
+  {
+   "remedy": "aloe",
+   "condition": "joints",
+   "videos": 1,
+   "channels": 1,
+   "views": 1856127,
+   "cure_share": 0.0,
+   "first_year": 2017,
+   "spread": [
+    [
+     "NityanandamAyurveda",
+     2017
+    ]
+   ],
+   "top_video": "z_qhLp43PQk"
+  },
+  {
+   "remedy": "amla",
+   "condition": "liver",
+   "videos": 2,
+   "channels": 2,
+   "views": 1816572,
+   "cure_share": 0.0,
+   "first_year": 2023,
+   "spread": [
+    [
+     "DrRobinSharma",
+     2023
+    ],
+    [
+     "AyurvedaforEveryoneOfficial",
+     2026
+    ]
+   ],
+   "top_video": "5q4oeb1-1Zg"
+  },
+  {
+   "remedy": "coconut",
+   "condition": "joints",
+   "videos": 1,
+   "channels": 1,
+   "views": 1601496,
+   "cure_share": 0.0,
+   "first_year": 2023,
+   "spread": [
+    [
+     "DrRobinSharma",
+     2023
+    ]
+   ],
+   "top_video": "0Ac_eU_3HNI"
+  },
+  {
+   "remedy": "amla",
+   "condition": "hair",
+   "videos": 4,
+   "channels": 2,
+   "views": 1584461,
+   "cure_share": 0.25,
+   "first_year": 2021,
+   "spread": [
+    [
+     "DrMuraliManoharChirumamilla",
+     2021
+    ],
+    [
+     "AyurvedaforEveryoneOfficial",
+     2024
+    ]
+   ],
+   "top_video": "XuzgAA4Ao3s"
+  },
+  {
+   "remedy": "neem",
+   "condition": "skin",
+   "videos": 8,
+   "channels": 5,
+   "views": 1566665,
+   "cure_share": 0.125,
+   "first_year": 2020,
+   "spread": [
+    [
+     "DrMuraliManoharChirumamilla",
+     2020
+    ],
+    [
+     "Mishraveda",
+     2020
+    ],
+    [
+     "DrRobinSharma",
+     2023
+    ],
+    [
+     "SwamiRamdevOfficial",
+     2023
+    ],
+    [
+     "RajivdixitjiOfficial",
+     2026
+    ]
+   ],
+   "top_video": "JE-zfNsG-xU"
+  },
+  {
+   "remedy": "isabgol",
+   "condition": "weight",
+   "videos": 2,
+   "channels": 1,
+   "views": 1499950,
+   "cure_share": 0.0,
+   "first_year": 2025,
+   "spread": [
+    [
+     "AyurvedaforEveryoneOfficial",
+     2025
+    ]
+   ],
+   "top_video": "lp0h1Fpux-Q"
+  },
+  {
+   "remedy": "almonds",
+   "condition": "eyes",
+   "videos": 3,
+   "channels": 2,
+   "views": 1487384,
+   "cure_share": 0.3333333333333333,
+   "first_year": 2018,
+   "spread": [
+    [
+     "NityanandamAyurveda",
+     2018
+    ],
+    [
+     "DrRobinSharma",
+     2023
+    ]
+   ],
+   "top_video": "jBnzBmLm6Uo"
+  },
+  {
+   "remedy": "coriander",
+   "condition": "thyroid",
+   "videos": 2,
+   "channels": 2,
+   "views": 1479140,
+   "cure_share": 0.0,
+   "first_year": 2023,
+   "spread": [
+    [
+     "RajivdixitjiOfficial",
+     2023
+    ],
+    [
+     "AyurvedaforEveryoneOfficial",
+     2025
+    ]
+   ],
+   "top_video": "HgENdk1pnr0"
+  },
+  {
+   "remedy": "triphala",
+   "condition": "constipation",
+   "videos": 4,
+   "channels": 3,
+   "views": 1477160,
+   "cure_share": 0.0,
+   "first_year": 2020,
+   "spread": [
+    [
+     "DrRobinSharma",
+     2020
+    ],
+    [
+     "AyurvedaforEveryoneOfficial",
+     2024
+    ],
+    [
+     "RajivdixitjiOfficial",
+     2026
+    ]
+   ],
+   "top_video": "x-Ji2LScyfI"
+  },
+  {
+   "remedy": "giloy",
+   "condition": "immunity",
+   "videos": 4,
+   "channels": 3,
+   "views": 1451946,
+   "cure_share": 0.0,
+   "first_year": 2020,
+   "spread": [
+    [
+     "AyurvedaforEveryoneOfficial",
+     2020
+    ],
+    [
+     "DrMuraliManoharChirumamilla",
+     2021
+    ],
+    [
+     "NityanandamAyurveda",
+     2021
+    ]
+   ],
+   "top_video": "drkFOPYw7GU"
+  },
+  {
+   "remedy": "black_pepper",
+   "condition": "respiratory",
+   "videos": 2,
+   "channels": 2,
+   "views": 1444222,
+   "cure_share": 0.0,
+   "first_year": 2021,
+   "spread": [
+    [
+     "DrMuraliManoharChirumamilla",
+     2021
+    ],
+    [
+     "DrRobinSharma",
+     2023
+    ]
+   ],
+   "top_video": "DL7_fDCV65g"
+  },
+  {
+   "remedy": "ghee",
+   "condition": "cholesterol",
+   "videos": 4,
+   "channels": 2,
+   "views": 1317376,
+   "cure_share": 0.0,
+   "first_year": 2022,
+   "spread": [
+    [
+     "AyurvedaforEveryoneOfficial",
+     2022
+    ],
+    [
+     "DrRobinSharma",
+     2026
+    ]
+   ],
+   "top_video": "x6J0XHANhLA"
+  },
+  {
+   "remedy": "punarnava",
+   "condition": "kidney",
+   "videos": 2,
+   "channels": 2,
+   "views": 1304340,
+   "cure_share": 0.0,
+   "first_year": 2018,
+   "spread": [
+    [
+     "NityanandamAyurveda",
+     2018
+    ],
+    [
+     "DrMuraliManoharChirumamilla",
+     2024
+    ]
+   ],
+   "top_video": "wcS8H7tyoP0"
+  },
+  {
+   "remedy": "raisins",
+   "condition": "constipation",
+   "videos": 2,
+   "channels": 2,
+   "views": 1284168,
+   "cure_share": 0.0,
+   "first_year": 2023,
+   "spread": [
+    [
+     "AyurvedaforEveryoneOfficial",
+     2023
+    ],
+    [
+     "DrRobinSharma",
+     2023
+    ]
+   ],
+   "top_video": "TdGy_4-yfUE"
+  },
+  {
+   "remedy": "ginger",
+   "condition": "joints",
+   "videos": 7,
+   "channels": 2,
+   "views": 1275335,
+   "cure_share": 0.14285714285714285,
+   "first_year": 2023,
+   "spread": [
+    [
+     "DrMuraliManoharChirumamilla",
+     2023
+    ],
+    [
+     "DrRobinSharma",
+     2023
+    ]
+   ],
+   "top_video": "uBLGWWEWYPY"
+  },
+  {
+   "remedy": "honey",
+   "condition": "respiratory",
+   "videos": 12,
+   "channels": 5,
+   "views": 1237817,
+   "cure_share": 0.3333333333333333,
+   "first_year": 2021,
+   "spread": [
+    [
+     "DrMuraliManoharChirumamilla",
+     2021
+    ],
+    [
+     "Mishraveda",
+     2022
+    ],
+    [
+     "DrRobinSharma",
+     2023
+    ],
+    [
+     "RajivdixitjiOfficial",
+     2023
+    ],
+    [
+     "goyalsahabkenuskhe",
+     2026
+    ]
+   ],
+   "top_video": "ugBaUWDi6N8"
+  },
+  {
+   "remedy": "neem",
+   "condition": "hair",
+   "videos": 5,
+   "channels": 2,
+   "views": 1230641,
+   "cure_share": 0.2,
+   "first_year": 2022,
+   "spread": [
+    [
+     "DrMuraliManoharChirumamilla",
+     2022
+    ],
+    [
+     "DrRobinSharma",
+     2023
+    ]
+   ],
+   "top_video": "iydd84mZ46Q"
+  },
+  {
+   "remedy": "coriander",
+   "condition": "anaemia",
+   "videos": 1,
+   "channels": 1,
+   "views": 1209159,
+   "cure_share": 0.0,
+   "first_year": 2023,
+   "spread": [
+    [
+     "RajivdixitjiOfficial",
+     2023
+    ]
+   ],
+   "top_video": "HgENdk1pnr0"
+  },
+  {
+   "remedy": "milk",
+   "condition": "mental",
+   "videos": 5,
+   "channels": 4,
+   "views": 1204240,
+   "cure_share": 0.0,
+   "first_year": 2018,
+   "spread": [
+    [
+     "Mishraveda",
+     2018
+    ],
+    [
+     "AyurvedaforEveryoneOfficial",
+     2023
+    ],
+    [
+     "DrMuraliManoharChirumamilla",
+     2026
+    ],
+    [
+     "goyalsahabkenuskhe",
+     2026
+    ]
+   ],
+   "top_video": "JgB4qWAY0DA"
+  },
+  {
+   "remedy": "raisins",
+   "condition": "piles",
+   "videos": 1,
+   "channels": 1,
+   "views": 1199862,
+   "cure_share": 0.0,
+   "first_year": 2023,
+   "spread": [
+    [
+     "DrRobinSharma",
+     2023
+    ]
+   ],
+   "top_video": "TdGy_4-yfUE"
+  },
+  {
+   "remedy": "ginger",
+   "condition": "constipation",
+   "videos": 2,
+   "channels": 2,
+   "views": 1180253,
+   "cure_share": 0.0,
+   "first_year": 2021,
+   "spread": [
+    [
+     "DrMuraliManoharChirumamilla",
+     2021
+    ],
+    [
+     "DrRobinSharma",
+     2023
+    ]
+   ],
+   "top_video": "82l9vPRnHTM"
+  },
+  {
+   "remedy": "amla",
+   "condition": "acidity",
+   "videos": 4,
+   "channels": 4,
+   "views": 1178984,
+   "cure_share": 0.25,
+   "first_year": 2020,
+   "spread": [
+    [
+     "AyurvedaforEveryoneOfficial",
+     2020
+    ],
+    [
+     "DrMuraliManoharChirumamilla",
+     2021
+    ],
+    [
+     "Mishraveda",
+     2022
+    ],
+    [
+     "DrRobinSharma",
+     2023
+    ]
+   ],
+   "top_video": "dY90oBoiRUc"
+  },
+  {
+   "remedy": "ajwain",
+   "condition": "acidity",
+   "videos": 9,
+   "channels": 5,
+   "views": 1125882,
+   "cure_share": 0.0,
+   "first_year": 2019,
+   "spread": [
+    [
+     "DrMuraliManoharChirumamilla",
+     2019
+    ],
+    [
+     "Mishraveda",
+     2021
+    ],
+    [
+     "DrRobinSharma",
+     2023
+    ],
+    [
+     "RajivdixitjiOfficial",
+     2024
+    ],
+    [
+     "AyurvedaforEveryoneOfficial",
+     2025
+    ]
+   ],
+   "top_video": "wrNuDyQ1OWQ"
+  },
+  {
+   "remedy": "gokshura",
+   "condition": "joints",
+   "videos": 1,
+   "channels": 1,
+   "views": 1041817,
+   "cure_share": 0.0,
+   "first_year": 2024,
+   "spread": [
+    [
+     "AyurvedaforEveryoneOfficial",
+     2024
+    ]
+   ],
+   "top_video": "kWwOT4rH26U"
+  },
+  {
+   "remedy": "kalonji",
+   "condition": "diabetes",
+   "videos": 4,
+   "channels": 2,
+   "views": 1025413,
+   "cure_share": 0.0,
+   "first_year": 2026,
+   "spread": [
+    [
+     "DrRobinSharma",
+     2026
+    ],
+    [
+     "goyalsahabkenuskhe",
+     2026
+    ]
+   ],
+   "top_video": "1VhlsiOm-bg"
+  },
+  {
+   "remedy": "makhana",
+   "condition": "respiratory",
+   "videos": 1,
+   "channels": 1,
+   "views": 1018896,
+   "cure_share": 0.0,
+   "first_year": 2023,
+   "spread": [
+    [
+     "DrRobinSharma",
+     2023
+    ]
+   ],
+   "top_video": "N-yofKItFsM"
+  },
+  {
+   "remedy": "ajwain",
+   "condition": "respiratory",
+   "videos": 3,
+   "channels": 2,
+   "views": 1015590,
+   "cure_share": 0.0,
+   "first_year": 2022,
+   "spread": [
+    [
+     "DrMuraliManoharChirumamilla",
+     2022
+    ],
+    [
+     "DrRobinSharma",
+     2023
+    ]
+   ],
+   "top_video": "ShYp7fD_jc4"
+  },
+  {
+   "remedy": "cumin",
+   "condition": "piles",
+   "videos": 3,
+   "channels": 2,
+   "views": 1009327,
+   "cure_share": 0.0,
+   "first_year": 2021,
+   "spread": [
+    [
+     "DrMuraliManoharChirumamilla",
+     2021
+    ],
+    [
+     "DrRobinSharma",
+     2023
+    ]
+   ],
+   "top_video": "XluQecAF-As"
+  },
+  {
+   "remedy": "isabgol",
+   "condition": "constipation",
+   "videos": 1,
+   "channels": 1,
+   "views": 996312,
+   "cure_share": 0.0,
+   "first_year": 2025,
+   "spread": [
+    [
+     "AyurvedaforEveryoneOfficial",
+     2025
+    ]
+   ],
+   "top_video": "lp0h1Fpux-Q"
+  },
+  {
+   "remedy": "lemon",
+   "condition": "skin",
+   "videos": 3,
+   "channels": 2,
+   "views": 985783,
+   "cure_share": 0.3333333333333333,
+   "first_year": 2021,
+   "spread": [
+    [
+     "DrMuraliManoharChirumamilla",
+     2021
+    ],
+    [
+     "goyalsahabkenuskhe",
+     2026
+    ]
+   ],
+   "top_video": "QWGD4jHLKlo"
+  },
+  {
+   "remedy": "curd",
+   "condition": "cholesterol",
+   "videos": 2,
+   "channels": 2,
+   "views": 955310,
+   "cure_share": 0.0,
+   "first_year": 2023,
+   "spread": [
+    [
+     "DrMuraliManoharChirumamilla",
+     2023
+    ],
+    [
+     "Sanyasi_Ayurveda",
+     2024
+    ]
+   ],
+   "top_video": "RFG_PkdQLqs"
+  },
+  {
+   "remedy": "cumin",
+   "condition": "weight",
+   "videos": 6,
+   "channels": 3,
+   "views": 946077,
+   "cure_share": 0.0,
+   "first_year": 2021,
+   "spread": [
+    [
+     "DrMuraliManoharChirumamilla",
+     2021
+    ],
+    [
+     "AyurvedaforEveryoneOfficial",
+     2025
+    ],
+    [
+     "DrRobinSharma",
+     2026
+    ]
+   ],
+   "top_video": "o_2oLFrhPNA"
+  },
+  {
+   "remedy": "aloe",
+   "condition": "liver",
+   "videos": 1,
+   "channels": 1,
+   "views": 945369,
+   "cure_share": 0.0,
+   "first_year": 2023,
+   "spread": [
+    [
+     "DrRobinSharma",
+     2023
+    ]
+   ],
+   "top_video": "NAn9kVN1Zqo"
+  },
+  {
+   "remedy": "ginger",
+   "condition": "liver",
+   "videos": 1,
+   "channels": 1,
+   "views": 945369,
+   "cure_share": 0.0,
+   "first_year": 2023,
+   "spread": [
+    [
+     "DrRobinSharma",
+     2023
+    ]
+   ],
+   "top_video": "NAn9kVN1Zqo"
+  }
+ ],
+ "n_channels": 11
+}

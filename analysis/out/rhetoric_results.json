@@ -1,0 +1,393 @@
+{
+ "n_videos": 8677,
+ "recall_used": 0.72,
+ "overall": {
+  "cure_share_titles": 0.08712688717298606,
+  "cure_share_views": 0.09175051433007433,
+  "cure_share_titles_recall_adjusted": 0.1210095655180362,
+  "cure_share": 0.08712688717298606,
+  "deadline_share": 0.023510429872075602,
+  "no_medicine_share": 0.00541661864699781,
+  "panacea_share": 0.005186124236487265,
+  "clickbait_share": 0.031692981445199955
+ },
+ "H1_cure_view_premium": {
+  "log10_diff": 0.05947019926487164,
+  "ratio": 1.1467538299329794,
+  "perm_p": 0.021989005497251374
+ },
+ "H1b_deadline_view_premium": {
+  "log10_diff": 0.06019753024923684,
+  "ratio": 1.148675955224144,
+  "perm_p": 0.1878121878121878
+ },
+ "H1b_no_medicine_view_premium": {
+  "log10_diff": -0.002442591928379656,
+  "ratio": 0.9943915108663877,
+  "perm_p": 0.983016983016983
+ },
+ "H1b_panacea_view_premium": {
+  "log10_diff": 0.09020409133738291,
+  "ratio": 1.230847056321754,
+  "perm_p": 0.4355644355644356
+ },
+ "H1b_clickbait_view_premium": {
+  "log10_diff": 0.014560319976362231,
+  "ratio": 1.0340947183663547,
+  "perm_p": 0.6733266733266733
+ },
+ "per_channel": {
+  "AyurvedaforEveryoneOfficial": {
+   "n": 797,
+   "cure_share": 0.07026348808030113,
+   "cure_view_share": 0.07118672499967264,
+   "premium_ratio": 1.152218988718238,
+   "median_views": 171613,
+   "shorts_share": 0.6248431618569636
+  },
+  "DrMuraliManoharChirumamilla": {
+   "n": 1244,
+   "cure_share": 0.1085209003215434,
+   "cure_view_share": 0.09196100064437902,
+   "premium_ratio": 0.9515982466089947,
+   "median_views": 54961.0,
+   "shorts_share": 0.38263665594855306
+  },
+  "DrRobinSharma": {
+   "n": 1152,
+   "cure_share": 0.0546875,
+   "cure_view_share": 0.0195344373155234,
+   "premium_ratio": 0.868465345366827,
+   "median_views": 181944.5,
+   "shorts_share": 0.8038194444444444
+  },
+  "Mishraveda": {
+   "n": 890,
+   "cure_share": 0.030337078651685393,
+   "cure_view_share": 0.02546415353931505,
+   "premium_ratio": 0.868649799773341,
+   "median_views": 30270.5,
+   "shorts_share": 0.5438202247191011
+  },
+  "NityanandamAyurveda": {
+   "n": 449,
+   "cure_share": 0.10690423162583519,
+   "cure_view_share": 0.10374051957655421,
+   "premium_ratio": 1.7392319193188241,
+   "median_views": 94066,
+   "shorts_share": 0.08463251670378619
+  },
+  "RajivdixitjiOfficial": {
+   "n": 842,
+   "cure_share": 0.048693586698337295,
+   "cure_view_share": 0.026042502923025276,
+   "premium_ratio": 1.0709664773013077,
+   "median_views": 72461.5,
+   "shorts_share": 0.2980997624703088
+  },
+  "Sanyasi_Ayurveda": {
+   "n": 453,
+   "cure_share": 0.1368653421633554,
+   "cure_view_share": 0.18607092867475156,
+   "premium_ratio": 1.2397942864386167,
+   "median_views": 698222,
+   "shorts_share": 0.6247240618101545
+  },
+  "SatvicMovement": {
+   "n": 439,
+   "cure_share": 0.11617312072892938,
+   "cure_view_share": 0.067011778267497,
+   "premium_ratio": 0.5736979842961052,
+   "median_views": 2244358,
+   "shorts_share": 0.6697038724373576
+  },
+  "SwamiRamdevOfficial": {
+   "n": 1104,
+   "cure_share": 0.1431159420289855,
+   "cure_view_share": 0.15414293728294004,
+   "premium_ratio": 1.2511324113230995,
+   "median_views": 116076.5,
+   "shorts_share": 0.23369565217391305
+  },
+  "VidyaSagarAyurveda": {
+   "n": 602,
+   "cure_share": 0.13122923588039867,
+   "cure_view_share": 0.2642623228722975,
+   "premium_ratio": 2.0704966784886683,
+   "median_views": 51886.5,
+   "shorts_share": 0.1345514950166113
+  },
+  "goyalsahabkenuskhe": {
+   "n": 705,
+   "cure_share": 0.05106382978723404,
+   "cure_view_share": 0.051991200572611085,
+   "premium_ratio": 1.2055598763785067,
+   "median_views": 8571,
+   "shorts_share": 0.7687943262411348
+  }
+ },
+ "H2_trend": {
+  "by_year": {
+   "2017": {
+    "n": 153,
+    "cure_share": 0.06535947712418301
+   },
+   "2018": {
+    "n": 398,
+    "cure_share": 0.05527638190954774
+   },
+   "2019": {
+    "n": 537,
+    "cure_share": 0.18063314711359404
+   },
+   "2020": {
+    "n": 540,
+    "cure_share": 0.09444444444444444
+   },
+   "2021": {
+    "n": 497,
+    "cure_share": 0.1851106639839034
+   },
+   "2022": {
+    "n": 586,
+    "cure_share": 0.13310580204778158
+   },
+   "2023": {
+    "n": 1378,
+    "cure_share": 0.07474600870827286
+   },
+   "2024": {
+    "n": 1363,
+    "cure_share": 0.07263389581804842
+   },
+   "2025": {
+    "n": 1440,
+    "cure_share": 0.06875
+   },
+   "2026": {
+    "n": 1686,
+    "cure_share": 0.051008303677342826
+   }
+  },
+  "spearman_pooled": -0.17575757575757575,
+  "within_channel_spearman": {
+   "AyurvedaforEveryoneOfficial": 0.17857142857142858,
+   "DrMuraliManoharChirumamilla": 0.437358765675077,
+   "DrRobinSharma": -0.8809523809523809,
+   "Mishraveda": -0.01673654817511446,
+   "NityanandamAyurveda": -0.19047619047619047,
+   "RajivdixitjiOfficial": 0.6666937223947136,
+   "Sanyasi_Ayurveda": -0.9428571428571428,
+   "SatvicMovement": -0.5946187253790689,
+   "SwamiRamdevOfficial": -0.3696969696969697,
+   "VidyaSagarAyurveda": -0.9333333333333333
+  }
+ },
+ "H3_format": {
+  "short": 0.06197046719922537,
+  "long": 0.10998680158380994
+ },
+ "H4_dmra": {
+  "cure_titles_naming_condition": 0.7566137566137566,
+  "cure_titles_naming_dmra_condition": 0.5251322751322751,
+  "n_cure_dmra_videos": 397,
+  "views_cure_dmra": 273467900,
+  "by_condition": [
+   [
+    "joints",
+    70
+   ],
+   [
+    "respiratory",
+    63
+   ],
+   [
+    "mental",
+    63
+   ],
+   [
+    "constipation",
+    60
+   ],
+   [
+    "skin",
+    51
+   ],
+   [
+    "acidity",
+    45
+   ],
+   [
+    "diabetes",
+    38
+   ],
+   [
+    "thyroid",
+    29
+   ],
+   [
+    "piles",
+    29
+   ],
+   [
+    "hair",
+    27
+   ],
+   [
+    "weight",
+    23
+   ],
+   [
+    "liver",
+    21
+   ],
+   [
+    "bp",
+    20
+   ],
+   [
+    "pcos",
+    19
+   ],
+   [
+    "heart",
+    19
+   ],
+   [
+    "eyes",
+    18
+   ],
+   [
+    "cancer",
+    13
+   ],
+   [
+    "cholesterol",
+    12
+   ],
+   [
+    "kidney",
+    9
+   ],
+   [
+    "sexual",
+    8
+   ],
+   [
+    "bones",
+    7
+   ],
+   [
+    "stones",
+    3
+   ],
+   [
+    "paralysis",
+    3
+   ],
+   [
+    "anaemia",
+    2
+   ],
+   [
+    "immunity",
+    2
+   ]
+  ]
+ },
+ "H5_condition_cure_share": {
+  "mental": {
+   "n": 430,
+   "cure_share": 0.14651162790697675
+  },
+  "joints": {
+   "n": 427,
+   "cure_share": 0.16393442622950818
+  },
+  "weight": {
+   "n": 354,
+   "cure_share": 0.06497175141242938
+  },
+  "respiratory": {
+   "n": 347,
+   "cure_share": 0.18155619596541786
+  },
+  "acidity": {
+   "n": 319,
+   "cure_share": 0.14106583072100312
+  },
+  "skin": {
+   "n": 302,
+   "cure_share": 0.16887417218543047
+  },
+  "hair": {
+   "n": 288,
+   "cure_share": 0.09375
+  },
+  "diabetes": {
+   "n": 251,
+   "cure_share": 0.15139442231075698
+  },
+  "constipation": {
+   "n": 228,
+   "cure_share": 0.2631578947368421
+  },
+  "liver": {
+   "n": 203,
+   "cure_share": 0.10344827586206896
+  },
+  "heart": {
+   "n": 202,
+   "cure_share": 0.09405940594059406
+  },
+  "pcos": {
+   "n": 201,
+   "cure_share": 0.0945273631840796
+  },
+  "eyes": {
+   "n": 148,
+   "cure_share": 0.12162162162162163
+  },
+  "sexual": {
+   "n": 146,
+   "cure_share": 0.0547945205479452
+  },
+  "cholesterol": {
+   "n": 132,
+   "cure_share": 0.09090909090909091
+  },
+  "thyroid": {
+   "n": 131,
+   "cure_share": 0.22137404580152673
+  },
+  "piles": {
+   "n": 121,
+   "cure_share": 0.2396694214876033
+  },
+  "bp": {
+   "n": 116,
+   "cure_share": 0.1724137931034483
+  },
+  "kidney": {
+   "n": 111,
+   "cure_share": 0.08108108108108109
+  },
+  "immunity": {
+   "n": 108,
+   "cure_share": 0.018518518518518517
+  },
+  "cancer": {
+   "n": 77,
+   "cure_share": 0.16883116883116883
+  },
+  "bones": {
+   "n": 63,
+   "cure_share": 0.1111111111111111
+  },
+  "stones": {
+   "n": 53,
+   "cure_share": 0.05660377358490566
+  }
+ },
+ "H6_between_channel_spearman": 0.4636363636363636
+}
