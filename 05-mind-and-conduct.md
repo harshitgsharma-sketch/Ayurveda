@@ -86,7 +86,7 @@ Ayurveda treats your senses like your mouth: **what you "eat" through your eyes 
 
 ## 5.7 Conduct as medicine (Sadvṛtta and Ācāra Rasāyana)
 
-Classical texts describe **behavioural rejuvenation** (*Ācāra Rasāyana*): a person who is truthful, free from anger, non-violent, calm, kind, generous, devoted, and keeps good company gets the benefits of rejuvenation **even without herbs**.
+Classical texts describe **behavioural rejuvenation** (*Ācāra Rasāyana*): a person who is truthful, free from anger, non-violent, calm, kind, generous, devoted, and keeps good company gets the benefits of rejuvenation. Charaka says this conduct is what makes herbal rasāyana fully effective (Cikitsā 1.4.30–35), but good conduct is free, safe and worth doing for its own sake.
 
 ### Good conduct (Sadvṛtta) checklist
 - Speak truthfully and kindly; avoid harsh speech and gossip.

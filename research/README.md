@@ -41,9 +41,9 @@ python3 analysis/export_site.py
 5. **The classics are often closer to the evidence than YouTube.** This held in 8 of the 9 contested questions where the classics take a view. Examples: dairy as food rather than poison, drinking with meals, and no ban on morning walks.
 6. **Personal experiments are weak instruments.** A 1-point effect has only about 15–29% power in a 4–8 week design, so the tool reports a probability of benefit, not a pass/fail test.
 
-## Proposed changes to the guide (not yet made)
+## Changes made to the guide
 
-The repository's rule is to propose changes to guide chapters, not make them silently. These come from the studies above:
+These corrections came from the studies above and were applied on 2026-12-13 after review. Each one cites its classical source in the chapter text.
 
 | Where | Change | Source |
 |---|---|---|

@@ -362,7 +362,11 @@ function rewriteLinks(root) {
   root.querySelectorAll('a[href]').forEach((a) => {
     const href = a.getAttribute('href');
     const m = href.match(/^([\w-]+)\.md(#.*)?$/);
+    // Research write-ups that have a page on the site go there; other repo files are served raw from the repo root.
+    const SITE_PAGES = { 'research/youtube-titles.md': '#/research/youtube', 'research/llm-benchmark.md': '#/research/ai', 'research/notes/dossiers.md': '#/research/questions', 'research/notes/classical.md': '#/research/sources' };
     if (m) a.setAttribute('href', `#/learn/${m[1]}`);
+    else if (SITE_PAGES[href]) a.setAttribute('href', SITE_PAGES[href]);
+    else if (/^[\w-]+\/[\w./-]+\.md(#.*)?$/.test(href)) a.setAttribute('href', `../${href}`);
     else if (/^https?:/.test(href)) { a.target = '_blank'; a.rel = 'noopener'; }
   });
 }

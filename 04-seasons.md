@@ -6,13 +6,17 @@ Doshas **accumulate, aggravate and settle** with the seasons. Classical Ayurveda
 
 | Dosha | Accumulates (*caya*) | Aggravates (*prakopa*) | Settles (*praśama*) |
 |-------|----------------------|------------------------|---------------------|
-| **Vata** | Summer (heat dries) | Rainy season / autumn | Autumn–early winter, with care |
+| **Vata** | Summer (heat dries) | Rainy season (*Varṣā*) | Autumn (*Śarad*) |
 | **Pitta** | Rainy season | Late summer–autumn (*Śarad*) | Early winter |
 | **Kapha** | Late winter | Spring (*Vasanta*) | Summer |
+
+Source: Suśruta Sū 6 and Aṣṭāṅga Hṛdaya Sū 12.24–26. Classically, Hemanta and Śiśira (early and late winter) are when Kapha builds up and Agni is strongest, not a "Vata season".
 
 **The practical lesson:** don't wait for symptoms. **Pacify a dosha in the season before it peaks.**
 
 ## 4.2 Practical three-season mapping (temperate climate)
+
+*This three-season scheme is a modern remapping for temperate climates, used in Western Ayurveda books. It isn't classical: the classics have six seasons (below), and they call early winter the time Pitta settles and Agni is strongest. Calling Nov–Feb "Vata season" follows the cold, dry, windy weather of northern Europe and America, not the texts. To see the six seasons for your own city's climate, use the site's **Tools → Your local seasons**.*
 
 | Season | Dominant | Feels like | Approx. months (N. hemisphere) |
 |--------|----------|-----------|--------------------------------|
@@ -31,19 +35,19 @@ Doshas **accumulate, aggravate and settle** with the seasons. Classical Ayurveda
 - **Food:** light, warm, dry. Bitter, pungent and astringent tastes. Leafy greens, sprouts, barley, millet, legumes, spices, raw honey (unheated). Reduce dairy, sweets, wheat, fried and cold food.
 - **Lifestyle:** **the most vigorous exercise of the year**. Wake early (by 6 am), no daytime naps, dry brushing (*garshana*), steam.
 - **Drinks:** warm water, ginger tea, honey water (lukewarm).
-- **Reset:** ideal season for a gentle 3–7 day kitchari cleanse.
+- **Reset:** classically, spring is the season for supervised *vamana* (therapeutic emesis) at a clinic. Lighter meals are the safe home version; the 3–7 day kitchari cleanse is a modern practice (see Ch. 3).
 
 ### ☀️ Summer (Grīṣma), Pitta season
 *Heat depletes strength and increases Pitta. You get irritability, rashes, acidity and dehydration.*
 - **Food:** cooling, sweet, liquid. Fresh fruit, cucumber, melon, coconut water, rice, mung, milk, ghee, mint, coriander. Reduce chilli, sour, salty, alcohol and fried food.
-- **Lifestyle:** **light exercise only**, in the early morning or evening. Swimming, moonlit walks. Wear light colours and natural fabrics. A short midday rest is allowed.
+- **Lifestyle:** **light exercise only**, in the early morning or evening (Charaka goes further and says to avoid exercise in summer, Sū 6.29). Swimming, moonlit walks. Wear light colours and natural fabrics. A short midday rest is allowed.
 - **Oil:** coconut for Abhyanga. Massage the scalp and feet before bed.
 - **Drinks:** coconut water, rose or mint water, *aam panna*, CCF tea at room temperature (not ice-cold).
 
 ### 🌧 Monsoon / rainy (Varṣā), Vata aggravated, Agni weakest
 *Humidity and the drop in temperature weaken digestion. You get infections, joint pain and indigestion.*
 - **Food:** light, warm, freshly cooked, mildly sour and salty. Old grains, soups, ginger, garlic. **Boil water.** Avoid raw salads, street food, heavy food and leafy greens (contamination).
-- **Lifestyle:** keep dry, avoid getting chilled, moderate exercise, Abhyanga.
+- **Lifestyle:** keep dry, avoid getting chilled, Abhyanga. Keep exercise light: Charaka advises avoiding it in the rains (Sū 6.35–39).
 
 ### 🍂 Autumn (Śarad), Pitta aggravated
 *Accumulated heat from the monsoon flares. You get skin rashes, inflammation, acidity and anger.*
@@ -63,7 +67,7 @@ Doshas **accumulate, aggravate and settle** with the seasons. Classical Ayurveda
 
 The ~2 weeks at the junction of two seasons (the last week of one and the first week of the next) is when **people fall sick most**. Classical guidance:
 - **Change habits gradually**: drop the old season's habits and adopt the new ones step by step, over about 14 days.
-- **Lighten food**. Many people do a 3–7 day kitchari or simple diet at each major transition (especially into spring and into autumn).
+- **Lighten food**. Many people now do a 3–7 day kitchari or simple diet at each major transition. That's a modern practice; the classical rule is just to change habits a quarter at a time (Charaka Sū 7.36–38).
 - Protect sleep and avoid overexertion.
 
 ## 4.5 Seasonal checklist (pin it up)

@@ -4,6 +4,8 @@ Studied 2026-12-06. The 10 largest channels whose main subject is Ayurveda, foun
 
 ## Scoreboard
 
+*The "cure-titled share of views" column uses a broad title-word heuristic that also counts remedy titles. The stricter, validated figures are in "Patterns worth knowing" below.*
+
 | # | Channel | Subs | Lang | Who | Inventoried (>3 min) | Cure-titled share of views | Transcripts read | Closest to the guide? | Worst risk |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | [Swami Ramdev](channels/SwamiRamdevOfficial.md) | 11.7M | Hindi | Yoga guru, Patanjali | 1,104 (631) | 18% | 1 of 6 | Partly: pranayama, routine | Kapalbhati "for everyone"; yoga instead of thyroid meds |
@@ -38,7 +40,7 @@ Studied 2026-12-06. The 10 largest channels whose main subject is Ayurveda, foun
 
 ## Patterns worth knowing
 
-- **Cure language sells.** Across the 11 channels, cure-titled videos take 10–38% of long-form views. The most text-faithful channel (AfE) still titles 35% of videos "from the root". Read past the title.
+- **Cure language sells, a little.** A validated classifier (see [research/youtube-titles.md](../research/youtube-titles.md)) finds about 9% of titles promise a cure, reversal or "from the root" fix (12% after correcting for missed cases). Cure-promising titles take 3–27% of each channel's long-form views (Vidya Sagar 27%, Satvic 23%, Sanyasi 21%, Ramdev 16%, AfE 12%), and get about 15% more views than other titles on the same channel, format and year. The higher figures in the scoreboard above (10–38%) count any "remedy", "ilāj" or "upāy" title, which includes plain how-to titles such as "home remedy for gas". Read past the title.
 - **The careful ones are the doctors.** The two channels run by named physicians who cite texts and tests (Dr. Murali Manohar, Dr. Rupali Jain) give doses, exclusions and diagnostics. The remedy-sellers (Sanyasi, Vidya Sagar, Goyal) give promises and phone numbers.
 - **Almost everyone sells something:**
   - Patanjali products

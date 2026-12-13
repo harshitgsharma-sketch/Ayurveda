@@ -4,6 +4,8 @@ Ayurveda's most practical gift is the idea that **the day has its own dosha rhyt
 
 ## 2.1 The dosha clock
 
+*Where this comes from:* the classics divide the day, the night and digestion into a beginning (Kapha), middle (Pitta) and end (Vata) (Aṣṭāṅga Hṛdaya Sū 1.8), with no clock hours. The fixed 4-hour blocks below are a modern rendering: they appear in 1990s books such as Vasant Lad's (1998) and a 1993 patent. Lad himself frames the first block as "from sunrise until about 10 a.m.". Treat the hours as a rough guide that shifts with sunrise.
+
 | Time | Dominant dosha | Nature of the time | Best used for |
 |------|---------------|--------------------|---------------|
 | 2–6 am | **Vata** | Light, subtle, mobile | Waking (ideally before or at sunrise), meditation, creativity, study |
@@ -55,7 +57,7 @@ Ayurveda's most practical gift is the idea that **the day has its own dosha rhyt
 
 ## 2.3 Abhyanga: daily self-oil massage
 
-Charaka lists Abhyanga as a daily practice that slows ageing, relieves fatigue and Vata, improves sleep and nourishes the skin.
+Vāgbhaṭa lists Abhyanga as a daily practice that slows ageing, relieves fatigue and Vata, improves sleep and nourishes the skin (Aṣṭāṅga Hṛdaya Sū 2.8). Charaka gives a similar list (Sū 5.85–89).
 
 **Choose your oil by dosha:**
 | Dosha | Oil | Temperature |
@@ -79,7 +81,7 @@ Charaka lists Abhyanga as a daily practice that slows ageing, relieves fatigue a
 
 ## 2.4 Movement (Vyāyāma)
 
-**Classical rule:** exercise to **half capacity** (*ardha-śakti*). Stop when you sweat lightly on the forehead, armpits and spine and breathe through the mouth. This prevents depletion. The modern equivalent is mostly moderate zone-2 work, plus strength.
+**Classical rule:** exercise to **half capacity** (*ardha-śakti*) at most. That is the ceiling for strong, well-fed people in winter and spring; everyone else, and every other season, should do less (Aṣṭāṅga Hṛdaya Sū 2.11–12). Stop when you sweat lightly on the forehead, armpits and spine and breathe through the mouth (these signs come from Ḍalhaṇa's commentary on Suśruta). This prevents depletion. The modern equivalent is mostly moderate zone-2 work, plus strength.
 
 | Dosha | Best | Moderate | Avoid in excess |
 |-------|------|----------|-----------------|

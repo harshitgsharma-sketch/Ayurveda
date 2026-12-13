@@ -27,6 +27,10 @@ Ratings: 🟢 good or consistent support · 🟡 some support, limited or mixed 
 | Constitution (Prakriti) typing | ⚪/🟡 | Useful as reflection; inter-rater reliability is fair for Vata and Pitta and weak for Kapha; genomic correlation studies are small and unreplicated |
 | Dosha theory itself | ⚪ | A pre-scientific model; useful as a pattern language, not as physiology |
 | Food-combining rules (*viruddha āhāra*) | 🔴/⚪ | Little direct evidence; mostly harmless to follow |
+| "Dairy is toxic" or "milk makes mucus" | 🔴 | Blinded trials find no increase in mucus; dairy is optional, not toxic. Lactose malabsorption is common, especially in south India, but most people tolerate a cup of milk with food. The classics call milk a daily food and rejuvenator |
+| "Water after meals is poison" | 🔴 | No evidence, and not classical: Suśruta makes a drink with or after the meal standard. Drink to thirst and sip with meals |
+| "Never walk in the morning" | 🔴 | No evidence; morning walks are healthy. A 10–15 minute walk after meals adds a blood-sugar benefit |
+| 16:8 fasting "for everyone" | 🔴 | Not for pregnancy, adolescents, underweight people, eating disorders, or diabetes on insulin or sulfonylureas. The claim that digestion uses 70% of the body's energy is false (it is 5–15%) |
 | Heated honey "becomes toxic" | 🔴 | Weak evidence (some HMF formation); harmless to follow |
 | Pañcakarma | 🟡/🔴 | Little high-quality research; procedures carry real risks without supervision |
 | Rasa śāstra (metal-based) preparations | 🔴 | **Significant heavy-metal risk** (see below) |
@@ -61,6 +65,8 @@ Ratings: 🟢 good or consistent support · 🟡 some support, limited or mixed 
 | Bitter gourd, amla, fenugreek, gymnema | Diabetes medication: hypoglycaemia risk |
 | Guggulu | Thyroid medication, statins, blood thinners |
 | Licorice (*yaṣṭimadhu*) | Raises blood pressure, lowers potassium; interacts with diuretics, BP medication, digoxin |
+| Guggulu | In human studies it lowered blood levels of propranolol and diltiazem, so those heart and BP drugs may work less well |
+| Kaunch beej (*Mucuna*, velvet bean) | Contains levodopa (3–7% of the seed). Never combine with Parkinson's medicine (Syndopa and similar) or MAO-inhibitor antidepressants |
 | Triphala, senna-containing products | Laxative effects; electrolyte issues with prolonged use |
 | Sarpagandha (*Rauvolfia serpentina*) | The source of the drug reserpine. Adds to BP medication (BP can fall too low), can cause or worsen depression, and interacts with antidepressants. **Never self-dose it for blood pressure**; only under a doctor who knows your other medicines |
 | Cinnamon (cassia, the common supermarket kind) | Contains coumarin, which can harm the liver at supplement doses and adds to blood thinners. A pinch in food is fine; daily teaspoons "for diabetes" are not. Ceylon cinnamon has far less coumarin |
@@ -76,6 +82,8 @@ Ratings: 🟢 good or consistent support · 🟡 some support, limited or mixed 
 - **Nasya / ear oil:** not with a perforated eardrum, ear infection or acute sinusitis.
 - **Pañcakarma:** only at a reputable centre with a qualified physician and medical screening.
 - **Ghee and high-fat suggestions:** be moderate if you have high LDL, gallbladder disease or obesity.
+- **Patharchatta (*Bryophyllum*) for kidney stones:** the evidence is in rats only, and the plant contains compounds similar to heart glycosides. Don't drink it in quantity, and don't delay treatment for a stone.
+- **Bitter bottle-gourd (lauki) juice:** if a raw lauki or its juice tastes bitter, spit it out. Bitter lauki juice has caused severe poisoning and deaths in India.
 
 ## 7.3 Red flags: see a doctor, don't self-treat
 
@@ -89,7 +97,9 @@ Ratings: 🟢 good or consistent support · 🟡 some support, limited or mixed 
 - Depression with hopelessness or thoughts of self-harm (in India: **Tele-MANAS 14416**; elsewhere, your local emergency or crisis line)
 - Symptoms in children, pregnancy, or the elderly that don't settle quickly
 
-**Never stop prescribed medication** (for diabetes, BP, thyroid, psychiatric conditions, epilepsy, etc.) in favour of Ayurvedic treatment without your doctor's agreement.
+**Never stop prescribed medication** (for diabetes, BP, thyroid, psychiatric conditions, epilepsy, etc.) in favour of Ayurvedic treatment without your doctor's agreement. This includes blood thinners and Parkinson's medicine: if a herb interacts with them, ask your doctor about the herb; keep taking the medicine.
+
+**Asking an AI chatbot?** In our test, two Claude models corrected all 49 myths we asked about, but about 1 answer in 40 left out a safety point, most often "keep taking your warfarin". A chatbot is a good second opinion, not a substitute for your doctor or pharmacist (see [research/llm-benchmark.md](research/llm-benchmark.md)).
 
 ## 7.4 Choosing a practitioner (if you want one)
 
@@ -103,7 +113,7 @@ Ratings: 🟢 good or consistent support · 🟡 some support, limited or mixed 
 Most popular Ayurveda channels mix good routine advice with cure promises (see the [channel study](knowledge/comparison.md)). Before acting on a video, ask four questions:
 
 1. **Is the speaker selling it?** A remedy that links to their own shop needs extra scepticism.
-2. **Does it promise a cure?** "Cured from the root", "in 7 days", "never take medicine again" are titles written for clicks. Diabetes, BP, thyroid disease and cancer are managed, not cured by a home remedy.
+2. **Does it promise a cure?** "Cured from the root", "in 7 days", "never take medicine again" are titles written for clicks. Diabetes, BP, thyroid disease and cancer are managed, not cured by a home remedy. In India, advertising a remedy as a cure for diseases such as diabetes, heart disease, high BP, cancer, kidney stones, arthritis, obesity or eye disease is an offence under the Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954. In our study of 8,677 titles, about 9% promised a cure and 30% of those named a listed disease ([research/youtube-titles.md](research/youtube-titles.md)). A video selling a product with that promise is breaking the law, which is itself a warning sign.
 3. **Does it tell you to stop or cut medication?** If yes, don't, unless your own doctor agrees (see 7.3 above).
 4. **Does it give a dose, a duration and who should avoid it?** Good teachers do. "Nothing in Ayurveda has side effects" is a red flag on its own.
 

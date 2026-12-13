@@ -6,11 +6,13 @@ The daily and seasonal practices are the foundation. This chapter covers the **d
 
 ## 6.1 The stages of life and their dosha
 
+The age bands below follow Suśruta (Sū 35): childhood to 16, middle age 16–70, old age after 70. Charaka puts the end of middle age at 60 (Vimāna 8.122). The boundaries are approximate either way, and the practical advice below starts Vata care at 60 because people age at different rates.
+
 | Stage | Approx. age | Dominant dosha | Focus |
 |-------|-------------|---------------|-------|
 | **Bāla** (childhood) | 0–16 | **Kapha**: growth, building tissue | Nourishment, routine, play; prone to colds and mucus |
-| **Madhya** (adulthood) | 16–60 | **Pitta**: drive, metabolism, ambition | Career, family. Watch for burnout, inflammation, ambition overriding health |
-| **Vṛddha** (elderhood) | 60+ | **Vata**: drying, lightening, the mind turning inward | Routine, warmth, oil, community, spiritual practice; protect joints, bones, digestion, memory |
+| **Madhya** (adulthood) | 16–70 | **Pitta**: drive, metabolism, ambition | Career, family. Watch for burnout, inflammation, ambition overriding health |
+| **Vṛddha** (elderhood) | 70+ | **Vata**: drying, lightening, the mind turning inward | Routine, warmth, oil, community, spiritual practice; protect joints, bones, digestion, memory |
 
 **Long-term implication:**
 - **20s–30s:** build Ojas and good habits while your recovery is fast. This is the "compound interest" period.
@@ -68,7 +70,8 @@ Ayurveda's deep cleansing is **Pañcakarma** (five actions: therapeutic vomiting
 **Important:** Pañcakarma is an intensive medical procedure. **Do it only at a reputable centre, with a qualified (e.g., BAMS/MD Ayurveda) physician, after medical screening.** Never do DIY purgation or emesis.
 
 ### Gentle home reset (safe for most healthy adults)
-A 3–7 day simplified routine, ideally at the spring and autumn transitions:
+A 3–7 day simplified routine, ideally at the spring and autumn transitions. This is a modern home practice, not classical Pañcakarma: Charaka's seasonal cleansing is physician-led *śodhana* (Sū 7.46), and the kitchari diet comes from 20th-century Western Ayurveda.
+
 
 | Day(s) | Practice |
 |--------|----------|

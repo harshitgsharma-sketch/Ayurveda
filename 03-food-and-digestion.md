@@ -6,7 +6,7 @@ In Ayurveda, **how, when and how much** you eat matters as much as **what** you 
 
 ## 3.1 The rules of eating (Āhāra Vidhi), from the classical texts
 
-These come from Charaka's *Aṣṭa Āhāra Vidhi Viśeṣa Āyatana* (eight factors of eating) and related rules. They are mostly free, take seconds, and work for every dosha.
+These draw on Charaka's *Aṣṭa Āhāra Vidhi Viśeṣa Āyatana* (eight factors of eating, Vimāna 1.21–22) and his ten eating rules (Vimāna 1.24–25). Some come from Suśruta Sū 46 (for example sipping water during the meal), and a few are modern additions: the 2–3 hour gap before sleep and the walk after meals are modern advice, and the classics don't say the midday meal must be the largest. They are mostly free, take seconds, and work for every dosha.
 
 | # | Rule | Micro-practice |
 |---|------|----------------|
@@ -89,6 +89,8 @@ Classically these are said to produce Ama. Modern evidence is limited, but many 
 ## 3.6 Core recipes
 
 ### Kitchari (the Ayurvedic reset meal)
+
+*Note:* using kitchari as a "cleanse" is a modern practice, popularised in the West from the 1990s (Lad 1998 describes a "five-day kitchari fast"). Classical *kṛsarā* (rice and pulse cooked together) is described as a heavy, Kapha-raising dish (Suśruta Sū 46), and classical seasonal cleansing is physician-led *śodhana*, not a home diet. A thin, well-spiced mung kitchari is still an easy meal when digestion is low.
 *Easy to digest, complete protein, balances all three doshas.*
 - ½ cup basmati rice + ½ cup split yellow mung dal, washed well
 - 1–2 tsp ghee; ½ tsp each cumin and mustard seed; a pinch of hing; ½ tsp turmeric; 1 tsp grated ginger; salt
