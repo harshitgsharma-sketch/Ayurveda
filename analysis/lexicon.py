@@ -42,8 +42,12 @@ RHETORIC = {
 }
 
 # ---------------------------------------------------------------- conditions
-# `dmra` marks diseases in the Schedule of India's Drugs and Magic Remedies (Objectionable Advertisements)
-# Act, 1954: advertising a remedy as curing them is an offence. See analysis/README.md for the list used.
+# `dmra` marks conditions covered by India's Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954:
+# its Schedule (diabetes, heart disease, high or low BP, cancer and tumours, kidney/gall/bladder stones,
+# Bright's disease, rheumatism, obesity, cataract/glaucoma/optical disorders, paralysis, epilepsy, sexual
+# impotence, uterine and menstrual disorders) plus s.3(b)-(c) (sexual capacity, menstrual disorders).
+# Not covered, so False: liver, piles, general skin, hair, cough/cold/asthma, thyroid (only goitre is listed),
+# sleep/stress. Schedule as reproduced on Wikipedia; verify against the India Code text before legal use.
 CONDITIONS = {
     'diabetes':    (r"diabet\w*|blood\s*sugar|sugar\s*(level|patient|control)|madhumeh|prameha|शुगर|मधुमेह|डायबिटी\w*|डाइबिटीज|ప్రమేహ|షుగర్|మధుమేహ|డయాబెటి", True),
     'bp':          (r"blood\s*pressure|\bb\.?p\.?\b|hypertension|बीपी|बी\.पी|ब्लड\s*प्रेशर|रक्तचाप|हाई\s*बीपी|రక్తపోటు|బీపీ", True),
@@ -52,18 +56,18 @@ CONDITIONS = {
     'cancer':      (r"cancer|tumou?r|कैंसर|कॅन्सर|ट्यूमर|గడ్డ|క్యాన్సర్", True),
     'kidney':      (r"kidney|creatinine|किडनी|गुर्दे|క్రియాటినిన్|కిడ్నీ", True),
     'stones':      (r"\bstones?\b|पथरी|రాళ్ల|రాళ్లు", True),
-    'liver':       (r"liver|hepat\w*|jaundice|पीलिया|लिवर|लीवर|యకృత్|లివర్|కామెర్ల", True),
+    'liver':       (r"liver|hepat\w*|jaundice|पीलिया|लिवर|लीवर|యకృత్|లివర్|కామెర్ల", False),
     'cholesterol': (r"cholesterol|triglycer\w*|कोलेस्ट्र\w*|కొలెస్ట్రాల్", False),
     'joints':      (r"arthritis|joint|knee|uric\s*acid|gout|sciatica|back\s*pain|गठिया|जोड़ों|जोड़ों|घुटन|घुटने|यूरिक|साइटिका|कमर\s*दर्द|కీళ్ల|మోకాళ్ల|నడుము\s*నొప్పి", True),
     'weight':      (r"weight\s*(loss|gain)|obesity|belly\s*fat|fat\s*loss|मोटापा|वजन|वज़न|चर्बी|బరువు|ఊబకాయం", True),
     'constipation':(r"constipat\w*|कब्ज|मलबद्ध|మలబద్ధక", False),
     'acidity':     (r"acidity|acid\s*reflux|gerd|heartburn|gas\b|bloat\w*|एसिडिटी|गैस|अम्लपित्त|పిత్తం|గ్యాస్|ఎసిడిటీ", False),
-    'piles':       (r"piles|haemorrhoid|hemorrhoid|fissure|fistula|बवासीर|भगंदर|మొలల", True),
-    'skin':        (r"\bskin\b|pimple|acne|eczema|psoria\w*|fungal|itch\w*|ringworm|vitiligo|leucoderma|मुंहासे|दाग|सोरायसिस|दाद|खुजली|सफेद\s*दाग|చర్మ|మొటిమల", True),
-    'hair':        (r"\bhair\b|bald\w*|dandruff|alopecia|बाल|गंजापन|रूसी|జుట్టు", True),
+    'piles':       (r"piles|haemorrhoid|hemorrhoid|fissure|fistula|बवासीर|भगंदर|మొలల", False),
+    'skin':        (r"\bskin\b|pimple|acne|eczema|psoria\w*|fungal|itch\w*|ringworm|vitiligo|leucoderma|मुंहासे|दाग|सोरायसिस|दाद|खुजली|सफेद\s*दाग|చర్మ|మొటిమల", False),
+    'hair':        (r"\bhair\b|bald\w*|dandruff|alopecia|बाल|गंजापन|रूसी|జుట్టు", False),
     'eyes':        (r"\beyes?\b|eyesight|glasses|vision|आंख|आँख|चश्मा|నేత్ర|కంటి|కళ్ల", True),
     'pcos':        (r"pcod|pcos|period|menstru\w*|leucorrh\w*|white\s*discharge|पीरियड|मासिक|ल्यूकोरिया|पीसीओडी|నెలసరి", True),
-    'respiratory': (r"asthma|cough|cold\b|sinus\w*|bronch\w*|allerg\w*|अस्थमा|दमा|खांसी|खाँसी|जुकाम|ज़ुकाम|साइनस|नजला|ఆస్తమా|దగ్గు|జలుబు", True),
+    'respiratory': (r"asthma|cough|cold\b|sinus\w*|bronch\w*|allerg\w*|अस्थमा|दमा|खांसी|खाँसी|जुकाम|ज़ुकाम|साइनस|नजला|ఆస్తమా|దగ్గు|జలుబు", False),
     'sexual':      (r"sexual|libido|stamina|sperm|infertil\w*|erectile|night\s*fall|मर्दाना|शीघ्रपतन|स्वप्नदोष|नपुंसक|बांझ|यौन|ताकत|శృంగార", True),
     'mental':      (r"stress|anxiety|depress\w*|insomnia|sleep|migraine|headache|memory|तनाव|चिंता|डिप्रेशन|नींद|माइग्रेन|सिरदर्द|याददाश्त|నిద్ర|తలనొప్పి|మైగ్రె", False),
     'immunity':    (r"immun\w*|इम्युनिटी|रोग\s*प्रतिरोधक|ఇమ్యూనిటీ", False),

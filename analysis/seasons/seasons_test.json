@@ -1,0 +1,3591 @@
+{
+ "meta": {
+  "algorithm": "ritu.py v1",
+  "thresholds": {
+   "COLD_TAU": 0.35,
+   "HOT_TAU": 0.8,
+   "WET_ABS_mm_day": 3.3,
+   "WET_REL": 1.25,
+   "MONSOON_RATIO": 3.0,
+   "PRAVRIT_FRAC": 0.5,
+   "SHARAD_MIN_days": 30,
+   "SHARAD_MIN_T": 18.0,
+   "TROPICAL_AMPLITUDE_C": 4.0,
+   "WARM_RAIN_T": 20.0,
+   "WARM_RAIN_TAU": 0.5,
+   "MIN_LEN_days": 21,
+   "SANDHI_HALF_days": 7
+  },
+  "units": {
+   "T": "C",
+   "P": "mm/day",
+   "RH": "%",
+   "W": "m/s at 2 m"
+  },
+  "data_source": "NASA POWER climatology API, 2001-2025, MERRA-2 grid (~0.5 x 0.625 deg)"
+ },
+ "cities": {
+  "Delhi": {
+   "input": {
+    "lat": 28.652,
+    "lon": 77.231,
+    "grid_elevation": 206.37,
+    "T": [
+     13.61,
+     17.4,
+     23.63,
+     30.44,
+     35.05,
+     35.88,
+     32.27,
+     29.79,
+     28.32,
+     25.18,
+     20.08,
+     15.24
+    ],
+    "P": [
+     0.53,
+     0.79,
+     0.58,
+     0.51,
+     1.07,
+     2.68,
+     7.0,
+     6.54,
+     4.04,
+     0.43,
+     0.12,
+     0.25
+    ],
+    "RH": [
+     44.2,
+     41.2,
+     32.92,
+     24.19,
+     23.38,
+     36.42,
+     62.72,
+     74.9,
+     69.39,
+     51.25,
+     43.34,
+     42.18
+    ],
+    "W": [
+     1.74,
+     1.88,
+     2.0,
+     2.22,
+     2.4,
+     2.52,
+     2.13,
+     1.8,
+     1.66,
+     1.39,
+     1.57,
+     1.69
+    ],
+    "source": "NASA POWER climatology 2001-2025 (MERRA-2)"
+   },
+   "amplitude_C": 21.3,
+   "weak_thermal_seasonality": false,
+   "tropical_mode": false,
+   "rain_seasonality_ratio": 22.0,
+   "monsoonal": true,
+   "coldest_day": "01-10",
+   "hottest_day": "06-06",
+   "wet_threshold_mm_day": 3.3,
+   "segments": [
+    {
+     "ritu": "Shishira",
+     "start": 9,
+     "days": 56,
+     "from": "01-10",
+     "to": "03-06"
+    },
+    {
+     "ritu": "Vasanta",
+     "start": 65,
+     "days": 46,
+     "from": "03-07",
+     "to": "04-21"
+    },
+    {
+     "ritu": "Grishma",
+     "start": 111,
+     "days": 58,
+     "from": "04-22",
+     "to": "06-18"
+    },
+    {
+     "ritu": "Varsha",
+     "start": 169,
+     "days": 95,
+     "from": "06-19",
+     "to": "09-21"
+    },
+    {
+     "ritu": "Sharad",
+     "start": 264,
+     "days": 46,
+     "from": "09-22",
+     "to": "11-06"
+    },
+    {
+     "ritu": "Hemanta",
+     "start": 310,
+     "days": 64,
+     "from": "11-07",
+     "to": "01-09"
+    }
+   ],
+   "sandhi": [
+    {
+     "into": "Shishira",
+     "from": "01-03",
+     "to": "01-16"
+    },
+    {
+     "into": "Vasanta",
+     "from": "02-28",
+     "to": "03-13"
+    },
+    {
+     "into": "Grishma",
+     "from": "04-15",
+     "to": "04-28"
+    },
+    {
+     "into": "Varsha",
+     "from": "06-12",
+     "to": "06-25"
+    },
+    {
+     "into": "Sharad",
+     "from": "09-15",
+     "to": "09-28"
+    },
+    {
+     "into": "Hemanta",
+     "from": "10-31",
+     "to": "11-13"
+    }
+   ],
+   "monthly_gunas": [
+    {
+     "month": "JAN",
+     "T": 13.61,
+     "P_mm_month": 16,
+     "RH": 44.2,
+     "W": 1.74,
+     "abs": {
+      "vata": 0.36,
+      "pitta": 0.0,
+      "kapha": 0.22
+     },
+     "local": {
+      "vata": 0.63,
+      "pitta": 0.01,
+      "kapha": 0.7
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "FEB",
+     "T": 17.4,
+     "P_mm_month": 24,
+     "RH": 41.2,
+     "W": 1.88,
+     "abs": {
+      "vata": 0.38,
+      "pitta": 0.0,
+      "kapha": 0.12
+     },
+     "local": {
+      "vata": 0.64,
+      "pitta": 0.16,
+      "kapha": 0.58
+     },
+     "dominant_local": "V"
+    },
+    {
+     "month": "MAR",
+     "T": 23.63,
+     "P_mm_month": 18,
+     "RH": 32.92,
+     "W": 2.0,
+     "abs": {
+      "vata": 0.47,
+      "pitta": 0.3,
+      "kapha": 0.04
+     },
+     "local": {
+      "vata": 0.64,
+      "pitta": 0.43,
+      "kapha": 0.37
+     },
+     "dominant_local": "V"
+    },
+    {
+     "month": "APR",
+     "T": 30.44,
+     "P_mm_month": 16,
+     "RH": 24.19,
+     "W": 2.22,
+     "abs": {
+      "vata": 0.59,
+      "pitta": 0.83,
+      "kapha": 0.04
+     },
+     "local": {
+      "vata": 0.66,
+      "pitta": 0.73,
+      "kapha": 0.16
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "MAY",
+     "T": 35.05,
+     "P_mm_month": 33,
+     "RH": 23.38,
+     "W": 2.4,
+     "abs": {
+      "vata": 0.67,
+      "pitta": 0.94,
+      "kapha": 0.08
+     },
+     "local": {
+      "vata": 0.65,
+      "pitta": 0.88,
+      "kapha": 0.1
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "JUN",
+     "T": 35.88,
+     "P_mm_month": 81,
+     "RH": 36.42,
+     "W": 2.52,
+     "abs": {
+      "vata": 0.57,
+      "pitta": 0.85,
+      "kapha": 0.19
+     },
+     "local": {
+      "vata": 0.56,
+      "pitta": 0.77,
+      "kapha": 0.23
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "JUL",
+     "T": 32.27,
+     "P_mm_month": 213,
+     "RH": 62.72,
+     "W": 2.13,
+     "abs": {
+      "vata": 0.22,
+      "pitta": 0.68,
+      "kapha": 0.4
+     },
+     "local": {
+      "vata": 0.36,
+      "pitta": 0.45,
+      "kapha": 0.54
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "AUG",
+     "T": 29.79,
+     "P_mm_month": 199,
+     "RH": 74.9,
+     "W": 1.8,
+     "abs": {
+      "vata": 0.08,
+      "pitta": 0.64,
+      "kapha": 0.39
+     },
+     "local": {
+      "vata": 0.21,
+      "pitta": 0.4,
+      "kapha": 0.63
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "SEP",
+     "T": 28.32,
+     "P_mm_month": 123,
+     "RH": 69.39,
+     "W": 1.66,
+     "abs": {
+      "vata": 0.0,
+      "pitta": 0.54,
+      "kapha": 0.24
+     },
+     "local": {
+      "vata": 0.22,
+      "pitta": 0.47,
+      "kapha": 0.62
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "OCT",
+     "T": 25.18,
+     "P_mm_month": 13,
+     "RH": 51.25,
+     "W": 1.39,
+     "abs": {
+      "vata": 0.08,
+      "pitta": 0.39,
+      "kapha": 0.05
+     },
+     "local": {
+      "vata": 0.3,
+      "pitta": 0.48,
+      "kapha": 0.54
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "NOV",
+     "T": 20.08,
+     "P_mm_month": 4,
+     "RH": 43.34,
+     "W": 1.57,
+     "abs": {
+      "vata": 0.18,
+      "pitta": 0.0,
+      "kapha": 0.01
+     },
+     "local": {
+      "vata": 0.48,
+      "pitta": 0.27,
+      "kapha": 0.57
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "DEC",
+     "T": 15.24,
+     "P_mm_month": 8,
+     "RH": 42.18,
+     "W": 1.69,
+     "abs": {
+      "vata": 0.31,
+      "pitta": 0.0,
+      "kapha": 0.16
+     },
+     "local": {
+      "vata": 0.59,
+      "pitta": 0.07,
+      "kapha": 0.66
+     },
+     "dominant_local": "K"
+    }
+   ],
+   "agreement_with_classical_calendar": 0.789
+  },
+  "Mumbai": {
+   "input": {
+    "lat": 19.073,
+    "lon": 72.883,
+    "grid_elevation": 97.15,
+    "T": [
+     23.19,
+     25.69,
+     28.69,
+     30.73,
+     31.19,
+     28.66,
+     26.63,
+     26.05,
+     26.19,
+     26.22,
+     24.63,
+     23.33
+    ],
+    "P": [
+     0.01,
+     0.08,
+     0.15,
+     0.09,
+     0.7,
+     17.83,
+     26.9,
+     19.55,
+     12.54,
+     3.36,
+     0.57,
+     0.15
+    ],
+    "RH": [
+     51.18,
+     44.45,
+     44.74,
+     52.5,
+     60.19,
+     79.51,
+     89.56,
+     90.36,
+     88.55,
+     77.57,
+     68.9,
+     59.83
+    ],
+    "W": [
+     2.02,
+     2.11,
+     2.22,
+     2.29,
+     2.85,
+     3.67,
+     4.01,
+     3.48,
+     2.29,
+     1.78,
+     1.96,
+     1.97
+    ],
+    "source": "NASA POWER climatology 2001-2025 (MERRA-2)"
+   },
+   "amplitude_C": 7.7,
+   "weak_thermal_seasonality": false,
+   "tropical_mode": false,
+   "rain_seasonality_ratio": 214.3,
+   "monsoonal": true,
+   "coldest_day": "01-02",
+   "hottest_day": "05-05",
+   "wet_threshold_mm_day": 8.6,
+   "segments": [
+    {
+     "ritu": "Shishira",
+     "start": 1,
+     "days": 46,
+     "from": "01-02",
+     "to": "02-16"
+    },
+    {
+     "ritu": "Vasanta",
+     "start": 47,
+     "days": 39,
+     "from": "02-17",
+     "to": "03-27"
+    },
+    {
+     "ritu": "Grishma",
+     "start": 86,
+     "days": 64,
+     "from": "03-28",
+     "to": "05-30"
+    },
+    {
+     "ritu": "Varsha",
+     "start": 150,
+     "days": 121,
+     "from": "05-31",
+     "to": "09-28"
+    },
+    {
+     "ritu": "Sharad",
+     "start": 271,
+     "days": 30,
+     "from": "09-29",
+     "to": "10-28"
+    },
+    {
+     "ritu": "Hemanta",
+     "start": 301,
+     "days": 65,
+     "from": "10-29",
+     "to": "01-01"
+    }
+   ],
+   "sandhi": [
+    {
+     "into": "Shishira",
+     "from": "12-26",
+     "to": "01-08"
+    },
+    {
+     "into": "Vasanta",
+     "from": "02-10",
+     "to": "02-23"
+    },
+    {
+     "into": "Grishma",
+     "from": "03-21",
+     "to": "04-03"
+    },
+    {
+     "into": "Varsha",
+     "from": "05-24",
+     "to": "06-06"
+    },
+    {
+     "into": "Sharad",
+     "from": "09-22",
+     "to": "10-05"
+    },
+    {
+     "into": "Hemanta",
+     "from": "10-22",
+     "to": "11-04"
+    }
+   ],
+   "monthly_gunas": [
+    {
+     "month": "JAN",
+     "T": 23.19,
+     "P_mm_month": 0,
+     "RH": 51.18,
+     "W": 2.02,
+     "abs": {
+      "vata": 0.1,
+      "pitta": 0.29,
+      "kapha": 0.0
+     },
+     "local": {
+      "vata": 0.63,
+      "pitta": 0.04,
+      "kapha": 0.56
+     },
+     "dominant_local": "V"
+    },
+    {
+     "month": "FEB",
+     "T": 25.69,
+     "P_mm_month": 2,
+     "RH": 44.45,
+     "W": 2.11,
+     "abs": {
+      "vata": 0.16,
+      "pitta": 0.48,
+      "kapha": 0.01
+     },
+     "local": {
+      "vata": 0.59,
+      "pitta": 0.33,
+      "kapha": 0.34
+     },
+     "dominant_local": "V"
+    },
+    {
+     "month": "MAR",
+     "T": 28.69,
+     "P_mm_month": 5,
+     "RH": 44.74,
+     "W": 2.22,
+     "abs": {
+      "vata": 0.17,
+      "pitta": 0.71,
+      "kapha": 0.01
+     },
+     "local": {
+      "vata": 0.49,
+      "pitta": 0.68,
+      "kapha": 0.17
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "APR",
+     "T": 30.73,
+     "P_mm_month": 3,
+     "RH": 52.5,
+     "W": 2.29,
+     "abs": {
+      "vata": 0.14,
+      "pitta": 0.87,
+      "kapha": 0.01
+     },
+     "local": {
+      "vata": 0.38,
+      "pitta": 0.94,
+      "kapha": 0.12
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "MAY",
+     "T": 31.19,
+     "P_mm_month": 21,
+     "RH": 60.19,
+     "W": 2.85,
+     "abs": {
+      "vata": 0.23,
+      "pitta": 0.77,
+      "kapha": 0.17
+     },
+     "local": {
+      "vata": 0.38,
+      "pitta": 0.92,
+      "kapha": 0.2
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "JUN",
+     "T": 28.66,
+     "P_mm_month": 542,
+     "RH": 79.51,
+     "W": 3.67,
+     "abs": {
+      "vata": 0.33,
+      "pitta": 0.61,
+      "kapha": 0.5
+     },
+     "local": {
+      "vata": 0.47,
+      "pitta": 0.46,
+      "kapha": 0.52
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "JUL",
+     "T": 26.63,
+     "P_mm_month": 818,
+     "RH": 89.56,
+     "W": 4.01,
+     "abs": {
+      "vata": 0.33,
+      "pitta": 0.56,
+      "kapha": 0.5
+     },
+     "local": {
+      "vata": 0.52,
+      "pitta": 0.23,
+      "kapha": 0.77
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "AUG",
+     "T": 26.05,
+     "P_mm_month": 594,
+     "RH": 90.36,
+     "W": 3.48,
+     "abs": {
+      "vata": 0.33,
+      "pitta": 0.51,
+      "kapha": 0.5
+     },
+     "local": {
+      "vata": 0.46,
+      "pitta": 0.23,
+      "kapha": 0.81
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "SEP",
+     "T": 26.19,
+     "P_mm_month": 381,
+     "RH": 88.55,
+     "W": 2.29,
+     "abs": {
+      "vata": 0.06,
+      "pitta": 0.5,
+      "kapha": 0.5
+     },
+     "local": {
+      "vata": 0.31,
+      "pitta": 0.29,
+      "kapha": 0.78
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "OCT",
+     "T": 26.22,
+     "P_mm_month": 102,
+     "RH": 77.57,
+     "W": 1.78,
+     "abs": {
+      "vata": 0.0,
+      "pitta": 0.42,
+      "kapha": 0.3
+     },
+     "local": {
+      "vata": 0.31,
+      "pitta": 0.33,
+      "kapha": 0.69
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "NOV",
+     "T": 24.63,
+     "P_mm_month": 17,
+     "RH": 68.9,
+     "W": 1.96,
+     "abs": {
+      "vata": 0.0,
+      "pitta": 0.37,
+      "kapha": 0.15
+     },
+     "local": {
+      "vata": 0.45,
+      "pitta": 0.18,
+      "kapha": 0.68
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "DEC",
+     "T": 23.33,
+     "P_mm_month": 5,
+     "RH": 59.83,
+     "W": 1.97,
+     "abs": {
+      "vata": 0.0,
+      "pitta": 0.29,
+      "kapha": 0.01
+     },
+     "local": {
+      "vata": 0.57,
+      "pitta": 0.03,
+      "kapha": 0.65
+     },
+     "dominant_local": "K"
+    }
+   ],
+   "agreement_with_classical_calendar": 0.553
+  },
+  "Chennai": {
+   "input": {
+    "lat": 13.088,
+    "lon": 80.278,
+    "grid_elevation": 48.95,
+    "T": [
+     24.09,
+     25.6,
+     28.43,
+     30.51,
+     31.51,
+     30.6,
+     29.7,
+     28.99,
+     28.28,
+     27.4,
+     25.76,
+     24.41
+    ],
+    "P": [
+     0.53,
+     0.2,
+     0.47,
+     0.88,
+     1.79,
+     2.26,
+     3.49,
+     4.27,
+     4.83,
+     8.5,
+     9.73,
+     4.06
+    ],
+    "RH": [
+     76.62,
+     71.27,
+     66.11,
+     65.91,
+     64.52,
+     64.37,
+     67.47,
+     72.41,
+     77.27,
+     79.96,
+     82.33,
+     80.41
+    ],
+    "W": [
+     2.8,
+     2.66,
+     2.94,
+     3.43,
+     3.6,
+     3.53,
+     3.46,
+     3.13,
+     2.59,
+     2.46,
+     3.25,
+     3.35
+    ],
+    "source": "NASA POWER climatology 2001-2025 (MERRA-2)"
+   },
+   "amplitude_C": 7.0,
+   "weak_thermal_seasonality": false,
+   "tropical_mode": false,
+   "rain_seasonality_ratio": 19.2,
+   "monsoonal": true,
+   "coldest_day": "01-06",
+   "hottest_day": "05-17",
+   "wet_threshold_mm_day": 4.29,
+   "segments": [
+    {
+     "ritu": "Shishira",
+     "start": 15,
+     "days": 41,
+     "from": "01-16",
+     "to": "02-25"
+    },
+    {
+     "ritu": "Vasanta",
+     "start": 56,
+     "days": 40,
+     "from": "02-26",
+     "to": "04-06"
+    },
+    {
+     "ritu": "Grishma",
+     "start": 96,
+     "days": 96,
+     "from": "04-07",
+     "to": "07-11"
+    },
+    {
+     "ritu": "Varsha",
+     "start": 192,
+     "days": 158,
+     "from": "07-12",
+     "to": "12-16"
+    },
+    {
+     "ritu": "Sharad",
+     "start": 350,
+     "days": 30,
+     "from": "12-17",
+     "to": "01-15"
+    }
+   ],
+   "sandhi": [
+    {
+     "into": "Shishira",
+     "from": "01-09",
+     "to": "01-22"
+    },
+    {
+     "into": "Vasanta",
+     "from": "02-19",
+     "to": "03-04"
+    },
+    {
+     "into": "Grishma",
+     "from": "03-31",
+     "to": "04-13"
+    },
+    {
+     "into": "Varsha",
+     "from": "07-05",
+     "to": "07-18"
+    },
+    {
+     "into": "Sharad",
+     "from": "12-10",
+     "to": "12-23"
+    }
+   ],
+   "monthly_gunas": [
+    {
+     "month": "JAN",
+     "T": 24.09,
+     "P_mm_month": 16,
+     "RH": 76.62,
+     "W": 2.8,
+     "abs": {
+      "vata": 0.06,
+      "pitta": 0.34,
+      "kapha": 0.27
+     },
+     "local": {
+      "vata": 0.54,
+      "pitta": 0.01,
+      "kapha": 0.84
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "FEB",
+     "T": 25.6,
+     "P_mm_month": 6,
+     "RH": 71.27,
+     "W": 2.66,
+     "abs": {
+      "vata": 0.02,
+      "pitta": 0.48,
+      "kapha": 0.19
+     },
+     "local": {
+      "vata": 0.52,
+      "pitta": 0.23,
+      "kapha": 0.58
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "MAR",
+     "T": 28.43,
+     "P_mm_month": 14,
+     "RH": 66.11,
+     "W": 2.94,
+     "abs": {
+      "vata": 0.09,
+      "pitta": 0.68,
+      "kapha": 0.11
+     },
+     "local": {
+      "vata": 0.57,
+      "pitta": 0.58,
+      "kapha": 0.28
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "APR",
+     "T": 30.51,
+     "P_mm_month": 27,
+     "RH": 65.91,
+     "W": 3.43,
+     "abs": {
+      "vata": 0.2,
+      "pitta": 0.83,
+      "kapha": 0.1
+     },
+     "local": {
+      "vata": 0.63,
+      "pitta": 0.84,
+      "kapha": 0.1
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "MAY",
+     "T": 31.51,
+     "P_mm_month": 54,
+     "RH": 64.52,
+     "W": 3.6,
+     "abs": {
+      "vata": 0.25,
+      "pitta": 0.86,
+      "kapha": 0.11
+     },
+     "local": {
+      "vata": 0.66,
+      "pitta": 0.92,
+      "kapha": 0.08
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "JUN",
+     "T": 30.6,
+     "P_mm_month": 69,
+     "RH": 64.37,
+     "W": 3.53,
+     "abs": {
+      "vata": 0.24,
+      "pitta": 0.78,
+      "kapha": 0.15
+     },
+     "local": {
+      "vata": 0.68,
+      "pitta": 0.8,
+      "kapha": 0.17
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "JUL",
+     "T": 29.7,
+     "P_mm_month": 106,
+     "RH": 67.47,
+     "W": 3.46,
+     "abs": {
+      "vata": 0.21,
+      "pitta": 0.67,
+      "kapha": 0.21
+     },
+     "local": {
+      "vata": 0.63,
+      "pitta": 0.64,
+      "kapha": 0.29
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "AUG",
+     "T": 28.99,
+     "P_mm_month": 130,
+     "RH": 72.41,
+     "W": 3.13,
+     "abs": {
+      "vata": 0.13,
+      "pitta": 0.59,
+      "kapha": 0.27
+     },
+     "local": {
+      "vata": 0.47,
+      "pitta": 0.53,
+      "kapha": 0.39
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "SEP",
+     "T": 28.28,
+     "P_mm_month": 147,
+     "RH": 77.27,
+     "W": 2.59,
+     "abs": {
+      "vata": 0.0,
+      "pitta": 0.57,
+      "kapha": 0.33
+     },
+     "local": {
+      "vata": 0.27,
+      "pitta": 0.41,
+      "kapha": 0.58
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "OCT",
+     "T": 27.4,
+     "P_mm_month": 258,
+     "RH": 79.96,
+     "W": 2.46,
+     "abs": {
+      "vata": 0.0,
+      "pitta": 0.53,
+      "kapha": 0.5
+     },
+     "local": {
+      "vata": 0.24,
+      "pitta": 0.24,
+      "kapha": 0.73
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "NOV",
+     "T": 25.76,
+     "P_mm_month": 296,
+     "RH": 82.33,
+     "W": 3.25,
+     "abs": {
+      "vata": 0.14,
+      "pitta": 0.43,
+      "kapha": 0.5
+     },
+     "local": {
+      "vata": 0.47,
+      "pitta": 0.11,
+      "kapha": 0.89
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "DEC",
+     "T": 24.41,
+     "P_mm_month": 123,
+     "RH": 80.41,
+     "W": 3.35,
+     "abs": {
+      "vata": 0.17,
+      "pitta": 0.33,
+      "kapha": 0.34
+     },
+     "local": {
+      "vata": 0.59,
+      "pitta": 0.03,
+      "kapha": 0.93
+     },
+     "dominant_local": "K"
+    }
+   ],
+   "agreement_with_classical_calendar": 0.504
+  },
+  "Bengaluru": {
+   "input": {
+    "lat": 12.972,
+    "lon": 77.594,
+    "grid_elevation": 841.72,
+    "T": [
+     21.1,
+     23.52,
+     26.75,
+     28.37,
+     26.97,
+     24.28,
+     23.54,
+     23.31,
+     23.15,
+     22.54,
+     21.14,
+     20.22
+    ],
+    "P": [
+     0.08,
+     0.16,
+     0.54,
+     1.91,
+     3.54,
+     2.54,
+     3.22,
+     3.63,
+     5.05,
+     4.54,
+     1.87,
+     0.48
+    ],
+    "RH": [
+     63.14,
+     50.77,
+     43.53,
+     48.73,
+     63.83,
+     74.67,
+     76.76,
+     78.69,
+     80.18,
+     81.01,
+     79.15,
+     73.63
+    ],
+    "W": [
+     2.42,
+     2.59,
+     2.62,
+     2.28,
+     2.64,
+     4.16,
+     4.49,
+     3.98,
+     2.8,
+     2.02,
+     2.3,
+     2.48
+    ],
+    "source": "NASA POWER climatology 2001-2025 (MERRA-2)"
+   },
+   "amplitude_C": 7.5,
+   "weak_thermal_seasonality": false,
+   "tropical_mode": false,
+   "rain_seasonality_ratio": 18.4,
+   "monsoonal": true,
+   "coldest_day": "12-16",
+   "hottest_day": "04-17",
+   "wet_threshold_mm_day": 3.3,
+   "segments": [
+    {
+     "ritu": "Vasanta",
+     "start": 39,
+     "days": 35,
+     "from": "02-09",
+     "to": "03-15"
+    },
+    {
+     "ritu": "Grishma",
+     "start": 74,
+     "days": 66,
+     "from": "03-16",
+     "to": "05-20"
+    },
+    {
+     "ritu": "Varsha",
+     "start": 140,
+     "days": 163,
+     "from": "05-21",
+     "to": "10-30"
+    },
+    {
+     "ritu": "Sharad",
+     "start": 303,
+     "days": 30,
+     "from": "10-31",
+     "to": "11-29"
+    },
+    {
+     "ritu": "Shishira",
+     "start": 333,
+     "days": 71,
+     "from": "11-30",
+     "to": "02-08"
+    }
+   ],
+   "sandhi": [
+    {
+     "into": "Vasanta",
+     "from": "02-02",
+     "to": "02-15"
+    },
+    {
+     "into": "Grishma",
+     "from": "03-09",
+     "to": "03-22"
+    },
+    {
+     "into": "Varsha",
+     "from": "05-14",
+     "to": "05-27"
+    },
+    {
+     "into": "Sharad",
+     "from": "10-24",
+     "to": "11-06"
+    },
+    {
+     "into": "Shishira",
+     "from": "11-23",
+     "to": "12-06"
+    }
+   ],
+   "monthly_gunas": [
+    {
+     "month": "JAN",
+     "T": 21.1,
+     "P_mm_month": 2,
+     "RH": 63.14,
+     "W": 2.42,
+     "abs": {
+      "vata": 0.0,
+      "pitta": 0.11,
+      "kapha": 0.05
+     },
+     "local": {
+      "vata": 0.51,
+      "pitta": 0.11,
+      "kapha": 0.69
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "FEB",
+     "T": 23.52,
+     "P_mm_month": 5,
+     "RH": 50.77,
+     "W": 2.59,
+     "abs": {
+      "vata": 0.13,
+      "pitta": 0.3,
+      "kapha": 0.01
+     },
+     "local": {
+      "vata": 0.53,
+      "pitta": 0.42,
+      "kapha": 0.37
+     },
+     "dominant_local": "V"
+    },
+    {
+     "month": "MAR",
+     "T": 26.75,
+     "P_mm_month": 16,
+     "RH": 43.53,
+     "W": 2.62,
+     "abs": {
+      "vata": 0.2,
+      "pitta": 0.53,
+      "kapha": 0.04
+     },
+     "local": {
+      "vata": 0.46,
+      "pitta": 0.76,
+      "kapha": 0.15
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "APR",
+     "T": 28.37,
+     "P_mm_month": 58,
+     "RH": 48.73,
+     "W": 2.28,
+     "abs": {
+      "vata": 0.11,
+      "pitta": 0.6,
+      "kapha": 0.12
+     },
+     "local": {
+      "vata": 0.32,
+      "pitta": 0.8,
+      "kapha": 0.2
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "MAY",
+     "T": 26.97,
+     "P_mm_month": 108,
+     "RH": 63.83,
+     "W": 2.64,
+     "abs": {
+      "vata": 0.09,
+      "pitta": 0.48,
+      "kapha": 0.2
+     },
+     "local": {
+      "vata": 0.31,
+      "pitta": 0.57,
+      "kapha": 0.4
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "JUN",
+     "T": 24.28,
+     "P_mm_month": 77,
+     "RH": 74.67,
+     "W": 4.16,
+     "abs": {
+      "vata": 0.33,
+      "pitta": 0.32,
+      "kapha": 0.23
+     },
+     "local": {
+      "vata": 0.5,
+      "pitta": 0.39,
+      "kapha": 0.63
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "JUL",
+     "T": 23.54,
+     "P_mm_month": 98,
+     "RH": 76.76,
+     "W": 4.49,
+     "abs": {
+      "vata": 0.33,
+      "pitta": 0.25,
+      "kapha": 0.28
+     },
+     "local": {
+      "vata": 0.56,
+      "pitta": 0.28,
+      "kapha": 0.73
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "AUG",
+     "T": 23.31,
+     "P_mm_month": 110,
+     "RH": 78.69,
+     "W": 3.98,
+     "abs": {
+      "vata": 0.33,
+      "pitta": 0.23,
+      "kapha": 0.31
+     },
+     "local": {
+      "vata": 0.49,
+      "pitta": 0.23,
+      "kapha": 0.78
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "SEP",
+     "T": 23.15,
+     "P_mm_month": 154,
+     "RH": 80.18,
+     "W": 2.8,
+     "abs": {
+      "vata": 0.11,
+      "pitta": 0.22,
+      "kapha": 0.34
+     },
+     "local": {
+      "vata": 0.33,
+      "pitta": 0.18,
+      "kapha": 0.82
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "OCT",
+     "T": 22.54,
+     "P_mm_month": 138,
+     "RH": 81.01,
+     "W": 2.02,
+     "abs": {
+      "vata": 0.0,
+      "pitta": 0.18,
+      "kapha": 0.34
+     },
+     "local": {
+      "vata": 0.25,
+      "pitta": 0.15,
+      "kapha": 0.87
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "NOV",
+     "T": 21.14,
+     "P_mm_month": 57,
+     "RH": 79.15,
+     "W": 2.3,
+     "abs": {
+      "vata": 0.0,
+      "pitta": 0.09,
+      "kapha": 0.31
+     },
+     "local": {
+      "vata": 0.34,
+      "pitta": 0.08,
+      "kapha": 0.92
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "DEC",
+     "T": 20.22,
+     "P_mm_month": 15,
+     "RH": 73.63,
+     "W": 2.48,
+     "abs": {
+      "vata": 0.0,
+      "pitta": 0.04,
+      "kapha": 0.22
+     },
+     "local": {
+      "vata": 0.45,
+      "pitta": 0.0,
+      "kapha": 0.89
+     },
+     "dominant_local": "K"
+    }
+   ],
+   "agreement_with_classical_calendar": 0.299
+  },
+  "Jaipur": {
+   "input": {
+    "lat": 26.92,
+    "lon": 75.788,
+    "grid_elevation": 405.74,
+    "T": [
+     14.51,
+     18.04,
+     23.9,
+     30.1,
+     34.21,
+     34.57,
+     31.17,
+     28.83,
+     28.08,
+     25.79,
+     21.09,
+     16.33
+    ],
+    "P": [
+     0.16,
+     0.34,
+     0.32,
+     0.33,
+     0.57,
+     2.04,
+     5.1,
+     5.55,
+     2.11,
+     0.33,
+     0.14,
+     0.11
+    ],
+    "RH": [
+     36.4,
+     32.05,
+     26.97,
+     21.27,
+     23.45,
+     38.37,
+     61.68,
+     72.88,
+     64.36,
+     42.99,
+     35.33,
+     34.61
+    ],
+    "W": [
+     1.63,
+     1.82,
+     2.01,
+     2.33,
+     3.09,
+     3.2,
+     2.79,
+     2.29,
+     2.02,
+     1.55,
+     1.48,
+     1.53
+    ],
+    "source": "NASA POWER climatology 2001-2025 (MERRA-2)"
+   },
+   "amplitude_C": 19.3,
+   "weak_thermal_seasonality": false,
+   "tropical_mode": false,
+   "rain_seasonality_ratio": 31.1,
+   "monsoonal": true,
+   "coldest_day": "01-11",
+   "hottest_day": "06-03",
+   "wet_threshold_mm_day": 3.3,
+   "segments": [
+    {
+     "ritu": "Shishira",
+     "start": 10,
+     "days": 54,
+     "from": "01-11",
+     "to": "03-05"
+    },
+    {
+     "ritu": "Vasanta",
+     "start": 64,
+     "days": 45,
+     "from": "03-06",
+     "to": "04-19"
+    },
+    {
+     "ritu": "Grishma",
+     "start": 109,
+     "days": 69,
+     "from": "04-20",
+     "to": "06-27"
+    },
+    {
+     "ritu": "Varsha",
+     "start": 178,
+     "days": 70,
+     "from": "06-28",
+     "to": "09-05"
+    },
+    {
+     "ritu": "Sharad",
+     "start": 248,
+     "days": 66,
+     "from": "09-06",
+     "to": "11-10"
+    },
+    {
+     "ritu": "Hemanta",
+     "start": 314,
+     "days": 61,
+     "from": "11-11",
+     "to": "01-10"
+    }
+   ],
+   "sandhi": [
+    {
+     "into": "Shishira",
+     "from": "01-04",
+     "to": "01-17"
+    },
+    {
+     "into": "Vasanta",
+     "from": "02-27",
+     "to": "03-12"
+    },
+    {
+     "into": "Grishma",
+     "from": "04-13",
+     "to": "04-26"
+    },
+    {
+     "into": "Varsha",
+     "from": "06-21",
+     "to": "07-04"
+    },
+    {
+     "into": "Sharad",
+     "from": "08-30",
+     "to": "09-12"
+    },
+    {
+     "into": "Hemanta",
+     "from": "11-04",
+     "to": "11-17"
+    }
+   ],
+   "monthly_gunas": [
+    {
+     "month": "JAN",
+     "T": 14.51,
+     "P_mm_month": 5,
+     "RH": 36.4,
+     "W": 1.63,
+     "abs": {
+      "vata": 0.38,
+      "pitta": 0.0,
+      "kapha": 0.17
+     },
+     "local": {
+      "vata": 0.6,
+      "pitta": 0.0,
+      "kapha": 0.64
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "FEB",
+     "T": 18.04,
+     "P_mm_month": 10,
+     "RH": 32.05,
+     "W": 1.82,
+     "abs": {
+      "vata": 0.35,
+      "pitta": 0.0,
+      "kapha": 0.07
+     },
+     "local": {
+      "vata": 0.61,
+      "pitta": 0.17,
+      "kapha": 0.52
+     },
+     "dominant_local": "V"
+    },
+    {
+     "month": "MAR",
+     "T": 23.9,
+     "P_mm_month": 10,
+     "RH": 26.97,
+     "W": 2.01,
+     "abs": {
+      "vata": 0.41,
+      "pitta": 0.32,
+      "kapha": 0.02
+     },
+     "local": {
+      "vata": 0.59,
+      "pitta": 0.45,
+      "kapha": 0.32
+     },
+     "dominant_local": "V"
+    },
+    {
+     "month": "APR",
+     "T": 30.1,
+     "P_mm_month": 10,
+     "RH": 21.27,
+     "W": 2.33,
+     "abs": {
+      "vata": 0.55,
+      "pitta": 0.81,
+      "kapha": 0.02
+     },
+     "local": {
+      "vata": 0.59,
+      "pitta": 0.75,
+      "kapha": 0.14
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "MAY",
+     "T": 34.21,
+     "P_mm_month": 17,
+     "RH": 23.45,
+     "W": 3.09,
+     "abs": {
+      "vata": 0.67,
+      "pitta": 0.96,
+      "kapha": 0.05
+     },
+     "local": {
+      "vata": 0.63,
+      "pitta": 0.91,
+      "kapha": 0.08
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "JUN",
+     "T": 34.57,
+     "P_mm_month": 62,
+     "RH": 38.37,
+     "W": 3.2,
+     "abs": {
+      "vata": 0.56,
+      "pitta": 0.89,
+      "kapha": 0.14
+     },
+     "local": {
+      "vata": 0.55,
+      "pitta": 0.78,
+      "kapha": 0.22
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "JUL",
+     "T": 31.17,
+     "P_mm_month": 155,
+     "RH": 61.68,
+     "W": 2.79,
+     "abs": {
+      "vata": 0.33,
+      "pitta": 0.72,
+      "kapha": 0.3
+     },
+     "local": {
+      "vata": 0.38,
+      "pitta": 0.47,
+      "kapha": 0.52
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "AUG",
+     "T": 28.83,
+     "P_mm_month": 169,
+     "RH": 72.88,
+     "W": 2.29,
+     "abs": {
+      "vata": 0.19,
+      "pitta": 0.56,
+      "kapha": 0.32
+     },
+     "local": {
+      "vata": 0.26,
+      "pitta": 0.38,
+      "kapha": 0.64
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "SEP",
+     "T": 28.08,
+     "P_mm_month": 64,
+     "RH": 64.36,
+     "W": 2.02,
+     "abs": {
+      "vata": 0.06,
+      "pitta": 0.58,
+      "kapha": 0.14
+     },
+     "local": {
+      "vata": 0.27,
+      "pitta": 0.52,
+      "kapha": 0.59
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "OCT",
+     "T": 25.79,
+     "P_mm_month": 10,
+     "RH": 42.99,
+     "W": 1.55,
+     "abs": {
+      "vata": 0.17,
+      "pitta": 0.44,
+      "kapha": 0.03
+     },
+     "local": {
+      "vata": 0.35,
+      "pitta": 0.52,
+      "kapha": 0.47
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "NOV",
+     "T": 21.09,
+     "P_mm_month": 4,
+     "RH": 35.33,
+     "W": 1.48,
+     "abs": {
+      "vata": 0.27,
+      "pitta": 0.08,
+      "kapha": 0.01
+     },
+     "local": {
+      "vata": 0.47,
+      "pitta": 0.3,
+      "kapha": 0.49
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "DEC",
+     "T": 16.33,
+     "P_mm_month": 3,
+     "RH": 34.61,
+     "W": 1.53,
+     "abs": {
+      "vata": 0.35,
+      "pitta": 0.0,
+      "kapha": 0.12
+     },
+     "local": {
+      "vata": 0.56,
+      "pitta": 0.08,
+      "kapha": 0.59
+     },
+     "dominant_local": "K"
+    }
+   ],
+   "agreement_with_classical_calendar": 0.814
+  },
+  "Varanasi": {
+   "input": {
+    "lat": 25.317,
+    "lon": 83.01,
+    "grid_elevation": 77.2,
+    "T": [
+     16.06,
+     20.3,
+     26.47,
+     32.62,
+     36.0,
+     35.64,
+     30.8,
+     29.34,
+     28.26,
+     25.78,
+     21.17,
+     16.94
+    ],
+    "P": [
+     0.4,
+     0.49,
+     0.31,
+     0.37,
+     0.73,
+     3.65,
+     8.03,
+     6.45,
+     4.86,
+     1.08,
+     0.06,
+     0.16
+    ],
+    "RH": [
+     46.45,
+     40.73,
+     28.87,
+     22.02,
+     26.39,
+     43.49,
+     73.92,
+     81.85,
+     81.28,
+     68.43,
+     57.52,
+     50.73
+    ],
+    "W": [
+     1.66,
+     1.84,
+     2.03,
+     2.2,
+     2.46,
+     2.91,
+     2.66,
+     2.12,
+     1.92,
+     1.39,
+     1.4,
+     1.51
+    ],
+    "source": "NASA POWER climatology 2001-2025 (MERRA-2)"
+   },
+   "amplitude_C": 19.4,
+   "weak_thermal_seasonality": false,
+   "tropical_mode": false,
+   "rain_seasonality_ratio": 36.5,
+   "monsoonal": true,
+   "coldest_day": "01-06",
+   "hottest_day": "05-29",
+   "wet_threshold_mm_day": 3.3,
+   "segments": [
+    {
+     "ritu": "Shishira",
+     "start": 5,
+     "days": 54,
+     "from": "01-06",
+     "to": "02-28"
+    },
+    {
+     "ritu": "Vasanta",
+     "start": 59,
+     "days": 44,
+     "from": "03-01",
+     "to": "04-13"
+    },
+    {
+     "ritu": "Grishma",
+     "start": 103,
+     "days": 58,
+     "from": "04-14",
+     "to": "06-10"
+    },
+    {
+     "ritu": "Varsha",
+     "start": 161,
+     "days": 110,
+     "from": "06-11",
+     "to": "09-28"
+    },
+    {
+     "ritu": "Sharad",
+     "start": 271,
+     "days": 34,
+     "from": "09-29",
+     "to": "11-01"
+    },
+    {
+     "ritu": "Hemanta",
+     "start": 305,
+     "days": 65,
+     "from": "11-02",
+     "to": "01-05"
+    }
+   ],
+   "sandhi": [
+    {
+     "into": "Shishira",
+     "from": "12-30",
+     "to": "01-12"
+    },
+    {
+     "into": "Vasanta",
+     "from": "02-22",
+     "to": "03-07"
+    },
+    {
+     "into": "Grishma",
+     "from": "04-07",
+     "to": "04-20"
+    },
+    {
+     "into": "Varsha",
+     "from": "06-04",
+     "to": "06-17"
+    },
+    {
+     "into": "Sharad",
+     "from": "09-22",
+     "to": "10-05"
+    },
+    {
+     "into": "Hemanta",
+     "from": "10-26",
+     "to": "11-08"
+    }
+   ],
+   "monthly_gunas": [
+    {
+     "month": "JAN",
+     "T": 16.06,
+     "P_mm_month": 12,
+     "RH": 46.45,
+     "W": 1.66,
+     "abs": {
+      "vata": 0.23,
+      "pitta": 0.0,
+      "kapha": 0.13
+     },
+     "local": {
+      "vata": 0.59,
+      "pitta": 0.02,
+      "kapha": 0.69
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "FEB",
+     "T": 20.3,
+     "P_mm_month": 15,
+     "RH": 40.73,
+     "W": 1.84,
+     "abs": {
+      "vata": 0.28,
+      "pitta": 0.05,
+      "kapha": 0.03
+     },
+     "local": {
+      "vata": 0.6,
+      "pitta": 0.21,
+      "kapha": 0.53
+     },
+     "dominant_local": "V"
+    },
+    {
+     "month": "MAR",
+     "T": 26.47,
+     "P_mm_month": 9,
+     "RH": 28.87,
+     "W": 2.03,
+     "abs": {
+      "vata": 0.47,
+      "pitta": 0.53,
+      "kapha": 0.02
+     },
+     "local": {
+      "vata": 0.61,
+      "pitta": 0.51,
+      "kapha": 0.3
+     },
+     "dominant_local": "V"
+    },
+    {
+     "month": "APR",
+     "T": 32.62,
+     "P_mm_month": 11,
+     "RH": 22.02,
+     "W": 2.2,
+     "abs": {
+      "vata": 0.54,
+      "pitta": 0.98,
+      "kapha": 0.03
+     },
+     "local": {
+      "vata": 0.58,
+      "pitta": 0.8,
+      "kapha": 0.11
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "MAY",
+     "T": 36.0,
+     "P_mm_month": 22,
+     "RH": 26.39,
+     "W": 2.46,
+     "abs": {
+      "vata": 0.66,
+      "pitta": 0.95,
+      "kapha": 0.07
+     },
+     "local": {
+      "vata": 0.57,
+      "pitta": 0.92,
+      "kapha": 0.07
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "JUN",
+     "T": 35.64,
+     "P_mm_month": 111,
+     "RH": 43.49,
+     "W": 2.91,
+     "abs": {
+      "vata": 0.49,
+      "pitta": 0.81,
+      "kapha": 0.24
+     },
+     "local": {
+      "vata": 0.55,
+      "pitta": 0.71,
+      "kapha": 0.28
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "JUL",
+     "T": 30.8,
+     "P_mm_month": 244,
+     "RH": 73.92,
+     "W": 2.66,
+     "abs": {
+      "vata": 0.33,
+      "pitta": 0.7,
+      "kapha": 0.45
+     },
+     "local": {
+      "vata": 0.43,
+      "pitta": 0.39,
+      "kapha": 0.61
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "AUG",
+     "T": 29.34,
+     "P_mm_month": 196,
+     "RH": 81.85,
+     "W": 2.12,
+     "abs": {
+      "vata": 0.19,
+      "pitta": 0.69,
+      "kapha": 0.4
+     },
+     "local": {
+      "vata": 0.29,
+      "pitta": 0.38,
+      "kapha": 0.66
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "SEP",
+     "T": 28.26,
+     "P_mm_month": 148,
+     "RH": 81.28,
+     "W": 1.92,
+     "abs": {
+      "vata": 0.07,
+      "pitta": 0.58,
+      "kapha": 0.33
+     },
+     "local": {
+      "vata": 0.26,
+      "pitta": 0.42,
+      "kapha": 0.68
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "OCT",
+     "T": 25.78,
+     "P_mm_month": 33,
+     "RH": 68.43,
+     "W": 1.39,
+     "abs": {
+      "vata": 0.0,
+      "pitta": 0.43,
+      "kapha": 0.14
+     },
+     "local": {
+      "vata": 0.27,
+      "pitta": 0.43,
+      "kapha": 0.66
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "NOV",
+     "T": 21.17,
+     "P_mm_month": 2,
+     "RH": 57.52,
+     "W": 1.4,
+     "abs": {
+      "vata": 0.02,
+      "pitta": 0.09,
+      "kapha": 0.01
+     },
+     "local": {
+      "vata": 0.39,
+      "pitta": 0.24,
+      "kapha": 0.67
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "DEC",
+     "T": 16.94,
+     "P_mm_month": 5,
+     "RH": 50.73,
+     "W": 1.51,
+     "abs": {
+      "vata": 0.16,
+      "pitta": 0.0,
+      "kapha": 0.1
+     },
+     "local": {
+      "vata": 0.52,
+      "pitta": 0.05,
+      "kapha": 0.71
+     },
+     "dominant_local": "K"
+    }
+   ],
+   "agreement_with_classical_calendar": 0.685
+  },
+  "Singapore": {
+   "input": {
+    "lat": 1.367,
+    "lon": 103.8,
+    "grid_elevation": 25.8,
+    "T": [
+     25.94,
+     26.17,
+     27.01,
+     27.82,
+     28.08,
+     27.59,
+     27.14,
+     27.09,
+     27.15,
+     27.31,
+     26.94,
+     26.29
+    ],
+    "P": [
+     7.57,
+     3.62,
+     5.43,
+     6.43,
+     6.41,
+     5.45,
+     5.62,
+     5.58,
+     5.56,
+     6.76,
+     9.44,
+     9.69
+    ],
+    "RH": [
+     87.99,
+     86.05,
+     84.03,
+     82.22,
+     82.73,
+     83.76,
+     84.73,
+     84.44,
+     83.45,
+     82.52,
+     85.05,
+     88.21
+    ],
+    "W": [
+     2.61,
+     2.61,
+     1.98,
+     1.49,
+     1.59,
+     1.87,
+     2.07,
+     2.16,
+     1.92,
+     1.61,
+     1.6,
+     2.26
+    ],
+    "source": "NASA POWER climatology 2001-2025 (MERRA-2)"
+   },
+   "amplitude_C": 2.0,
+   "weak_thermal_seasonality": true,
+   "tropical_mode": true,
+   "rain_seasonality_ratio": 1.8,
+   "monsoonal": false,
+   "coldest_day": "01-19",
+   "hottest_day": "05-11",
+   "wet_threshold_mm_day": 8.09,
+   "segments": [
+    {
+     "ritu": "Grishma",
+     "start": 75,
+     "days": 238,
+     "from": "03-17",
+     "to": "11-09"
+    },
+    {
+     "ritu": "Hemanta",
+     "start": 313,
+     "days": 127,
+     "from": "11-10",
+     "to": "03-16"
+    }
+   ],
+   "sandhi": [
+    {
+     "into": "Grishma",
+     "from": "03-10",
+     "to": "03-23"
+    },
+    {
+     "into": "Hemanta",
+     "from": "11-03",
+     "to": "11-16"
+    }
+   ],
+   "monthly_gunas": [
+    {
+     "month": "JAN",
+     "T": 25.94,
+     "P_mm_month": 230,
+     "RH": 87.99,
+     "W": 2.61,
+     "abs": {
+      "vata": 0.33,
+      "pitta": 0.49,
+      "kapha": 0.46
+     },
+     "local": {
+      "vata": 0.67,
+      "pitta": 0.0,
+      "kapha": 0.97
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "FEB",
+     "T": 26.17,
+     "P_mm_month": 110,
+     "RH": 86.05,
+     "W": 2.61,
+     "abs": {
+      "vata": 0.33,
+      "pitta": 0.49,
+      "kapha": 0.43
+     },
+     "local": {
+      "vata": 0.72,
+      "pitta": 0.12,
+      "kapha": 0.75
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "MAR",
+     "T": 27.01,
+     "P_mm_month": 165,
+     "RH": 84.03,
+     "W": 1.98,
+     "abs": {
+      "vata": 0.13,
+      "pitta": 0.54,
+      "kapha": 0.4
+     },
+     "local": {
+      "vata": 0.55,
+      "pitta": 0.45,
+      "kapha": 0.39
+     },
+     "dominant_local": "V"
+    },
+    {
+     "month": "APR",
+     "T": 27.82,
+     "P_mm_month": 195,
+     "RH": 82.22,
+     "W": 1.49,
+     "abs": {
+      "vata": 0.0,
+      "pitta": 0.58,
+      "kapha": 0.39
+     },
+     "local": {
+      "vata": 0.38,
+      "pitta": 0.71,
+      "kapha": 0.25
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "MAY",
+     "T": 28.08,
+     "P_mm_month": 195,
+     "RH": 82.73,
+     "W": 1.59,
+     "abs": {
+      "vata": 0.0,
+      "pitta": 0.6,
+      "kapha": 0.39
+     },
+     "local": {
+      "vata": 0.34,
+      "pitta": 0.81,
+      "kapha": 0.19
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "JUN",
+     "T": 27.59,
+     "P_mm_month": 166,
+     "RH": 83.76,
+     "W": 1.87,
+     "abs": {
+      "vata": 0.08,
+      "pitta": 0.58,
+      "kapha": 0.4
+     },
+     "local": {
+      "vata": 0.43,
+      "pitta": 0.7,
+      "kapha": 0.23
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "JUL",
+     "T": 27.14,
+     "P_mm_month": 171,
+     "RH": 84.73,
+     "W": 2.07,
+     "abs": {
+      "vata": 0.16,
+      "pitta": 0.56,
+      "kapha": 0.41
+     },
+     "local": {
+      "vata": 0.5,
+      "pitta": 0.52,
+      "kapha": 0.39
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "AUG",
+     "T": 27.09,
+     "P_mm_month": 170,
+     "RH": 84.44,
+     "W": 2.16,
+     "abs": {
+      "vata": 0.18,
+      "pitta": 0.55,
+      "kapha": 0.41
+     },
+     "local": {
+      "vata": 0.55,
+      "pitta": 0.48,
+      "kapha": 0.39
+     },
+     "dominant_local": "V"
+    },
+    {
+     "month": "SEP",
+     "T": 27.15,
+     "P_mm_month": 169,
+     "RH": 83.45,
+     "W": 1.92,
+     "abs": {
+      "vata": 0.09,
+      "pitta": 0.54,
+      "kapha": 0.39
+     },
+     "local": {
+      "vata": 0.53,
+      "pitta": 0.5,
+      "kapha": 0.35
+     },
+     "dominant_local": "V"
+    },
+    {
+     "month": "OCT",
+     "T": 27.31,
+     "P_mm_month": 206,
+     "RH": 82.52,
+     "W": 1.61,
+     "abs": {
+      "vata": 0.0,
+      "pitta": 0.55,
+      "kapha": 0.43
+     },
+     "local": {
+      "vata": 0.46,
+      "pitta": 0.46,
+      "kapha": 0.44
+     },
+     "dominant_local": "V"
+    },
+    {
+     "month": "NOV",
+     "T": 26.94,
+     "P_mm_month": 287,
+     "RH": 85.05,
+     "W": 1.6,
+     "abs": {
+      "vata": 0.0,
+      "pitta": 0.54,
+      "kapha": 0.5
+     },
+     "local": {
+      "vata": 0.41,
+      "pitta": 0.24,
+      "kapha": 0.74
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "DEC",
+     "T": 26.29,
+     "P_mm_month": 295,
+     "RH": 88.21,
+     "W": 2.26,
+     "abs": {
+      "vata": 0.23,
+      "pitta": 0.51,
+      "kapha": 0.5
+     },
+     "local": {
+      "vata": 0.51,
+      "pitta": 0.08,
+      "kapha": 0.9
+     },
+     "dominant_local": "K"
+    }
+   ],
+   "agreement_with_classical_calendar": 0.334
+  },
+  "Sydney": {
+   "input": {
+    "lat": -33.868,
+    "lon": 151.207,
+    "grid_elevation": 31.72,
+    "T": [
+     22.93,
+     22.75,
+     21.8,
+     19.82,
+     17.13,
+     15.05,
+     14.0,
+     14.47,
+     16.55,
+     18.41,
+     19.93,
+     21.38
+    ],
+    "P": [
+     2.69,
+     4.75,
+     3.37,
+     2.44,
+     1.73,
+     2.89,
+     1.43,
+     1.5,
+     1.43,
+     2.07,
+     2.76,
+     2.32
+    ],
+    "RH": [
+     75.1,
+     76.67,
+     74.93,
+     73.17,
+     71.09,
+     74.47,
+     72.21,
+     68.97,
+     68.35,
+     69.56,
+     72.84,
+     73.23
+    ],
+    "W": [
+     3.21,
+     3.23,
+     3.16,
+     3.04,
+     3.22,
+     3.37,
+     3.34,
+     3.38,
+     3.17,
+     3.12,
+     3.18,
+     3.14
+    ],
+    "source": "NASA POWER climatology 2001-2025 (MERRA-2)"
+   },
+   "amplitude_C": 8.7,
+   "weak_thermal_seasonality": false,
+   "tropical_mode": false,
+   "rain_seasonality_ratio": 2.5,
+   "monsoonal": false,
+   "coldest_day": "07-22",
+   "hottest_day": "01-28",
+   "wet_threshold_mm_day": 3.3,
+   "segments": [
+    {
+     "ritu": "Sharad",
+     "start": 85,
+     "days": 51,
+     "from": "03-27",
+     "to": "05-16"
+    },
+    {
+     "ritu": "Hemanta",
+     "start": 136,
+     "days": 66,
+     "from": "05-17",
+     "to": "07-21"
+    },
+    {
+     "ritu": "Shishira",
+     "start": 202,
+     "days": 67,
+     "from": "07-22",
+     "to": "09-26"
+    },
+    {
+     "ritu": "Vasanta",
+     "start": 269,
+     "days": 75,
+     "from": "09-27",
+     "to": "12-10"
+    },
+    {
+     "ritu": "Grishma",
+     "start": 344,
+     "days": 106,
+     "from": "12-11",
+     "to": "03-26"
+    }
+   ],
+   "sandhi": [
+    {
+     "into": "Sharad",
+     "from": "03-20",
+     "to": "04-02"
+    },
+    {
+     "into": "Hemanta",
+     "from": "05-10",
+     "to": "05-23"
+    },
+    {
+     "into": "Shishira",
+     "from": "07-15",
+     "to": "07-28"
+    },
+    {
+     "into": "Vasanta",
+     "from": "09-20",
+     "to": "10-03"
+    },
+    {
+     "into": "Grishma",
+     "from": "12-04",
+     "to": "12-17"
+    }
+   ],
+   "monthly_gunas": [
+    {
+     "month": "JAN",
+     "T": 22.93,
+     "P_mm_month": 82,
+     "RH": 75.1,
+     "W": 3.21,
+     "abs": {
+      "vata": 0.12,
+      "pitta": 0.19,
+      "kapha": 0.25
+     },
+     "local": {
+      "vata": 0.2,
+      "pitta": 0.73,
+      "kapha": 0.43
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "FEB",
+     "T": 22.75,
+     "P_mm_month": 144,
+     "RH": 76.67,
+     "W": 3.23,
+     "abs": {
+      "vata": 0.13,
+      "pitta": 0.18,
+      "kapha": 0.27
+     },
+     "local": {
+      "vata": 0.17,
+      "pitta": 0.49,
+      "kapha": 0.51
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "MAR",
+     "T": 21.8,
+     "P_mm_month": 102,
+     "RH": 74.93,
+     "W": 3.16,
+     "abs": {
+      "vata": 0.11,
+      "pitta": 0.12,
+      "kapha": 0.25
+     },
+     "local": {
+      "vata": 0.19,
+      "pitta": 0.57,
+      "kapha": 0.48
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "APR",
+     "T": 19.82,
+     "P_mm_month": 74,
+     "RH": 73.17,
+     "W": 3.04,
+     "abs": {
+      "vata": 0.1,
+      "pitta": 0.0,
+      "kapha": 0.23
+     },
+     "local": {
+      "vata": 0.26,
+      "pitta": 0.53,
+      "kapha": 0.48
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "MAY",
+     "T": 17.13,
+     "P_mm_month": 53,
+     "RH": 71.09,
+     "W": 3.22,
+     "abs": {
+      "vata": 0.19,
+      "pitta": 0.0,
+      "kapha": 0.29
+     },
+     "local": {
+      "vata": 0.57,
+      "pitta": 0.32,
+      "kapha": 0.53
+     },
+     "dominant_local": "V"
+    },
+    {
+     "month": "JUN",
+     "T": 15.05,
+     "P_mm_month": 88,
+     "RH": 74.47,
+     "W": 3.37,
+     "abs": {
+      "vata": 0.27,
+      "pitta": 0.0,
+      "kapha": 0.39
+     },
+     "local": {
+      "vata": 0.72,
+      "pitta": 0.09,
+      "kapha": 0.78
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "JUL",
+     "T": 14.0,
+     "P_mm_month": 43,
+     "RH": 72.21,
+     "W": 3.34,
+     "abs": {
+      "vata": 0.29,
+      "pitta": 0.0,
+      "kapha": 0.4
+     },
+     "local": {
+      "vata": 0.83,
+      "pitta": 0.0,
+      "kapha": 0.73
+     },
+     "dominant_local": "V"
+    },
+    {
+     "month": "AUG",
+     "T": 14.47,
+     "P_mm_month": 46,
+     "RH": 68.97,
+     "W": 3.38,
+     "abs": {
+      "vata": 0.28,
+      "pitta": 0.0,
+      "kapha": 0.33
+     },
+     "local": {
+      "vata": 0.93,
+      "pitta": 0.06,
+      "kapha": 0.52
+     },
+     "dominant_local": "V"
+    },
+    {
+     "month": "SEP",
+     "T": 16.55,
+     "P_mm_month": 43,
+     "RH": 68.35,
+     "W": 3.17,
+     "abs": {
+      "vata": 0.2,
+      "pitta": 0.0,
+      "kapha": 0.26
+     },
+     "local": {
+      "vata": 0.7,
+      "pitta": 0.27,
+      "kapha": 0.37
+     },
+     "dominant_local": "V"
+    },
+    {
+     "month": "OCT",
+     "T": 18.41,
+     "P_mm_month": 63,
+     "RH": 69.56,
+     "W": 3.12,
+     "abs": {
+      "vata": 0.14,
+      "pitta": 0.0,
+      "kapha": 0.22
+     },
+     "local": {
+      "vata": 0.52,
+      "pitta": 0.43,
+      "kapha": 0.37
+     },
+     "dominant_local": "V"
+    },
+    {
+     "month": "NOV",
+     "T": 19.93,
+     "P_mm_month": 84,
+     "RH": 72.84,
+     "W": 3.18,
+     "abs": {
+      "vata": 0.11,
+      "pitta": 0.0,
+      "kapha": 0.21
+     },
+     "local": {
+      "vata": 0.38,
+      "pitta": 0.53,
+      "kapha": 0.42
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "DEC",
+     "T": 21.38,
+     "P_mm_month": 71,
+     "RH": 73.23,
+     "W": 3.14,
+     "abs": {
+      "vata": 0.11,
+      "pitta": 0.1,
+      "kapha": 0.22
+     },
+     "local": {
+      "vata": 0.27,
+      "pitta": 0.69,
+      "kapha": 0.4
+     },
+     "dominant_local": "P"
+    }
+   ],
+   "agreement_with_classical_calendar": 0.666
+  },
+  "London": {
+   "input": {
+    "lat": 51.509,
+    "lon": -0.126,
+    "grid_elevation": 73.15,
+    "T": [
+     4.14,
+     4.27,
+     6.09,
+     9.02,
+     12.27,
+     15.48,
+     17.63,
+     17.31,
+     14.65,
+     11.29,
+     7.33,
+     4.79
+    ],
+    "P": [
+     2.1,
+     1.92,
+     1.61,
+     1.39,
+     1.76,
+     1.86,
+     1.92,
+     2.12,
+     1.48,
+     2.37,
+     2.45,
+     2.3
+    ],
+    "RH": [
+     93.25,
+     90.04,
+     85.87,
+     81.3,
+     79.26,
+     77.84,
+     75.82,
+     77.55,
+     80.77,
+     87.05,
+     92.21,
+     94.39
+    ],
+    "W": [
+     3.87,
+     3.88,
+     3.66,
+     3.12,
+     3.17,
+     2.97,
+     2.99,
+     3.04,
+     3.12,
+     3.45,
+     3.43,
+     3.63
+    ],
+    "source": "NASA POWER climatology 2001-2025 (MERRA-2)"
+   },
+   "amplitude_C": 13.3,
+   "weak_thermal_seasonality": false,
+   "tropical_mode": false,
+   "rain_seasonality_ratio": 1.6,
+   "monsoonal": false,
+   "coldest_day": "01-26",
+   "hottest_day": "07-28",
+   "wet_threshold_mm_day": 3.3,
+   "segments": [
+    {
+     "ritu": "Shishira",
+     "start": 25,
+     "days": 78,
+     "from": "01-26",
+     "to": "04-13"
+    },
+    {
+     "ritu": "Vasanta",
+     "start": 103,
+     "days": 57,
+     "from": "04-14",
+     "to": "06-09"
+    },
+    {
+     "ritu": "Grishma",
+     "start": 160,
+     "days": 95,
+     "from": "06-10",
+     "to": "09-12"
+    },
+    {
+     "ritu": "Sharad",
+     "start": 255,
+     "days": 52,
+     "from": "09-13",
+     "to": "11-03"
+    },
+    {
+     "ritu": "Hemanta",
+     "start": 307,
+     "days": 83,
+     "from": "11-04",
+     "to": "01-25"
+    }
+   ],
+   "sandhi": [
+    {
+     "into": "Shishira",
+     "from": "01-19",
+     "to": "02-01"
+    },
+    {
+     "into": "Vasanta",
+     "from": "04-07",
+     "to": "04-20"
+    },
+    {
+     "into": "Grishma",
+     "from": "06-03",
+     "to": "06-16"
+    },
+    {
+     "into": "Sharad",
+     "from": "09-06",
+     "to": "09-19"
+    },
+    {
+     "into": "Hemanta",
+     "from": "10-28",
+     "to": "11-10"
+    }
+   ],
+   "monthly_gunas": [
+    {
+     "month": "JAN",
+     "T": 4.14,
+     "P_mm_month": 64,
+     "RH": 93.25,
+     "W": 3.87,
+     "abs": {
+      "vata": 0.58,
+      "pitta": 0.0,
+      "kapha": 1.0
+     },
+     "local": {
+      "vata": 0.67,
+      "pitta": 0.0,
+      "kapha": 0.97
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "FEB",
+     "T": 4.27,
+     "P_mm_month": 58,
+     "RH": 90.04,
+     "W": 3.88,
+     "abs": {
+      "vata": 0.58,
+      "pitta": 0.0,
+      "kapha": 1.0
+     },
+     "local": {
+      "vata": 0.73,
+      "pitta": 0.02,
+      "kapha": 0.87
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "MAR",
+     "T": 6.09,
+     "P_mm_month": 49,
+     "RH": 85.87,
+     "W": 3.66,
+     "abs": {
+      "vata": 0.5,
+      "pitta": 0.0,
+      "kapha": 0.89
+     },
+     "local": {
+      "vata": 0.67,
+      "pitta": 0.14,
+      "kapha": 0.69
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "APR",
+     "T": 9.02,
+     "P_mm_month": 42,
+     "RH": 81.3,
+     "W": 3.12,
+     "abs": {
+      "vata": 0.33,
+      "pitta": 0.0,
+      "kapha": 0.72
+     },
+     "local": {
+      "vata": 0.52,
+      "pitta": 0.37,
+      "kapha": 0.46
+     },
+     "dominant_local": "V"
+    },
+    {
+     "month": "MAY",
+     "T": 12.27,
+     "P_mm_month": 54,
+     "RH": 79.26,
+     "W": 3.17,
+     "abs": {
+      "vata": 0.24,
+      "pitta": 0.0,
+      "kapha": 0.58
+     },
+     "local": {
+      "vata": 0.47,
+      "pitta": 0.52,
+      "kapha": 0.33
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "JUN",
+     "T": 15.48,
+     "P_mm_month": 57,
+     "RH": 77.84,
+     "W": 2.97,
+     "abs": {
+      "vata": 0.14,
+      "pitta": 0.0,
+      "kapha": 0.45
+     },
+     "local": {
+      "vata": 0.37,
+      "pitta": 0.67,
+      "kapha": 0.28
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "JUL",
+     "T": 17.63,
+     "P_mm_month": 58,
+     "RH": 75.82,
+     "W": 2.99,
+     "abs": {
+      "vata": 0.09,
+      "pitta": 0.0,
+      "kapha": 0.36
+     },
+     "local": {
+      "vata": 0.34,
+      "pitta": 0.74,
+      "kapha": 0.25
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "AUG",
+     "T": 17.31,
+     "P_mm_month": 64,
+     "RH": 77.55,
+     "W": 3.04,
+     "abs": {
+      "vata": 0.11,
+      "pitta": 0.0,
+      "kapha": 0.4
+     },
+     "local": {
+      "vata": 0.34,
+      "pitta": 0.69,
+      "kapha": 0.31
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "SEP",
+     "T": 14.65,
+     "P_mm_month": 45,
+     "RH": 80.77,
+     "W": 3.12,
+     "abs": {
+      "vata": 0.2,
+      "pitta": 0.0,
+      "kapha": 0.54
+     },
+     "local": {
+      "vata": 0.38,
+      "pitta": 0.69,
+      "kapha": 0.25
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "OCT",
+     "T": 11.29,
+     "P_mm_month": 72,
+     "RH": 87.05,
+     "W": 3.45,
+     "abs": {
+      "vata": 0.33,
+      "pitta": 0.0,
+      "kapha": 0.74
+     },
+     "local": {
+      "vata": 0.45,
+      "pitta": 0.31,
+      "kapha": 0.65
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "NOV",
+     "T": 7.33,
+     "P_mm_month": 74,
+     "RH": 92.21,
+     "W": 3.43,
+     "abs": {
+      "vata": 0.43,
+      "pitta": 0.0,
+      "kapha": 0.92
+     },
+     "local": {
+      "vata": 0.47,
+      "pitta": 0.12,
+      "kapha": 0.88
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "DEC",
+     "T": 4.79,
+     "P_mm_month": 70,
+     "RH": 94.39,
+     "W": 3.63,
+     "abs": {
+      "vata": 0.53,
+      "pitta": 0.0,
+      "kapha": 1.0
+     },
+     "local": {
+      "vata": 0.56,
+      "pitta": 0.04,
+      "kapha": 0.97
+     },
+     "dominant_local": "K"
+    }
+   ],
+   "agreement_with_classical_calendar": 0.616
+  },
+  "Toronto": {
+   "input": {
+    "lat": 43.706,
+    "lon": -79.399,
+    "grid_elevation": 98.64,
+    "T": [
+     -2.69,
+     -2.76,
+     0.7,
+     5.52,
+     11.29,
+     17.61,
+     21.66,
+     21.58,
+     18.25,
+     11.49,
+     5.36,
+     0.47
+    ],
+    "P": [
+     1.74,
+     1.74,
+     1.71,
+     2.38,
+     2.34,
+     2.37,
+     2.42,
+     1.9,
+     2.19,
+     2.39,
+     2.21,
+     2.02
+    ],
+    "RH": [
+     85.54,
+     84.06,
+     80.55,
+     79.05,
+     78.3,
+     75.52,
+     72.13,
+     72.44,
+     74.03,
+     77.91,
+     80.74,
+     83.85
+    ],
+    "W": [
+     5.64,
+     5.49,
+     4.6,
+     4.01,
+     3.01,
+     2.93,
+     2.91,
+     3.14,
+     3.62,
+     4.47,
+     4.73,
+     5.32
+    ],
+    "source": "NASA POWER climatology 2001-2025 (MERRA-2)"
+   },
+   "amplitude_C": 24.3,
+   "weak_thermal_seasonality": false,
+   "tropical_mode": false,
+   "rain_seasonality_ratio": 1.4,
+   "monsoonal": false,
+   "coldest_day": "01-31",
+   "hottest_day": "07-31",
+   "wet_threshold_mm_day": 3.3,
+   "segments": [
+    {
+     "ritu": "Shishira",
+     "start": 30,
+     "days": 76,
+     "from": "01-31",
+     "to": "04-16"
+    },
+    {
+     "ritu": "Vasanta",
+     "start": 106,
+     "days": 57,
+     "from": "04-17",
+     "to": "06-12"
+    },
+    {
+     "ritu": "Grishma",
+     "start": 163,
+     "days": 101,
+     "from": "06-13",
+     "to": "09-21"
+    },
+    {
+     "ritu": "Sharad",
+     "start": 264,
+     "days": 53,
+     "from": "09-22",
+     "to": "11-13"
+    },
+    {
+     "ritu": "Hemanta",
+     "start": 317,
+     "days": 78,
+     "from": "11-14",
+     "to": "01-30"
+    }
+   ],
+   "sandhi": [
+    {
+     "into": "Shishira",
+     "from": "01-24",
+     "to": "02-06"
+    },
+    {
+     "into": "Vasanta",
+     "from": "04-10",
+     "to": "04-23"
+    },
+    {
+     "into": "Grishma",
+     "from": "06-06",
+     "to": "06-19"
+    },
+    {
+     "into": "Sharad",
+     "from": "09-15",
+     "to": "09-28"
+    },
+    {
+     "into": "Hemanta",
+     "from": "11-07",
+     "to": "11-20"
+    }
+   ],
+   "monthly_gunas": [
+    {
+     "month": "JAN",
+     "T": -2.69,
+     "P_mm_month": 53,
+     "RH": 85.54,
+     "W": 5.64,
+     "abs": {
+      "vata": 0.67,
+      "pitta": 0.0,
+      "kapha": 0.92
+     },
+     "local": {
+      "vata": 0.66,
+      "pitta": 0.02,
+      "kapha": 0.99
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "FEB",
+     "T": -2.76,
+     "P_mm_month": 53,
+     "RH": 84.06,
+     "W": 5.49,
+     "abs": {
+      "vata": 0.67,
+      "pitta": 0.0,
+      "kapha": 0.9
+     },
+     "local": {
+      "vata": 0.67,
+      "pitta": 0.02,
+      "kapha": 0.94
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "MAR",
+     "T": 0.7,
+     "P_mm_month": 52,
+     "RH": 80.55,
+     "W": 4.6,
+     "abs": {
+      "vata": 0.56,
+      "pitta": 0.0,
+      "kapha": 0.85
+     },
+     "local": {
+      "vata": 0.61,
+      "pitta": 0.14,
+      "kapha": 0.76
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "APR",
+     "T": 5.52,
+     "P_mm_month": 72,
+     "RH": 79.05,
+     "W": 4.01,
+     "abs": {
+      "vata": 0.4,
+      "pitta": 0.0,
+      "kapha": 0.79
+     },
+     "local": {
+      "vata": 0.5,
+      "pitta": 0.2,
+      "kapha": 0.75
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "MAY",
+     "T": 11.29,
+     "P_mm_month": 71,
+     "RH": 78.3,
+     "W": 3.01,
+     "abs": {
+      "vata": 0.19,
+      "pitta": 0.0,
+      "kapha": 0.59
+     },
+     "local": {
+      "vata": 0.35,
+      "pitta": 0.31,
+      "kapha": 0.68
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "JUN",
+     "T": 17.61,
+     "P_mm_month": 72,
+     "RH": 75.52,
+     "W": 2.93,
+     "abs": {
+      "vata": 0.06,
+      "pitta": 0.0,
+      "kapha": 0.34
+     },
+     "local": {
+      "vata": 0.31,
+      "pitta": 0.43,
+      "kapha": 0.57
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "JUL",
+     "T": 21.66,
+     "P_mm_month": 74,
+     "RH": 72.13,
+     "W": 2.91,
+     "abs": {
+      "vata": 0.0,
+      "pitta": 0.08,
+      "kapha": 0.21
+     },
+     "local": {
+      "vata": 0.33,
+      "pitta": 0.53,
+      "kapha": 0.47
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "AUG",
+     "T": 21.58,
+     "P_mm_month": 58,
+     "RH": 72.44,
+     "W": 3.14,
+     "abs": {
+      "vata": 0.0,
+      "pitta": 0.09,
+      "kapha": 0.21
+     },
+     "local": {
+      "vata": 0.36,
+      "pitta": 0.78,
+      "kapha": 0.22
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "SEP",
+     "T": 18.25,
+     "P_mm_month": 67,
+     "RH": 74.03,
+     "W": 3.62,
+     "abs": {
+      "vata": 0.08,
+      "pitta": 0.0,
+      "kapha": 0.32
+     },
+     "local": {
+      "vata": 0.43,
+      "pitta": 0.55,
+      "kapha": 0.42
+     },
+     "dominant_local": "P"
+    },
+    {
+     "month": "OCT",
+     "T": 11.49,
+     "P_mm_month": 73,
+     "RH": 77.91,
+     "W": 4.47,
+     "abs": {
+      "vata": 0.36,
+      "pitta": 0.0,
+      "kapha": 0.58
+     },
+     "local": {
+      "vata": 0.51,
+      "pitta": 0.32,
+      "kapha": 0.67
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "NOV",
+     "T": 5.36,
+     "P_mm_month": 67,
+     "RH": 80.74,
+     "W": 4.73,
+     "abs": {
+      "vata": 0.58,
+      "pitta": 0.0,
+      "kapha": 0.83
+     },
+     "local": {
+      "vata": 0.57,
+      "pitta": 0.22,
+      "kapha": 0.69
+     },
+     "dominant_local": "K"
+    },
+    {
+     "month": "DEC",
+     "T": 0.47,
+     "P_mm_month": 61,
+     "RH": 83.85,
+     "W": 5.32,
+     "abs": {
+      "vata": 0.67,
+      "pitta": 0.0,
+      "kapha": 0.89
+     },
+     "local": {
+      "vata": 0.62,
+      "pitta": 0.11,
+      "kapha": 0.87
+     },
+     "dominant_local": "K"
+    }
+   ],
+   "agreement_with_classical_calendar": 0.595
+  }
+ }
+}

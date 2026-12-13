@@ -1,0 +1,412 @@
+[
+ {
+  "group": "1 Malayalam/Kerala Ayurveda",
+  "handle": "@DrXavier",
+  "name": "Dr. T.L. Xavier",
+  "subs": "628K",
+  "lang": "ml",
+  "focus": "BAMS Kerala physician; Ayurveda health talks, prevention, medicinal plants",
+  "sells": "no store in description",
+  "notes": "RANK 1. Classical Kerala Ayurveda by a qualified BAMS; ml ASR + some manual ml captions; en ASR also listed"
+ },
+ {
+  "group": "1 Malayalam/Kerala Ayurveda",
+  "handle": "@villagetipsofficial",
+  "name": "Village Tips",
+  "subs": "352K",
+  "lang": "ml",
+  "focus": "Kerala medicinal plants, ottamooli (single-herb remedies), sexual health, skin; also daily nakshatra astrology",
+  "sells": "unclear",
+  "notes": "RANK 2. Folk/ottamooli end of the spectrum, astrology mixed in: good contrast to Xavier; ml ASR"
+ },
+ {
+  "group": "1 Malayalam/Kerala Ayurveda",
+  "handle": "@DrNeethuMathews",
+  "name": "Dr. Neethu Mathews, Prakruthi Ayurveda",
+  "subs": "174K",
+  "lang": "ml",
+  "focus": "BAMS; Ayurveda sexology, infertility, pregnancy, psychology",
+  "sells": "clinic (consultations)",
+  "notes": "RANK 3. Women's health/sexology niche (DMR Schedule: impotence, sterility); ml ASR"
+ },
+ {
+  "group": "1 Malayalam/Kerala Ayurveda",
+  "handle": "@kasyapaayurveda",
+  "name": "Kasyapa Ayurveda",
+  "subs": "154K",
+  "lang": "ml",
+  "focus": "Kannur clinic; awareness classes on diseases, herbs, Ayurvedic medicines",
+  "sells": "clinic",
+  "notes": "RANK 4. Clinic-education format; ml ASR"
+ },
+ {
+  "group": "1 Malayalam/Kerala Ayurveda",
+  "handle": "@dr.lalithaappukuttan5386",
+  "name": "Dr. Lalitha Appukuttan",
+  "subs": "416K",
+  "lang": "ml",
+  "focus": "Allopathic doctor blending naturopathy, nutrition therapy, alternative medicine",
+  "sells": "unclear",
+  "notes": "Alternate: integrative MBBS voice, not Ayurveda proper; ml ASR"
+ },
+ {
+  "group": "1 Malayalam/Kerala Ayurveda",
+  "handle": "@drjaqulinemathews",
+  "name": "Dr Jaquline Mathews",
+  "subs": "551K (search) / 26.5K (page, unreliable)",
+  "lang": "ml",
+  "focus": "Health, lifestyle, beauty tips; qualification not stated in description",
+  "sells": "unclear",
+  "notes": "Alternate; verify credentials and subscriber count; ml ASR only"
+ },
+ {
+  "group": "1 Malayalam/Kerala Ayurveda",
+  "handle": "@DrRajeshKumarOfficial",
+  "name": "Dr Rajesh Kumar",
+  "subs": "3.42M",
+  "lang": "ml",
+  "focus": "BHMS homoeopath + clinical nutritionist, Thiruvananthapuram; biggest Malayalam health channel in the searches",
+  "sells": "clinic",
+  "notes": "Not Ayurveda: use as a Kerala comparator for reach; surfaced on 'ottamooli' and 'ayurveda malayalam' queries"
+ },
+ {
+  "group": "2 Tamil Siddha/Ayurveda",
+  "handle": "@ethnichealthcaredr.b.yogav9240",
+  "name": "EthnicHealthCare Dr. B. Yoga Vidhya",
+  "subs": "1.05M",
+  "lang": "ta",
+  "focus": "BSMS Siddha physician, Chennai multi-branch clinic chain",
+  "sells": "clinic chain",
+  "notes": "RANK 1. Largest qualified Siddha voice; ta + en ASR"
+ },
+ {
+  "group": "2 Tamil Siddha/Ayurveda",
+  "handle": "@SiddhaMudra",
+  "name": "Dr Salai Jaya Kalpana's Healthy World",
+  "subs": "426K",
+  "lang": "ta",
+  "focus": "Siddha wisdom 'with due validation using modern medical science'; 'disease-free world' framing",
+  "sells": "unclear",
+  "notes": "RANK 2. Explicit Siddha + science framing; ta ASR"
+ },
+ {
+  "group": "2 Tamil Siddha/Ayurveda",
+  "handle": "@UnaveaMarunthu",
+  "name": "Unave Marunthu ('Food is Medicine')",
+  "subs": "1.07M",
+  "lang": "ta",
+  "focus": "Natural remedies / food-as-medicine (iyarkai vaithiyam)",
+  "sells": "unclear",
+  "notes": "RANK 3. Mass-audience food-remedy channel, comparable to Hindi nuskhe channels; ta ASR"
+ },
+ {
+  "group": "2 Tamil Siddha/Ayurveda",
+  "handle": "@Healthtamilnadu",
+  "name": "Healthy Tamilnadu",
+  "subs": "916K",
+  "lang": "ta",
+  "focus": "General Tamil health tips, ~2.6K videos",
+  "sells": "no (blog)",
+  "notes": "RANK 4. Large anonymous tips channel; ta ASR"
+ },
+ {
+  "group": "2 Tamil Siddha/Ayurveda",
+  "handle": "@YogamTips",
+  "name": "Yogam",
+  "subs": "1.28M (search)",
+  "lang": "ta",
+  "focus": "Tamil health tips, natural remedies, Siddha knowledge, diet, yoga; ~6.6K videos",
+  "sells": "unclear",
+  "notes": "Alternate (very large inventory); ta ASR; subscriber count differed on channel page (448K) — verify"
+ },
+ {
+  "group": "2 Tamil Siddha/Ayurveda",
+  "handle": "@almaaherbalnature",
+  "name": "Almaa Herbal",
+  "subs": "300K",
+  "lang": "ta",
+  "focus": "Siddha awareness + herbal products",
+  "sells": "yes (herbal products)",
+  "notes": "Alternate: seller comparator; ta + en ASR"
+ },
+ {
+  "group": "2 Tamil Siddha/Ayurveda",
+  "handle": "@Dr.herbalclinic",
+  "name": "Dr. Herbal (Siddha Hair Clinic)",
+  "subs": "752K",
+  "lang": "ta",
+  "focus": "Siddha hair-care clinic, hair oils",
+  "sells": "yes (hair clinic/oils)",
+  "notes": "Alternate: narrow hair niche"
+ },
+ {
+  "group": "3 English Western Ayurveda",
+  "handle": "@TheChopraWell",
+  "name": "The Chopra Well (Deepak Chopra)",
+  "subs": "772K",
+  "lang": "en",
+  "focus": "Wellness, spirituality, mind-body; Ayurveda is one strand",
+  "sells": "indirect (Chopra brand, books, app)",
+  "notes": "RANK 1. Biggest Western Ayurveda-adjacent brand; manual en captions present"
+ },
+ {
+  "group": "3 English Western Ayurveda",
+  "handle": "@JohnDouillardsLifeSpa",
+  "name": "John Douillard's LifeSpa",
+  "subs": "104K",
+  "lang": "en",
+  "focus": "Ayurveda + science explainers; 26 of 28 'ashwagandha' search results title it",
+  "sells": "yes (LifeSpa herbs/supplements)",
+  "notes": "RANK 2. Closest Western analogue of Ayurveda for Everyone (texts + studies + own products); en ASR"
+ },
+ {
+  "group": "3 English Western Ayurveda",
+  "handle": "@banyanbotanicals",
+  "name": "Banyan Botanicals",
+  "subs": "99.4K",
+  "lang": "en",
+  "focus": "B-Corp Ayurvedic herb company: doshas, herbs, routines",
+  "sells": "yes (core business)",
+  "notes": "RANK 3. Pure brand channel; 20/29 ashwagandha hits; en ASR"
+ },
+ {
+  "group": "3 English Western Ayurveda",
+  "handle": "@joyfulbellyayurveda",
+  "name": "Joyful Belly School of Ayurveda",
+  "subs": "10.5K",
+  "lang": "en",
+  "focus": "Ayurvedic diet, recipes, digestion",
+  "sells": "courses",
+  "notes": "RANK 4 (small but on-topic, diet-focused; matches guide's food chapters); en ASR"
+ },
+ {
+  "group": "3 English Western Ayurveda",
+  "handle": "@SaharaRose",
+  "name": "Sahara Rose",
+  "subs": "94.3K",
+  "lang": "en",
+  "focus": "Spiritual teacher; wrote Ayurveda books; now mostly spirituality/feminine energy",
+  "sells": "courses/books",
+  "notes": "Alternate: Ayurveda-to-spirituality drift; en ASR"
+ },
+ {
+  "group": "3 English Western Ayurveda",
+  "handle": "@EasyAyurvedaEnglish",
+  "name": "Easy Ayurveda Hospital (Dr. J.V. Hebbar)",
+  "subs": "77K",
+  "lang": "en",
+  "focus": "'Science based' Ayurveda treatment and training",
+  "sells": "hospital/training",
+  "notes": "Alternate (Indian, English-language); en/kn ASR"
+ },
+ {
+  "group": "3 English Western Ayurveda",
+  "handle": "@JivaAyurveda",
+  "name": "Jiva Ayurveda",
+  "subs": "429K",
+  "lang": "hi/en",
+  "focus": "Telemedicine Ayurveda company (Dr. Partap Chauhan)",
+  "sells": "yes (consults, products)",
+  "notes": "Alternate: Indian corporate, mostly Hindi ASR — not 'Western'"
+ },
+ {
+  "group": "3 English Western Ayurveda",
+  "handle": "@TheAyurvedicInstitute",
+  "name": "The Ayurvedic Institute (Vasant Lad)",
+  "subs": "23.8K",
+  "lang": "en",
+  "focus": "School of Dr. Vasant Lad",
+  "sells": "courses",
+  "notes": "Low priority: no caption tracks on 3 sampled videos"
+ },
+ {
+  "group": "4 Kannada/Marathi/Bengali/Gujarati Ayurveda",
+  "handle": "@drvinayakhebbar",
+  "name": "Dr Vinayak Hebbar's Authentic Ayurveda",
+  "subs": "260K",
+  "lang": "kn",
+  "focus": "Ayurveda physician teaching classical Ayurveda in Kannada",
+  "sells": "unclear",
+  "notes": "KANNADA RANK 1; kn ASR"
+ },
+ {
+  "group": "4 Kannada/Marathi/Bengali/Gujarati Ayurveda",
+  "handle": "@AyurvedTipsKannada",
+  "name": "Ayurveda Tips Kannada",
+  "subs": "237K",
+  "lang": "kn",
+  "focus": "Home remedies, yoga, panchakarma, diet",
+  "sells": "unclear",
+  "notes": "KANNADA RANK 2; kn ASR (1 of 3 sampled had none)"
+ },
+ {
+  "group": "4 Kannada/Marathi/Bengali/Gujarati Ayurveda",
+  "handle": "@DrGowriammaAstrologyAyurveda",
+  "name": "Dr. Gowriamma - Astrology and Ayurveda",
+  "subs": "485K",
+  "lang": "kn",
+  "focus": "TV personality: home remedies + astrology",
+  "sells": "unclear",
+  "notes": "KANNADA alternate: astrology mix; kn ASR"
+ },
+ {
+  "group": "4 Kannada/Marathi/Bengali/Gujarati Ayurveda",
+  "handle": "@arhamayurvedmarathi",
+  "name": "Arham Ayurved by Dr. Smita Bora",
+  "subs": "612K",
+  "lang": "mr",
+  "focus": "Ayurveda doctor (26+ yrs), 'balance of Ayurveda and science'; 30 yrs medicine manufacturing",
+  "sells": "likely (manufacturer)",
+  "notes": "MARATHI RANK 1; mr ASR"
+ },
+ {
+  "group": "4 Kannada/Marathi/Bengali/Gujarati Ayurveda",
+  "handle": "@jivansanjivanihealth",
+  "name": "Jivan Sanjivani Health",
+  "subs": "1.98M",
+  "lang": "mr",
+  "focus": "Grandmother's Ayurvedic home remedies (non-doctor)",
+  "sells": "unclear",
+  "notes": "MARATHI RANK 2 (largest regional channel found); mr ASR"
+ },
+ {
+  "group": "4 Kannada/Marathi/Bengali/Gujarati Ayurveda",
+  "handle": "@MarathiVaidya",
+  "name": "Marathi Vaidya (Todkar Sanjivani)",
+  "subs": "357K",
+  "lang": "mr",
+  "focus": "Naturopathy centre; 'revolutionary cure' language; appointment phone numbers",
+  "sells": "yes (centre, home remedies)",
+  "notes": "MARATHI alternate: cure-language naturopathy, Satvic analogue; mr ASR"
+ },
+ {
+  "group": "4 Kannada/Marathi/Bengali/Gujarati Ayurveda",
+  "handle": "@DrTapasDebAYURVEDA",
+  "name": "Dr. Tapas Deb AYURVEDA",
+  "subs": "72.8K",
+  "lang": "bn",
+  "focus": "BAMS (Kolkata); diet, BP, diabetes, weight, hair",
+  "sells": "unclear",
+  "notes": "BENGALI RANK 1 (qualified; small); bn + en ASR"
+ },
+ {
+  "group": "4 Kannada/Marathi/Bengali/Gujarati Ayurveda",
+  "handle": "@KnowledgeforGoodHealth",
+  "name": "Knowledge for Good Health (Amit Chowdhury)",
+  "subs": "431K",
+  "lang": "bn",
+  "focus": "Health consultant, NGO founder; paid registration for consultations",
+  "sells": "yes (paid registration)",
+  "notes": "BENGALI RANK 2; bn ASR"
+ },
+ {
+  "group": "4 Kannada/Marathi/Bengali/Gujarati Ayurveda",
+  "handle": "@dr.alokedebnath7938",
+  "name": "Dr. Aloke Debnath",
+  "subs": "610K",
+  "lang": "bn",
+  "focus": "Natural, 'side-effect-free' healing explained via modern medicine; qualification unclear",
+  "sells": "unclear",
+  "notes": "BENGALI alternate; captions patchy (1 of 3)"
+ },
+ {
+  "group": "4 Kannada/Marathi/Bengali/Gujarati Ayurveda",
+  "handle": "@Manhar.D.PatelOfficial",
+  "name": "Manhar D. Patel",
+  "subs": "1.08M",
+  "lang": "gu",
+  "focus": "Yoga, Ayurveda, motivation, spirituality in rustic Gujarati; disclaimer about serious illness",
+  "sells": "unclear",
+  "notes": "GUJARATI RANK 1; gu ASR"
+ },
+ {
+  "group": "4 Kannada/Marathi/Bengali/Gujarati Ayurveda",
+  "handle": "@healthtipsgujarati88",
+  "name": "Health Tips Gujarati",
+  "subs": "701K",
+  "lang": "gu",
+  "focus": "Home remedies, 'ramban ilaj' (sure-shot cure) for every disease",
+  "sells": "unclear",
+  "notes": "GUJARATI RANK 2: cure-language heavy; gu ASR"
+ },
+ {
+  "group": "5 English adaptogen/supplement wellness",
+  "handle": "@Drberg",
+  "name": "Dr. Eric Berg DC",
+  "subs": "15.1M",
+  "lang": "en",
+  "focus": "Keto/fasting chiropractor; 8 of 29 ashwagandha search results titled it (cortisol)",
+  "sells": "yes (own supplement line — verify)",
+  "notes": "RANK 1. Largest; en ASR; many language mirror channels"
+ },
+ {
+  "group": "5 English adaptogen/supplement wellness",
+  "handle": "@drjoshaxe",
+  "name": "Dr. Josh Axe",
+  "subs": "2.7M",
+  "lang": "en",
+  "focus": "DC/DNM natural medicine; co-founder of a supplement company (Ancient Nutrition — verify)",
+  "sells": "yes",
+  "notes": "RANK 2; en ASR"
+ },
+ {
+  "group": "5 English adaptogen/supplement wellness",
+  "handle": "@DrBradStanfield",
+  "name": "Dr Brad Stanfield",
+  "subs": "377K",
+  "lang": "en",
+  "focus": "Primary-care physician, evidence-based supplements/longevity; 'Ashwagandha fails in new study'",
+  "sells": "sells own supplement (verify)",
+  "notes": "RANK 3. Evidence-weighing control; en ASR"
+ },
+ {
+  "group": "5 English adaptogen/supplement wellness",
+  "handle": "@RyanTaylorNaturalRemedies",
+  "name": "Ryan Taylor (Natural Remedies)",
+  "subs": "1.5M",
+  "lang": "en",
+  "focus": "UK nutritionist (Level 5 diploma); herb and food remedies",
+  "sells": "unclear",
+  "notes": "RANK 4; en ASR"
+ },
+ {
+  "group": "5 English adaptogen/supplement wellness",
+  "handle": "@ThomasDeLauerOfficial",
+  "name": "Thomas DeLauer",
+  "subs": "4.06M",
+  "lang": "en",
+  "focus": "Fasting/performance; 'Ashwagandha is dead' framing",
+  "sells": "sponsorships",
+  "notes": "Alternate; en ASR"
+ },
+ {
+  "group": "5 English adaptogen/supplement wellness",
+  "handle": "@GundryMDYT",
+  "name": "Gundry MD",
+  "subs": "568K",
+  "lang": "en",
+  "focus": "Supplement brand channel of cardiac surgeon Steven Gundry; discount codes",
+  "sells": "yes (core business)",
+  "notes": "Alternate: pure seller comparator; en ASR"
+ },
+ {
+  "group": "5 English adaptogen/supplement wellness",
+  "handle": "@hubermanlab",
+  "name": "Huberman Lab",
+  "subs": "8.07M",
+  "lang": "en",
+  "focus": "Neuroscience podcast; supplements discussed in long episodes; 0 ashwagandha titles in channel search",
+  "sells": "sponsorships",
+  "notes": "Alternate: claims sit inside 2–3 h podcasts, titles uninformative"
+ },
+ {
+  "group": "5 English adaptogen/supplement wellness",
+  "handle": "@HomeGrownHerbalist",
+  "name": "HomeGrown Herbalist",
+  "subs": "178K",
+  "lang": "en",
+  "focus": "US herbalism teaching",
+  "sells": "courses",
+  "notes": "Alternate: Western herbalism control; en ASR"
+ }
+]

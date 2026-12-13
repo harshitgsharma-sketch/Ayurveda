@@ -12,7 +12,7 @@ python3 -I analysis/claim_genealogy.py
 
 ## Method
 
-- **Lexicon** ([`analysis/lexicon.py`](../analysis/lexicon.py)): regular expressions in English, Hindi (Devanagari and Hinglish) and Telugu for five kinds of title promise, 27 conditions and about 70 remedies. Conditions are tagged when they appear in the Schedule of India's *Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954*: advertising a cure for them is an offence.
+- **Lexicon** ([`analysis/lexicon.py`](../analysis/lexicon.py)): regular expressions in English, Hindi (Devanagari and Hinglish) and Telugu for five kinds of title promise, 27 conditions and about 70 remedies. Conditions are tagged when India's *Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954* bans advertising a cure for them (see finding 4).
 - **Cure promise** means the title says the disease will be gone. That covers "from the root" (*jad se*), "permanently", "eliminated", "reversed", "vanishes" (*gayab*, *māyam*), "infallible remedy" (*rāmbāṇ*), the verb forms of *ṭhīk karẽ* ("cure it"), and testimonials such as "how X cured his cancer". "Remedy for", "treatment of" (*ilāj*, *upāy*) and "relief" don't count: an honest video can be called that.
 - **Validation** (`analysis/validation/cure_labels.csv`): two random samples labelled by hand before looking at the classifier's output.
 
@@ -66,10 +66,19 @@ The old numbers match a **broad** heuristic almost exactly (AfE 34%, Nityanandam
 - Inside channels the fall is steep for Sanyasi (Spearman ρ = −0.94), Vidya Sagar (−0.93), Dr. Robin Sharma (−0.88) and Satvic (−0.59). Rajiv Dixit (+0.67) and Dr. Murali (+0.44) move the other way.
 - The decline lines up in time with YouTube's medical-misinformation policies, the 2023 ASCI guidelines for health influencers and the 2024 Supreme Court action against Patanjali's cure advertising. This is a timing match, not a causal test.
 
-### 4. Most cure promises target diseases the law says can't be advertised as curable
+**Swami Ramdev's channel after the Patanjali case.** In August 2022 the Indian Medical Association took Patanjali's cure adverts to the Supreme Court; the Court warned the company in November 2023 and summoned Ramdev in April 2024. His channel's cure-title share went from **22% (2022) to 8% (2023)** and has stayed at 8–11%. Other channels fell from 11% to 7% over the same years, so Ramdev's drop is roughly three times larger: a rough difference-in-differences of about −10 points. Upload years are only approximate (±1 year), so this is suggestive, not a test of the ruling.
 
-- 76% of cure-titled videos name a condition, and **53% name one on the Act's Schedule** (397 videos, **273 million views**). The top targets are joint disease, respiratory disease, skin disease, diabetes, piles, thyroid disease, BP and cancer.
-- **Constipation (26%), piles (24%) and thyroid disease (22%)** draw the highest share of cure titles; immunity (2%) and sexual health (5%) the lowest. **Cancer titles promise a cure 17% of the time** (13 videos).
+**Script doesn't predict cure language.** Devanagari titles carry it 8.9% of the time, Telugu 11.3%, Latin-only 7.4%. Within channels the direction flips from channel to channel (Vidya Sagar Devanagari 17% vs Latin 5%; Sanyasi 12% vs 18%), so there's no consistent language effect.
+
+### 4. Cure promises lean toward minor complaints, not the diseases the law protects
+
+The Schedule of the 1954 Act lists diseases a drug may not be advertised as curing: diabetes, heart disease, high or low BP, cancer and tumours, kidney and gall stones, rheumatism, obesity, eye disorders, paralysis, epilepsy, impotence and menstrual disorders. Liver disease, piles, ordinary skin problems, hair, cough, cold and asthma, and thyroid disease (only goitre is listed) are not on it. (Schedule as reproduced on Wikipedia; the India Code PDF couldn't be read, so check it before any legal use.)
+
+- 76% of cure-titled videos name a condition. **30% name a Schedule disease** (229 videos, **161 million views**).
+- **H, cure language clusters on Schedule diseases: rejected; the reverse holds.** Within channels, titles about Schedule diseases are *less* likely to promise a cure than titles about other conditions. The Mantel–Haenszel odds ratio is **0.78** (*p* = 0.007, permutation within channel). The gap is widest for Rajiv Dixit (3% vs 12%), Dr. Robin Sharma (5% vs 10%) and Dr. Murali (10% vs 14%). Satvic, Sanyasi, Swami Ramdev and Vidya Sagar don't distinguish.
+- Two readings fit and titles can't separate them: legal caution, or that cure promises naturally gather on mild, self-limiting complaints.
+- **Constipation (26%), piles (24%) and thyroid disease (22%)** have the highest cure-title shares; immunity (2%) and sexual health (5%) the lowest. **Cancer titles still promise a cure 17% of the time** (13 videos), and diabetes titles 15% (38 videos), despite both being on the Schedule.
+- The Act covers *advertisements for drugs*. An unsponsored home-remedy video is arguably outside it. A video selling the creator's own product (Sanyasi's phone line, AfE's Calcium Plus, Dr. Robin Sharma's sponsored juices) is closer to it.
 
 ### 5. Claim genealogy: a few widely shared kitchen claims, then channel-specific repertoires
 
@@ -88,5 +97,5 @@ A claim here is a remedy and a condition named in the same title (e.g. fenugreek
 ## What this means for the guide
 
 1. Change `comparison.md` to give both figures (cure-promising vs remedy-framed) and the modest premium.
-2. Add to 07 §7.4: cure titles mostly target diseases Indian law says can't be advertised as curable. A title promising to cure diabetes, BP, thyroid disease, joint disease or cancer is itself a warning sign.
+2. Add to 07 §7.4: in India it is an offence to advertise a remedy as curing diabetes, heart disease, BP, cancer, stones, arthritis, obesity or eye disease. A video selling a product with that promise is breaking the law, which is itself a warning sign.
 3. Grade the high-reach pairs on the site: show, for each of the top remedy → condition pairs, the evidence grade from the herb database (idea #4).

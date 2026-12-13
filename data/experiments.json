@@ -1,0 +1,295 @@
+{
+ "measures": {
+  "sleep_quality": {
+   "label": "Sleep quality last night",
+   "min": 0,
+   "max": 10,
+   "higher": true,
+   "mcid": 1,
+   "when": "On waking",
+   "lo": "Terrible",
+   "hi": "Excellent"
+  },
+  "energy": {
+   "label": "Energy right now",
+   "min": 1,
+   "max": 10,
+   "higher": true,
+   "mcid": 1,
+   "when": "At the same time each day",
+   "lo": "Drained",
+   "hi": "Full of energy"
+  },
+  "morning_hunger": {
+   "label": "Hunger before breakfast",
+   "min": 0,
+   "max": 10,
+   "higher": true,
+   "mcid": 1,
+   "when": "Before breakfast",
+   "lo": "None",
+   "hi": "Ravenous"
+  },
+  "bloating": {
+   "label": "Worst bloating today",
+   "min": 0,
+   "max": 10,
+   "higher": false,
+   "mcid": 1.5,
+   "when": "Evening",
+   "lo": "None",
+   "hi": "Worst imaginable"
+  },
+  "breath": {
+   "label": "Morning breath (self-rated)",
+   "min": 0,
+   "max": 5,
+   "higher": false,
+   "mcid": 1,
+   "when": "Mid-morning, before coffee",
+   "lo": "Fresh",
+   "hi": "Severe"
+  },
+  "calm": {
+   "label": "How calm you feel",
+   "min": 0,
+   "max": 10,
+   "higher": true,
+   "mcid": 1,
+   "when": "About 9 pm",
+   "lo": "Very tense",
+   "hi": "Completely calm"
+  },
+  "satiety": {
+   "label": "Fullness 2 hours after dinner",
+   "min": 0,
+   "max": 10,
+   "higher": true,
+   "mcid": 1,
+   "when": "2 hours after dinner",
+   "lo": "Starving",
+   "hi": "Very full"
+  },
+  "bsfs": {
+   "label": "Stool form (Bristol type) — distance from ideal",
+   "min": 0,
+   "max": 3,
+   "higher": false,
+   "mcid": 1,
+   "when": "After the first bowel movement",
+   "lo": "Ideal (type 3–4)",
+   "hi": "Far off (type 1 or 7)"
+  }
+ },
+ "experiments": [
+  {
+   "id": "early_dinner",
+   "title": "Early dinner",
+   "fullTitle": "Early dinner (finish by 19:00) vs usual late dinner (after 21:00)",
+   "habit": "Finish dinner by 7 pm",
+   "usual": "Eat dinner at your usual later time",
+   "measure": "sleep_quality",
+   "blockDays": 4,
+   "washoutDays": 1,
+   "pairs": 4,
+   "evidence": "Gu et al. 2020 JCEM randomised crossover, n=20 healthy: 22:00 vs 18:00 dinner raised post-dinner glucose (~18% higher peak), lowered fat oxidation, did not change sleep architecture. Time-restricted/earlier eating trials show small metabolic gains; direct evidence on subjective sleep is thin. Grade: some (metabolic), weak (sleep).",
+   "expected": "sleep quality +0 to +1 point/10; morning hunger +1 to +2 (more hunger on waking is the expected, desired Ayurvedic sign); effect on sleep may be null",
+   "exclusions": [
+    "diabetes on insulin or sulfonylureas (hypoglycaemia risk with long overnight gap)",
+    "eating disorder history",
+    "pregnancy",
+    "shift workers (define 'early' relative to sleep, i.e. >=3 h before bed)"
+   ],
+   "carryover": "minimal beyond 1 night",
+   "source": "Ch.3 rule 12; 8.3 morning brain fog; 8.4 tracker 'Dinner before 7:30'",
+   "note": ""
+  },
+  {
+   "id": "post_meal_walk",
+   "title": "10-15 min walk after lunch and dinner",
+   "fullTitle": "10-15 min walk after lunch and dinner vs sitting",
+   "habit": "Walk 10–15 minutes after lunch",
+   "usual": "No walk after lunch",
+   "measure": "energy",
+   "blockDays": 1,
+   "washoutDays": 0,
+   "pairs": 7,
+   "evidence": "Buffey et al. 2022 Sports Med meta-analysis of 7 acute crossover trials: light walking breaks lowered postprandial glucose vs sitting (SMD -0.72) and insulin (-0.83); standing smaller (-0.31). Separate meta-analysis: exercise soon after meals beats exercise before meals for glucose. Effects on subjective energy are less studied. Grade: good (glucose), weak-moderate (energy).",
+   "expected": "glucose peak -10 to -20 mg/dL with CGM; afternoon energy +0.5 to +1/10",
+   "exclusions": [
+    "unstable angina or exercise-induced chest pain",
+    "severe reflux worsened by walking (slow down)",
+    "mobility limitations/fall risk"
+   ],
+   "carryover": "none (acute)",
+   "source": "Ch.3 rule 13; 8.3 sluggish after meals, afternoon slump",
+   "note": ""
+  },
+  {
+   "id": "ccf_tea",
+   "title": "CCF tea",
+   "fullTitle": "CCF tea (cumin-coriander-fennel) sipped through the day vs plain warm water",
+   "habit": "Sip cumin–coriander–fennel tea through the day",
+   "usual": "Your usual drinks",
+   "measure": "bloating",
+   "blockDays": 4,
+   "washoutDays": 1,
+   "pairs": 4,
+   "evidence": "No trial of CCF tea. Components: fennel has small trials for infant colic and IBS (as fennel + curcumin capsule); cumin has small open-label IBS data. Active comparator (warm water) controls for the warm-fluid effect. Grade: weak; mostly harmless.",
+   "expected": "bloating -0.5 to -1.5/10; expect large day-to-day noise from diet",
+   "exclusions": [
+    "pregnancy (fennel in medicinal amounts: caution)",
+    "allergy to Apiaceae (celery, carrot, fennel, coriander)",
+    "on anticoagulants or hormone-sensitive conditions: small culinary amounts only"
+   ],
+   "carryover": "short (hours)",
+   "source": "Ch.3.5 CCF tea; 8.3 bloating, acidity",
+   "note": "keep meals as constant as possible; log trigger foods"
+  },
+  {
+   "id": "tongue_scraping",
+   "title": "Morning tongue scraping",
+   "fullTitle": "Morning tongue scraping vs toothbrushing only",
+   "habit": "Scrape your tongue after brushing",
+   "usual": "Brush only",
+   "measure": "breath",
+   "blockDays": 1,
+   "washoutDays": 0,
+   "pairs": 7,
+   "evidence": "Outhouse et al. Cochrane 2006 (2 trials, n=40): scrapers gave a small, short-lived reduction in volatile sulphur compounds vs toothbrush. Withdrawn in 2016 and replaced by Kumbargere Nagraj 2019 (44 studies): mechanical tongue cleaning vs none 'very uncertain'. Grade: weak; short-term only.",
+   "expected": "breath self-score -0.5 to -1/5 measured within 1-3 h; little effect by evening",
+   "exclusions": [
+    "gentle pressure only; stop if bleeding or gag injury",
+    "a persistent white/red patch or pain: see a dentist"
+   ],
+   "carryover": "none",
+   "source": "Ch.2 dinacharya; 8.3 morning brain fog",
+   "note": "self-rating is unblinded; use a partner rating if possible"
+  },
+  {
+   "id": "abhyanga",
+   "title": "Evening self-abhyanga",
+   "fullTitle": "Evening self-abhyanga (10 min warm sesame oil) vs no oil",
+   "habit": "Warm-oil self-massage before your shower",
+   "usual": "No oil massage",
+   "measure": "sleep_quality",
+   "blockDays": 5,
+   "washoutDays": 1,
+   "pairs": 3,
+   "evidence": "Basler 2011 pilot (n=20, single session, no control): lower subjective stress and heart rate. Stanford poster (self-abhyanga vs massage vs control, 2 weeks): lower PROMIS sleep disturbance and stress (not peer-reviewed). Massage in general has modest sleep and anxiety benefits. Grade: weak-some.",
+   "expected": "sleep quality +0.5 to +1/10; expectancy effects large because unblinded",
+   "exclusions": [
+    "broken or inflamed skin, active eczema flare, fever",
+    "slip risk in the shower (wipe the floor)",
+    "sesame allergy (use sunflower or coconut)"
+   ],
+   "carryover": "possible relaxation habit, 1 day",
+   "source": "Ch.2 abhyanga; 8.3 anxiety, dry skin",
+   "note": ""
+  },
+  {
+   "id": "slow_breathing",
+   "title": "10 min slow breathing",
+   "fullTitle": "10 min slow breathing (~6 breaths/min or nadi shodhana) at 21:00 vs 10 min quiet reading",
+   "habit": "10 minutes of slow breathing (about 6 breaths a minute) at 9 pm",
+   "usual": "Sit quietly for 10 minutes without the breathing",
+   "measure": "calm",
+   "blockDays": 1,
+   "washoutDays": 0,
+   "pairs": 7,
+   "evidence": "Fincham et al. 2023 Sci Rep meta-analysis of breathwork RCTs: self-reported stress g = -0.35 (12 RCTs, moderate risk of bias). Slow breathing acutely raises HRV and modestly lowers BP (guide Ch.7). Grade: some.",
+   "expected": "acute calm +1 to +2/10 pre-post; next-night sleep quality +0 to +0.5",
+   "exclusions": [
+    "no breath retention (kumbhaka) if pregnant, cardiovascular disease, uncontrolled BP, epilepsy, panic disorder",
+    "stop if dizzy or tingling (over-breathing)"
+   ],
+   "carryover": "skill learning accumulates: put a 3-day run-in practising the technique first",
+   "source": "Ch.5 pranayama; 8.3 anxiety, insomnia",
+   "note": ""
+  },
+  {
+   "id": "no_screens_meals",
+   "title": "No screens at dinner",
+   "fullTitle": "No screens at dinner (phone in another room) vs usual screen use",
+   "habit": "Eat dinner with no phone, TV or laptop",
+   "usual": "Eat dinner as you usually do",
+   "measure": "satiety",
+   "blockDays": 1,
+   "washoutDays": 0,
+   "pairs": 7,
+   "evidence": "Robinson et al. 2013 AJCN meta-analysis (24 studies): distraction increased immediate intake (SMD 0.39) and later intake more (SMD 0.76); an updated 2026 review (50 studies) found later intake SMD 0.42. Grade: some.",
+   "expected": "evening snacking days -1 to -2 per week; fullness +0.5 to +1/10",
+   "exclusions": [
+    "eating disorder history: focus on fullness rather than restriction, or skip"
+   ],
+   "carryover": "none",
+   "source": "Ch.3 rule 3; 8.3 sluggish after meals, sugar cravings",
+   "note": ""
+  },
+  {
+   "id": "warm_vs_cold_water",
+   "title": "Warm water with meals",
+   "fullTitle": "Warm water with meals vs cold/iced water with meals",
+   "habit": "Drink only warm water, sipped with meals",
+   "usual": "Cold or room-temperature water as usual",
+   "measure": "bloating",
+   "blockDays": 3,
+   "washoutDays": 0,
+   "pairs": 5,
+   "evidence": "Very limited: small physiology studies show cold drinks can transiently slow gastric emptying/alter motility; no trials on bloating. Grade: weak; harmless.",
+   "expected": "bloating 0 to -1/10; null is plausible",
+   "exclusions": [
+    "avoid scalding: 'warm' = drinkable, below about 60 C (very hot drinks above 65 C are a probable oesophageal cancer risk, IARC 2016)"
+   ],
+   "carryover": "none",
+   "source": "Ch.3 rule 7; 8.3 bloating",
+   "note": ""
+  },
+  {
+   "id": "triphala",
+   "title": "Triphala 1-2 g at night",
+   "fullTitle": "Triphala 1-2 g at night vs no supplement (or placebo capsule if a partner prepares)",
+   "habit": "Triphala at bedtime (as on the label)",
+   "usual": "No triphala",
+   "measure": "bsfs",
+   "blockDays": 7,
+   "washoutDays": 2,
+   "pairs": 3,
+   "evidence": "Small, mostly open-label or active-comparator trials (n=34 single-arm; a 2022 RCT vs a diet module); no adequately powered placebo RCT; Peterson 2017 review calls for more trials. Grade: weak. Check the product for heavy-metal testing.",
+   "expected": "Bristol type +0.5 to +1 toward 4; +1 to +3 bowel movements/week",
+   "exclusions": [
+    "pregnancy or breastfeeding",
+    "children",
+    "inflammatory bowel disease, chronic diarrhoea",
+    "red flags: blood in stool, weight loss, new constipation after 50, severe pain -> doctor first",
+    "on diabetes drugs or anticoagulants: ask a clinician",
+    "stop if diarrhoea or cramps",
+    "max 4-8 weeks"
+   ],
+   "carryover": "1-2 days (laxative effect)",
+   "source": "8.3 constipation ('Triphala short-term only if needed'); Ch.6 rasayana cautions",
+   "note": ""
+  },
+  {
+   "id": "fixed_wake",
+   "title": "Fixed wake time",
+   "fullTitle": "Fixed wake time (same alarm 7 days/week, +/-15 min) vs usual variable wake time",
+   "habit": "Wake at the same time every day, weekends too",
+   "usual": "Wake whenever you usually do",
+   "measure": "energy",
+   "blockDays": 14,
+   "washoutDays": 3,
+   "pairs": 2,
+   "evidence": "Observational: irregular sleep (low Sleep Regularity Index) predicts mortality and poorer health more strongly than duration (Windred et al. 2024 Sleep, n~61,000; Cribb 2023 eLife). A fixed rise time is a core component of CBT-I stimulus control. No direct trial of regular wake time on daytime energy was found. Grade: some (indirect).",
+   "expected": "morning energy +0.5 to +1/10 after 1-2 weeks of adaptation",
+   "exclusions": [
+    "bipolar disorder (sleep changes can trigger mania): only with a clinician",
+    "shift workers",
+    "drowsy driving warning if sleep is cut short"
+   ],
+   "carryover": "circadian adaptation takes days; discard first 3 days of each block",
+   "source": "Ch.2 wake time; 8.1 Phase 1 anchors; 8.3 morning brain fog, low mood",
+   "note": ""
+  }
+ ]
+}

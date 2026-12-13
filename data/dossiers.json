@@ -1,0 +1,1086 @@
+[
+ {
+  "id": "dairy",
+  "question": "Is dairy mucus-forming / toxic, or a medicine? Lactose intolerance in India, acne, CVD and fractures.",
+  "camps": [
+   {
+    "position": "Dairy is toxic and mucus-forming, causes acne; most people are lactose intolerant",
+    "who": [
+     "SatvicMovement"
+    ],
+    "video_ids": [
+     "TqR6uaWvmm0"
+    ]
+   },
+   {
+    "position": "Cow milk and ghee are medicine; cow milk for calcium",
+    "who": [
+     "AyurvedaforEveryoneOfficial"
+    ],
+    "video_ids": [
+     "Gob_9Luq6JI"
+    ]
+   },
+   {
+    "position": "Ghee is the world's number 1 medicine (title)",
+    "who": [
+     "Mishraveda"
+    ],
+    "video_ids": [
+     "IZKSmp_TmAc"
+    ]
+   },
+   {
+    "position": "Milk/turmeric milk as remedy",
+    "who": [
+     "goyalsahabkenuskhe",
+     "RajivdixitjiOfficial"
+    ],
+    "video_ids": [
+     "wjog5tFyu1c"
+    ]
+   }
+  ],
+  "classical": {
+   "view": "Milk is the foremost vitaliser and rejuvenator and a daily food, but heavy, cold and Kapha-increasing; milk products, curd and jaggery preparations are listed among dietary causes of prameha. Never called toxic; context (dosha, disease, dose) decides.",
+   "loci": [
+    "Caraka Su. 27.217-218 (cow milk qualities; foremost rejuvenator)",
+    "Caraka Su. 27.231-233 (ghee increases kapha and fat; uses)",
+    "Caraka Su. 5.12 (milk and ghee among daily foods)",
+    "Caraka Ci. 6.4 (milk products, curd, jaggery among causes of prameha)"
+   ]
+  },
+  "evidence": [
+   {
+    "finding": "Rhinovirus challenge: milk/dairy intake not associated with nasal secretion weight or congestion",
+    "effect": "No association (51 adults, 510 person-days)",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/2154152/",
+    "quality": "moderate (prospective, small)"
+   },
+   {
+    "finding": "Double-blind milk vs indistinguishable soy drink: throat-coating and thick-saliva sensations rose equally in both arms",
+    "effect": "Null for milk vs placebo",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/8452378/",
+    "quality": "moderate (small RCT)"
+   },
+   {
+    "finding": "Milk-mucus believers describe throat sensations, not excess mucus",
+    "effect": "Descriptive",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/8452377/",
+    "quality": "low"
+   },
+   {
+    "finding": "In ENT patients complaining of mucus, blinded dairy-free supplementation reduced self-reported secretions",
+    "effect": "Significant reduction in subjective scores (n=108)",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30178886/",
+    "quality": "low-moderate (small, subjective, selected)"
+   },
+   {
+    "finding": "Lactose intolerance south vs north India",
+    "effect": "66.6% vs 27.4%",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/7234720/",
+    "quality": "low-moderate"
+   },
+   {
+    "finding": "Malabsorption by tolerance test south 88% vs north 66%; symptoms after 50 g lactose 47% vs 16%",
+    "effect": "Malabsorption far exceeds symptoms",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/19889824/",
+    "quality": "moderate"
+   },
+   {
+    "finding": "Most lactose malabsorbers tolerate 12-15 g lactose (~1 cup milk)",
+    "effect": "Tolerable dose",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/20404262/",
+    "quality": "moderate (SR of 36 RCTs)"
+   },
+   {
+    "finding": "Global 68% lactose malabsorption estimate retracted in 2025",
+    "effect": "Do not cite",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28690131/",
+    "quality": "retracted"
+   },
+   {
+    "finding": "Dairy and acne, 14 studies, 78,529 young people",
+    "effect": "Any dairy OR 1.25 (1.15-1.36); milk OR 1.28; publication bias",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30096883/",
+    "quality": "low-moderate (observational MA)"
+   },
+   {
+    "finding": "Dairy and acne: milk associated, yogurt/cheese not",
+    "effect": "Total milk OR 1.48; skim OR 1.82",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29778512/",
+    "quality": "low-moderate"
+   },
+   {
+    "finding": "PURE 21 countries: >2 dairy servings/day vs none",
+    "effect": "Death/major CVD HR 0.84 (0.75-0.94)",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30217460/",
+    "quality": "moderate (large cohort)"
+   },
+   {
+    "finding": "29 cohorts, 938k people: total dairy and milk not associated with CHD, CVD or mortality; fermented dairy inverse",
+    "effect": "Neutral",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28374228/",
+    "quality": "moderate"
+   },
+   {
+    "finding": "Milk/dairy and hip fracture in cohort studies",
+    "effect": "No protective association",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30909722/",
+    "quality": "moderate"
+   },
+   {
+    "finding": "Genetic lactase persistence (higher lifelong milk) and hip fracture",
+    "effect": "HR ~1.0",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29537719/",
+    "quality": "moderate (MR)"
+   },
+   {
+    "finding": "Swedish women: >=3 glasses milk/day vs <1",
+    "effect": "Mortality HR 1.93; no fracture benefit",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/25352269/",
+    "quality": "low-moderate (observational)"
+   }
+  ],
+  "verdict": "Mucus: unsupported as a universal effect (sensation is real but non-specific; one small trial in mucus complainers shows subjective benefit). Toxic: unsupported. Acne: partly supported (milk). 'Most people lactose intolerant': partly supported for south India, overstated. Milk as bone medicine: unsupported for fractures. Classical 'food-medicine, reduce in Kapha/prameha' fits best.",
+  "verdict_grade": "partly supported",
+  "practical": "Dairy is optional, not toxic. 1-2 servings/day if tolerated; prefer curd/takra. Malabsorbers: small amounts with food, fermented or lactose-free milk. Acne: try 2-3 months off milk. Dairy-free: plan calcium, B12, protein. Don't restrict children's milk for 'mucus'.",
+  "change_mind": "Large blinded RCT with objective mucus measures in unselected people; acne-clearing RCTs of dairy removal; South Asian cohort data showing dairy raises CVD or mortality."
+ },
+ {
+  "id": "raw_vs_cooked",
+  "question": "Should most food be eaten raw ('raw before cooked') or warm and cooked?",
+  "camps": [
+   {
+    "position": "Raw before cooked; living foods; no oil; one grain meal a day",
+    "who": [
+     "SatvicMovement (2018-22)"
+    ],
+    "video_ids": [
+     "b-n5H-jpSLc",
+     "xO5FBjz474g"
+    ]
+   },
+   {
+    "position": "Vata types need warm, oily, heavy cooked food; avoid long fasts",
+    "who": [
+     "SatvicMovement (2025)"
+    ],
+    "video_ids": [
+     "r2Al7rG4aag"
+    ]
+   },
+   {
+    "position": "Warm cooked food base; salad as a starter",
+    "who": [
+     "goyalsahabkenuskhe",
+     "AyurvedaforEveryoneOfficial"
+    ],
+    "video_ids": [
+     "4GjZ0asip1Q"
+    ]
+   }
+  ],
+  "classical": {
+   "view": "Eat warm, unctuous food after the previous meal is digested; cooking/processing (karana) changes food properties. Not anti-raw: fruits and harita (fresh greens/herbs) are whole food classes, used as sides and appetisers; dry/raw food increases Vata.",
+   "loci": [
+    "Caraka Vi. 1.24-25 (eat warm, unctuous food)",
+    "Caraka Vi. 1.21-22 (karana: processing by water and fire changes properties)",
+    "Caraka Su. 27.166-177 (harita varga: fresh greens)"
+   ]
+  },
+  "evidence": [
+   {
+    "finding": "Long-term raw-food eaters (n=513): weight loss, underweight and amenorrhoea rising with raw share",
+    "effect": "BMI<18.5 in 25% of women/15% of men; ~30% of women <45 with partial/complete amenorrhoea",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/10436305/",
+    "quality": "low (cross-sectional)"
+   },
+   {
+    "finding": "Raw-food eaters (n=201): favourable LDL/TG but low HDL and B12 deficiency",
+    "effect": "46% low HDL; 38% B12 deficient",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/16177198/",
+    "quality": "low (cross-sectional)"
+   },
+   {
+    "finding": "Raw vegetarians had lower spine and hip BMD",
+    "effect": "Significantly lower BMD (n=18)",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/15795346/",
+    "quality": "low"
+   },
+   {
+    "finding": "Heat processing of tomatoes raised bioaccessible lycopene and antioxidant activity",
+    "effect": "Increase despite vitamin C loss",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/11982434/",
+    "quality": "lab"
+   },
+   {
+    "finding": "Cooking increases net energy gain (peanuts, mice)",
+    "effect": "Higher energy gain from cooked food",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/25293786/",
+    "quality": "animal"
+   },
+   {
+    "finding": "Brassica glucosinolates: short steaming/microwaving preserve, long boiling loses",
+    "effect": "Method-dependent",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/33993075/",
+    "quality": "review"
+   }
+  ],
+  "verdict": "Mostly-raw / raw-first diet: unsupported and, at >=90% raw, associated with underweight, amenorrhoea, low bone mass and B12 deficiency (harmful for some). Warm cooked base with raw sides: supported. H2 supported: Satvic's 2025 shift moves toward both classics and evidence, though older advice is not withdrawn.",
+  "verdict_grade": "unsupported",
+  "practical": "Cooked whole foods with a little ghee/oil as the base; raw fruit, salad, sprouts as sides (more in summer/Pitta, less for Vata, thin, elderly, bloated). Steam or briefly cook greens. Mostly-raw eaters: check B12, weight, periods.",
+  "change_mind": "RCTs showing a mostly-raw diet beats an equally whole-food cooked diet on weight, glucose, lipids or bone without B12/bone harm."
+ },
+ {
+  "id": "water",
+  "question": "Water with/after meals; 'too much water kills'; drink to thirst",
+  "camps": [
+   {
+    "position": "Water right after a meal is like poison",
+    "who": [
+     "RajivdixitjiOfficial"
+    ],
+    "video_ids": [
+     "dtq7XFtjNog"
+    ]
+   },
+   {
+    "position": "Drink too much water, die sooner (title)",
+    "who": [
+     "Mishraveda"
+    ],
+    "video_ids": []
+   },
+   {
+    "position": "Don't over-drink water",
+    "who": [
+     "SatvicMovement"
+    ],
+    "video_ids": []
+   },
+   {
+    "position": "Popular morning ushapan is not in the texts",
+    "who": [
+     "AyurvedaforEveryoneOfficial"
+    ],
+    "video_ids": []
+   }
+  ],
+  "classical": {
+   "view": "Liquids are a third of the meal; a dosha-appropriate after-meal drink (anupana) is recommended and aids digestion; water after meals is withheld only for specific conditions (upper-body Vata, hiccups, dyspnoea, cough, chest lesions, voice users). The AH Su.5 'before/middle/after' verse was not verified in a primary text.",
+   "loci": [
+    "Caraka Vi. 2.3 (one-third liquids)",
+    "Caraka Su. 27.319-326 (anupana recommended)",
+    "Caraka Su. 27.327-328 (who should not drink water after eating)",
+    "Ashtanga Hridaya Su. 8.46-47 (as quoted in CSO commentary)"
+   ]
+  },
+  "evidence": [
+   {
+    "finding": "Boston Marathon runners: hyponatraemia linked to >3 L during race",
+    "effect": "13% hyponatraemic, 0.6% critical",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/15829535/",
+    "quality": "moderate (cohort)"
+   },
+   {
+    "finding": "Exercise-associated hyponatraemia consensus: drink to thirst",
+    "effect": "Recommendation",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/26102445/",
+    "quality": "expert consensus"
+   },
+   {
+    "finding": "No scientific basis for 8x8 glasses",
+    "effect": "-",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/12376390/",
+    "quality": "narrative review"
+   },
+   {
+    "finding": "Water turnover varies widely with size, activity, climate",
+    "effect": "5,604 people, 23 countries",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36423296/",
+    "quality": "high (measurement)"
+   },
+   {
+    "finding": "Higher-normal serum sodium (low hydration) and chronic disease/mortality",
+    "effect": "HR ~1.39 chronic disease (>142); ~1.21 mortality (>144)",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36599719/",
+    "quality": "low-moderate (observational)"
+   },
+   {
+    "finding": "500 mL water before meals on hypocaloric diet",
+    "effect": "~2 kg (44%) greater weight loss over 12 weeks",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/19661958/",
+    "quality": "low-moderate (small RCT)"
+   },
+   {
+    "finding": "Water drunk with a meal empties quickly, ahead of fat and solids",
+    "effect": "Physiology",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/7094791/",
+    "quality": "low (small)"
+   }
+  ],
+  "verdict": "'Water after meals is poison': unsupported and misstates Caraka. 'Too much water kills': true only for forced large volumes/endurance exercise; misleading as general advice. Drink to thirst, sip with meals: supported.",
+  "verdict_grade": "unsupported",
+  "practical": "Drink to thirst (more in heat, exercise, illness); pale urine; sipping warm water or buttermilk with meals is fine; don't force litres on schedule; fluid-restricted patients follow their doctor.",
+  "change_mind": "Trials showing water with/after meals impairs digestion in healthy adults, or cohort data showing harm from thirst-led intake."
+ },
+ {
+  "id": "walk_timing",
+  "question": "Morning walk vs post-meal walk; does a post-meal walk lower glucose more than an equal morning walk?",
+  "camps": [
+   {
+    "position": "Never take a morning walk; walk after dinner",
+    "who": [
+     "RajivdixitjiOfficial"
+    ],
+    "video_ids": [
+     "cXkfuMpgTs0"
+    ]
+   },
+   {
+    "position": "Morning walk/exercise as daily routine",
+    "who": [
+     "SwamiRamdevOfficial",
+     "SatvicMovement",
+     "AyurvedaforEveryoneOfficial",
+     "DrMuraliManoharChirumamilla"
+    ],
+    "video_ids": []
+   },
+   {
+    "position": "Half-capacity exercise reverses insulin resistance",
+    "who": [
+     "DrMuraliManoharChirumamilla"
+    ],
+    "video_ids": [
+     "Xz1TYG8tDvE"
+    ]
+   }
+  ],
+  "classical": {
+   "view": "Moderate exercise brings lightness, reduces Kapha, kindles agni; excess harms. No prohibition of morning exercise found; exercise is a prameha treatment. The '100 steps after meals' saying was not found at a verified locus.",
+   "loci": [
+    "Caraka Su. 7.31-33 (vyayama benefits, moderation, excess)",
+    "Caraka Ci. 6.50 (exercise in prameha)"
+   ]
+  },
+  "evidence": [
+   {
+    "finding": "Three 15-min post-meal walks vs 45-min morning or afternoon walk (older adults, prediabetes)",
+    "effect": "Post-meal significantly better for 3-h post-dinner glucose (P<0.01); similar 24-h improvement",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/23761134/",
+    "quality": "low-moderate (crossover, n=10)"
+   },
+   {
+    "finding": "10 min after each meal vs 30 min once daily, T2D",
+    "effect": "Post-meal glucose iAUC ratio 0.88 (0.78-0.99)",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/27747394/",
+    "quality": "moderate (crossover, n=41)"
+   },
+   {
+    "finding": "20 min walk after vs before dinner, T2D",
+    "effect": "Lower glucose at end of exercise; 4-h AUC NS",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/19560716/",
+    "quality": "low (n=12)"
+   },
+   {
+    "finding": "Light walking breaks in sitting reduce postprandial glucose",
+    "effect": "Significant vs sitting and vs standing",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/35147898/",
+    "quality": "moderate (MA of acute crossovers)"
+   },
+   {
+    "finding": "Morning vs afternoon HIIT in T2D",
+    "effect": "Morning HIIT raised CGM glucose; afternoon lowered",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30426166/",
+    "quality": "low (n=11)"
+   },
+   {
+    "finding": "Activity timing and mortality, UK Biobank (n=92,139)",
+    "effect": "MVPA at any time lowers mortality; midday-afternoon slightly better than morning",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36805455/",
+    "quality": "moderate (observational)"
+   }
+  ],
+  "verdict": "H4 supported for post-meal glucose (small crossover trials). 'Never walk in the morning': unsupported. Post-meal walking: supported.",
+  "verdict_grade": "supported",
+  "practical": "Total activity first; for glucose control add 10-15 min easy walking within 30 min after meals, especially dinner; keep a morning walk if liked; on insulin/sulfonylureas check for lows.",
+  "change_mind": "Long-term RCTs showing no HbA1c/outcome difference from post-meal timing, or evidence of harm from morning walking."
+ },
+ {
+  "id": "diabetes_sweets",
+  "question": "Diabetes and sweets (jaggery/honey/dates); 'diabetics must eat sweet'; remission; stopping medicines",
+  "camps": [
+   {
+    "position": "Diabetics must eat sweet (title)",
+    "who": [
+     "Mishraveda"
+    ],
+    "video_ids": [
+     "xH67zGleKQw"
+    ]
+   },
+   {
+    "position": "Dates/jaggery not sugar; reverse diabetes in 21 days; stop insulin testimonials",
+    "who": [
+     "SatvicMovement"
+    ],
+    "video_ids": [
+     "b-n5H-jpSLc",
+     "QN2arSLKqS8"
+    ]
+   },
+   {
+    "position": "Raisins keep diabetes right; cured in a week",
+    "who": [
+     "Sanyasi_Ayurveda"
+    ],
+    "video_ids": [
+     "B0xhCdBC8qk",
+     "G1FCRkIa5A0"
+    ]
+   },
+   {
+    "position": "Sponsored juice resets sugar mechanism",
+    "who": [
+     "DrRobinSharma"
+    ],
+    "video_ids": [
+     "VjjaPJe2zJk"
+    ]
+   },
+   {
+    "position": "Prameha is yapya (manageable); test HbA1c; exercise; aged rice",
+    "who": [
+     "DrMuraliManoharChirumamilla",
+     "AyurvedaforEveryoneOfficial"
+    ],
+    "video_ids": [
+     "UvlG7D2nl44",
+     "Xz1TYG8tDvE",
+     "0pvAkyVi6u4"
+    ]
+   },
+   {
+    "position": "Salad, fruit, then meal; methi+kalonji",
+    "who": [
+     "goyalsahabkenuskhe"
+    ],
+    "video_ids": [
+     "4GjZ0asip1Q"
+    ]
+   }
+  ],
+  "classical": {
+   "view": "Jaggery preparations, milk products, curd and Kapha foods cause prameha; diet is barley-based, light and drying, with honey only as a vehicle in Kapha prameha; obese patients are lightened, emaciated ones nourished; exercise treats prameha. No basis for 'diabetics must eat sweet'.",
+   "loci": [
+    "Caraka Ci. 6.4 (causes incl. guda preparations)",
+    "Caraka Ci. 6.15-17 (obese vs emaciated; nourishing therapy for the weak)",
+    "Caraka Ci. 6.18-24 (barley diet; barley with honey in kapha prameha)",
+    "Caraka Ci. 6.50 (exercise)"
+   ]
+  },
+  "evidence": [
+   {
+    "finding": "DiRECT: total diet replacement with supervised drug withdrawal",
+    "effect": "Remission 46% vs 4% at 12 mo (OR 19.7); 86% if >=15 kg lost",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29221645/",
+    "quality": "high (cluster RCT)"
+   },
+   {
+    "finding": "DiRECT at 2 years",
+    "effect": "Remission 36% vs 3%; tied to sustained weight loss",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30852132/",
+    "quality": "high"
+   },
+   {
+    "finding": "Dates GI in healthy and T2D subjects",
+    "effect": "Low GI; no large excursions at test portion",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/21619670/",
+    "quality": "low (small)"
+   },
+   {
+    "finding": "Honey controlled trials",
+    "effect": "Fasting glucose -0.20 mmol/L; low certainty",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36379223/",
+    "quality": "low (MA, GRADE low)"
+   },
+   {
+    "finding": "Low GI/GL diets in diabetes",
+    "effect": "Modest HbA1c reduction",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/34348965/",
+    "quality": "moderate (MA of RCTs)"
+   },
+   {
+    "finding": "GI tables",
+    "effect": "Reference; no robust jaggery GI study found",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/34258626/",
+    "quality": "reference"
+   },
+   {
+    "finding": "DKA precipitants in 543 Indian admissions",
+    "effect": "Insulin omission/non-compliance ~37%",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42458922/",
+    "quality": "low (hospital series)"
+   },
+   {
+    "finding": "DKA in Indian series",
+    "effect": "Insulin omission 20%",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/1960152/",
+    "quality": "low"
+   },
+   {
+    "finding": "Fasting with glucose-lowering drugs raises hypoglycaemia risk",
+    "effect": "Cochrane review",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/37435938/",
+    "quality": "moderate"
+   }
+  ],
+  "verdict": "'Diabetics must eat sweet': unsupported (harmful if literal). 'Natural sugars are safe': partly supported at best - portion matters; jaggery no better than sugar. T2D remission via weight loss: supported (not T1D, not in a week). Stopping meds unsupervised: harmful.",
+  "verdict_grade": "harmful",
+  "practical": "Treat sugar, jaggery, honey, dates, raisins alike: small amounts with meals, check with glucometer. Aim for sustained weight loss with doctor-adjusted medicines; never stop insulin alone; carry sugar if on insulin/sulfonylureas.",
+  "change_mind": "RCTs showing jaggery/honey/dates improve HbA1c vs usual carbohydrate; a verified classical locus recommending sweets for prameha generally; remission evidence in type 1."
+ },
+ {
+  "id": "early_dinner",
+  "question": "Early dinner / not eating after sunset: what do eTRE trials show?",
+  "camps": [
+   {
+    "position": "Finish dinner by 7 pm; digestion follows the sun",
+    "who": [
+     "SatvicMovement"
+    ],
+    "video_ids": [
+     "pGxxoV019CM"
+    ]
+   },
+   {
+    "position": "Eat before sunset",
+    "who": [
+     "goyalsahabkenuskhe"
+    ],
+    "video_ids": [
+     "IJPjSZBpAQA"
+    ]
+   },
+   {
+    "position": "Dinner by 7-8 pm then walk",
+    "who": [
+     "RajivdixitjiOfficial"
+    ],
+    "video_ids": [
+     "cXkfuMpgTs0"
+    ]
+   },
+   {
+    "position": "Early dinner in dinacharya",
+    "who": [
+     "SwamiRamdevOfficial",
+     "AyurvedaforEveryoneOfficial"
+    ],
+    "video_ids": []
+   }
+  ],
+  "classical": {
+   "view": "Eat when the previous meal is digested and hungry; night digestion is weaker (no curd at night). Evening meals are assumed; no strict 'nothing after sunset' rule found.",
+   "loci": [
+    "Caraka Vi. 1.24-25 (eat after previous meal digested)",
+    "Caraka Su. 7.61 (no curd at night; commentary: digestion weak at night)"
+   ]
+  },
+  "evidence": [
+   {
+    "finding": "eTRF (6-h window ending before 3 pm) vs 12-h, isocaloric, men with prediabetes",
+    "effect": "Improved insulin sensitivity, BP, oxidative stress without weight loss",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29754952/",
+    "quality": "low (very small crossover)"
+   },
+   {
+    "finding": "8am-2pm vs 8am-8pm for 4 days",
+    "effect": "24-h glucose -4 mg/dL; excursions -12 mg/dL",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/31151228/",
+    "quality": "low (n=11)"
+   },
+   {
+    "finding": "eTRE 7am-3pm + calorie restriction vs >=12 h + CR, 14 wk",
+    "effect": "-2.3 kg weight; DBP -4 mmHg; fat NS",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/35939311/",
+    "quality": "moderate (RCT n=90)"
+   },
+   {
+    "finding": "Late-window 16:8 (noon-8pm) vs 3 meals, 12 wk",
+    "effect": "-0.26 kg (NS); lean mass loss",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/32986097/",
+    "quality": "moderate (RCT n=116)"
+   },
+   {
+    "finding": "8am-4pm TRE + CR vs CR alone, 12 mo",
+    "effect": "-8.0 vs -6.3 kg, NS",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/35443107/",
+    "quality": "high (RCT n=139)"
+   },
+   {
+    "finding": "Dinner at 22:00 vs 18:00, isocaloric",
+    "effect": "Higher nocturnal glucose, lower fat oxidation, higher cortisol",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/32525525/",
+    "quality": "low-moderate (crossover n=20)"
+   },
+   {
+    "finding": "Late lunch eaters lose less weight",
+    "effect": "Association",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/23357955/",
+    "quality": "low (observational)"
+   },
+   {
+    "finding": "IF network meta-analysis",
+    "effect": "Only ADF beat continuous CR (-1.29 kg)",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/40533200/",
+    "quality": "moderate (NMA)"
+   }
+  ],
+  "verdict": "Partly supported: earlier, lighter dinners give modest glucose/BP benefits and late dinners have acute metabolic costs, but timing adds little weight loss when calories are matched. Classical 'light dinner after digestion' fits better than a strict sunset rule.",
+  "verdict_grade": "partly supported",
+  "practical": "Main meal at lunch; lighter dinner finished 2-3 h before sleep; no late snacking. Shift workers, insulin/sulfonylurea users, pregnancy, eating disorders: adapt with a doctor.",
+  "change_mind": "Large long calorie-matched RCTs showing outcome benefit (upgrade), or showing no glucose benefit from earlier dinners (downgrade)."
+ },
+ {
+  "id": "kapalbhati",
+  "question": "Is Kapalbhati / forceful breathing suitable for everyone?",
+  "camps": [
+   {
+    "position": "Kapalbhati suits everyone; balances sugar and cholesterol",
+    "who": [
+     "SwamiRamdevOfficial"
+    ],
+    "video_ids": [
+     "AtG7cx6p7DY"
+    ]
+   },
+   {
+    "position": "Thyroid eliminated with Ayurveda/yoga (title)",
+    "who": [
+     "SwamiRamdevOfficial"
+    ],
+    "video_ids": [
+     "-XoN_tiNWKM"
+    ]
+   },
+   {
+    "position": "Daily breath and yoga",
+    "who": [
+     "SatvicMovement"
+    ],
+    "video_ids": []
+   }
+  ],
+  "classical": {
+   "view": "Not found in the Caraka chapters opened; originates in later Hatha-yoga manuals (HYP, Gheranda) as a cleansing practice - not opened in primary form here. Ayurvedic principle: exert only to moderate capacity; excess causes breathlessness, cough, exhaustion.",
+   "loci": [
+    "Caraka Su. 7.31-33 (moderate exercise; harms of excess)"
+   ]
+  },
+  "evidence": [
+   {
+    "finding": "Acute cardiovascular response during kapalbhati",
+    "effect": "HR +9 bpm; SBP +15, DBP +6 mmHg; reduced vagal tone",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/1818666/",
+    "quality": "low (n=17)"
+   },
+   {
+    "finding": "Spontaneous pneumothorax caused by kapalbhati",
+    "effect": "Case report",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/15136413/",
+    "quality": "case report"
+   },
+   {
+    "finding": "Fast yogic breathing and bladder neck/urethral mobility",
+    "effect": "Descent/displacement; partly offset by moolabandha",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/32030027/",
+    "quality": "low (n=15)"
+   },
+   {
+    "finding": "Yoga adverse-event case reports: forceful breathing commonly cited",
+    "effect": "Beginners should avoid forceful breathing",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/24146758/",
+    "quality": "low (case series SR)"
+   },
+   {
+    "finding": "Yoga RCT safety meta-analysis",
+    "effect": "No more serious AEs than usual care/exercise",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/26116216/",
+    "quality": "moderate"
+   },
+   {
+    "finding": "Slow breathing lowers BP",
+    "effect": "SBP -5.6, DBP -3 mmHg",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/31331557/",
+    "quality": "moderate (heterogeneous MA)"
+   },
+   {
+    "finding": "Kapalbhati research protocols diverge from traditional texts",
+    "effect": "-",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36669770/",
+    "quality": "review"
+   }
+  ],
+  "verdict": "'For everyone': unsupported and harmful for some (raises BP, intra-abdominal/thoracic pressure). Low-risk for healthy adults practising gently. Sugar/cholesterol/thyroid claims unsupported.",
+  "verdict_grade": "harmful",
+  "practical": "Learn from a teacher; start small; stop if dizzy; empty stomach. Skip in pregnancy/postpartum, hernia, recent surgery, uncontrolled BP, heart disease, epilepsy, glaucoma/retinal disease, past pneumothorax, prolapse/incontinence, acute reflux/ulcer. Prefer slow breathing. Never replace medicines.",
+  "change_mind": "Adequate RCTs showing safe HbA1c/lipid/BP benefit in those conditions, or safety cohorts in hypertensives and pregnancy."
+ },
+ {
+  "id": "ghee",
+  "question": "Ghee: medicine or cardiovascular risk?",
+  "camps": [
+   {
+    "position": "Ghee is the world's number 1 medicine (title)",
+    "who": [
+     "Mishraveda"
+    ],
+    "video_ids": [
+     "IZKSmp_TmAc"
+    ]
+   },
+   {
+    "position": "Cow milk and ghee as food-medicine",
+    "who": [
+     "AyurvedaforEveryoneOfficial",
+     "RajivdixitjiOfficial"
+    ],
+    "video_ids": [
+     "Gob_9Luq6JI"
+    ]
+   },
+   {
+    "position": "No oil; whole foods instead of extracted fats",
+    "who": [
+     "SatvicMovement"
+    ],
+    "video_ids": [
+     "b-n5H-jpSLc"
+    ]
+   }
+  ],
+  "classical": {
+   "view": "Ghee is highly praised (memory, agni, ojas; most unctuous; base of medicines) but increases Kapha and fat; obesity and obese prameha call for Kapha- and fat-reducing food. Medicine in measured doses for the right person.",
+   "loci": [
+    "Caraka Su. 27.231-233 (ghee qualities incl. increases kapha and fat)",
+    "Caraka Su. 21 (obesity: reduce kapha and meda)",
+    "Caraka Ci. 6.15-17 (obese prameha lightened)"
+   ]
+  },
+  "evidence": [
+   {
+    "finding": "Reducing saturated fat for >=2 years",
+    "effect": "Combined CVD events RR 0.79 (0.66-0.93); mortality ~unchanged",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/32428300/",
+    "quality": "high (Cochrane, GRADE moderate)"
+   },
+   {
+    "finding": "Butter vs olive oil, double-blind crossover",
+    "effect": "Butter raised total and LDL cholesterol",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/26135349/",
+    "quality": "moderate (RCT n=47)"
+   },
+   {
+    "finding": "Butter and outcomes in cohorts, per 14 g/day",
+    "effect": "Mortality RR 1.01; CVD 1.00; diabetes 0.96",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/27355649/",
+    "quality": "moderate (MA of cohorts)"
+   },
+   {
+    "finding": "Rural Rajasthan: high ghee eaters",
+    "effect": "Lower CHD prevalence OR 0.23 (confounded)",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/9212571/",
+    "quality": "low (cross-sectional)"
+   },
+   {
+    "finding": "Moradabad: ghee as main fat",
+    "effect": "Higher CAD prevalence",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/8910075/",
+    "quality": "low (cross-sectional)"
+   },
+   {
+    "finding": "Rat ghee feeding",
+    "effect": "No rise or lower serum cholesterol",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/10715590/",
+    "quality": "animal"
+   },
+   {
+    "finding": "Ghee, lipids and lipid peroxidation (review of rat data)",
+    "effect": "Heated ghee contains cholesterol oxides",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/22131700/",
+    "quality": "animal/review"
+   }
+  ],
+  "verdict": "'No. 1 medicine': unsupported. 'Causes heart disease': partly supported (raises LDL; lowering SFA cuts CVD events) but small culinary amounts look near-neutral. Classical 'measured dose, reduce in Kapha/obesity' fits best.",
+  "verdict_grade": "partly supported",
+  "practical": "About 1-2 tsp (5-10 g)/day within a total-fat budget; vegetable oils for most cooking; low end and lipid checks if high LDL, heart disease, obesity, gallbladder disease; don't reheat repeatedly; never mix with vanaspati.",
+  "change_mind": "Indian RCT showing culinary ghee doesn't raise LDL vs vegetable oils, or outcome benefit; cohort harm at 1-2 tsp/day would lower the limit."
+ },
+ {
+  "id": "fasting_16_8",
+  "question": "Is a 16-hour daily fast (16:8) suitable for everyone?",
+  "camps": [
+   {
+    "position": "16-h daily fast suits everyone; digestion uses 70% of energy",
+    "who": [
+     "SatvicMovement"
+    ],
+    "video_ids": [
+     "zKEz9a9RCZ8"
+    ]
+   },
+   {
+    "position": "16-h fast as step 1 of reversal plans",
+    "who": [
+     "SatvicMovement"
+    ],
+    "video_ids": [
+     "QN2arSLKqS8",
+     "BdHLpCv006E"
+    ]
+   },
+   {
+    "position": "Vata types avoid long fasts",
+    "who": [
+     "SatvicMovement (2025)"
+    ],
+    "video_ids": [
+     "r2Al7rG4aag"
+    ]
+   }
+  ],
+  "classical": {
+   "view": "Langhana is chosen by constitution, strength and disease; obese/strong lightened, emaciated/weak nourished; no universal fasting length.",
+   "loci": [
+    "Caraka Ci. 6.15-17",
+    "Caraka Su. 7.31-33"
+   ]
+  },
+  "evidence": [
+   {
+    "finding": "Diet-induced thermogenesis share of daily energy",
+    "effect": "5-15%, not 70%",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/15507147/",
+    "quality": "review of measurements"
+   },
+   {
+    "finding": "16:8 (noon-8pm) vs 3 meals",
+    "effect": "-0.26 kg NS; lean mass loss",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/32986097/",
+    "quality": "moderate (RCT)"
+   },
+   {
+    "finding": "TRE + CR vs CR, 12 mo",
+    "effect": "NS difference",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/35443107/",
+    "quality": "high (RCT)"
+   },
+   {
+    "finding": "IF network meta-analysis",
+    "effect": "TRE not better than continuous CR",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/40533200/",
+    "quality": "moderate"
+   },
+   {
+    "finding": "Fasting on glucose-lowering drugs",
+    "effect": "Hypoglycaemia risk",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/37435938/",
+    "quality": "Cochrane"
+   }
+  ],
+  "verdict": "'For everyone': unsupported; '70% of energy': false. Reasonable option for some healthy overweight adults (early window better); harmful for those on insulin/sulfonylureas, pregnant, adolescents, underweight, eating disorders.",
+  "verdict_grade": "unsupported",
+  "practical": "12-h overnight gap as default; if 16:8, early window, adequate protein, strength training; doctor first if on glucose-lowering drugs, pregnant, underweight, <18 or history of eating disorder.",
+  "change_mind": "Long calorie-matched RCTs showing outcome benefit of 16:8 over 12-h eating without lean-mass loss."
+ },
+ {
+  "id": "tea_coffee_bones",
+  "question": "Do tea and coffee leach calcium and cause osteoporosis?",
+  "camps": [
+   {
+    "position": "Tea and coffee leach calcium and cause osteoporosis",
+    "who": [
+     "SatvicMovement"
+    ],
+    "video_ids": [
+     "HaUrqiBSjYM"
+    ]
+   }
+  ],
+  "classical": {
+   "view": "Tea and coffee post-date the classical texts; no locus.",
+   "loci": []
+  },
+  "evidence": [
+   {
+    "finding": "Caffeine and calcium economy",
+    "effect": "Very small absorption effect, offset by 1-2 tbsp milk; no effect on 24-h urinary calcium",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/12204390/",
+    "quality": "review of balance studies"
+   },
+   {
+    "finding": "Coffee, tea and hip fracture",
+    "effect": "Coffee no clear association; tea 1-4 cups/day lower risk",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/24196722/",
+    "quality": "MA observational"
+   },
+   {
+    "finding": "Tea and bone health",
+    "effect": "Fracture RR 0.91 (0.85-0.98); osteoporosis RR 0.80",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/38057603/",
+    "quality": "MA observational"
+   },
+   {
+    "finding": "Coffee and hip fracture",
+    "effect": "+29.7% highest vs lowest, NS",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/25191572/",
+    "quality": "MA"
+   }
+  ],
+  "verdict": "Unsupported at normal intakes (overstated); tea associated with better bones; coffee neutral except possibly very high intake with low calcium.",
+  "verdict_grade": "unsupported",
+  "practical": "3-4 cups tea or 2-3 cups coffee/day fine for bones with adequate calcium; milky chai offsets caffeine; cut back for sleep, reflux, palpitations, pregnancy - not bones.",
+  "change_mind": "RCT or MR evidence that moderate caffeine lowers BMD or raises fractures with adequate calcium."
+ },
+ {
+  "id": "eyesight_glasses",
+  "question": "Can remedies, eye exercises or sun gazing improve eyesight and remove glasses?",
+  "camps": [
+   {
+    "position": "Improve eyesight and remove glasses (title)",
+    "who": [
+     "VidyaSagarAyurveda"
+    ],
+    "video_ids": [
+     "T1M6j5lrsEw"
+    ]
+   },
+   {
+    "position": "Sun gazing at sunrise improves eyesight",
+    "who": [
+     "SatvicMovement"
+    ],
+    "video_ids": [
+     "pqK-OMChLFU"
+    ]
+   }
+  ],
+  "classical": {
+   "view": "Eye-care routines exist in Ayurveda but no locus was verified here; no classical support found for sun gazing restoring vision.",
+   "loci": []
+  },
+  "evidence": [
+   {
+    "finding": "Sun gazing causes solar retinopathy",
+    "effect": "Permanent macular damage",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/1267309/",
+    "quality": "case reports"
+   },
+   {
+    "finding": "Solar retinopathy after sun gazing (OCT)",
+    "effect": "Foveal layer disruption",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/34048970/",
+    "quality": "case report"
+   },
+   {
+    "finding": "Outdoor time and myopia in children",
+    "effect": "Prevents onset (trials RR ~0.54); no effect on progression",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28251836/",
+    "quality": "MA"
+   },
+   {
+    "finding": "Chinese eye exercises and myopia",
+    "effect": "Adjusted OR 0.87; low quality; no reversal evidence",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36969666/",
+    "quality": "MA observational"
+   }
+  ],
+  "verdict": "Removing glasses with remedies/exercises: unsupported. Sun gazing: harmful. Outdoor time to prevent childhood myopia: supported.",
+  "verdict_grade": "unsupported",
+  "practical": "Wear prescribed glasses; regular eye checks (more often after 40); children >=2 h outdoors daily; never look at the sun; sudden vision changes are urgent.",
+  "change_mind": "RCTs showing a remedy/exercise reduces established myopia or presbyopia by refraction over a year."
+ },
+ {
+  "id": "kidney_stones",
+  "question": "Can kidney stones be cured at home with patharchatta (Bryophyllum) or herbs?",
+  "camps": [
+   {
+    "position": "Bryophyllum leaf twice daily dissolves kidney and gall stones",
+    "who": [
+     "NityanandamAyurveda"
+    ],
+    "video_ids": [
+     "-L2BBbf9V2c"
+    ]
+   },
+   {
+    "position": "Cure kidney disease from the root (title)",
+    "who": [
+     "VidyaSagarAyurveda"
+    ],
+    "video_ids": []
+   },
+   {
+    "position": "Calcium tablets cause stones; buy our calcium",
+    "who": [
+     "AyurvedaforEveryoneOfficial"
+    ],
+    "video_ids": [
+     "Gob_9Luq6JI"
+    ]
+   }
+  ],
+  "classical": {
+   "view": "Recent stones treated with medicines, medicated milk, alkalis, ghee; enlarged/chronic stones need surgery when medicines fail, despite its risk.",
+   "loci": [
+    "Sushruta Ci. 7.1-2 (recent vs chronic stones)",
+    "Sushruta Ci. 7.11-12 (surgery when medicines fail)"
+   ]
+  },
+  "evidence": [
+   {
+    "finding": "Water >=2 L/day in recurrent stone formers (Borghi 1996 RCT, reviewed)",
+    "effect": "Recurrence 12.1% vs 27% at 5 y",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/38310269/",
+    "quality": "RCT (via review)"
+   },
+   {
+    "finding": "Normal-calcium low-salt low-animal-protein vs low-calcium diet",
+    "effect": "Recurrence RR 0.49 (0.24-0.98)",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/11784873/",
+    "quality": "high (RCT)"
+   },
+   {
+    "finding": "Alpha blockers for ureteric stones",
+    "effect": "Passage RR 1.49; 1.57 for larger stones",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/27908918/",
+    "quality": "moderate (MA 55 RCTs)"
+   },
+   {
+    "finding": "Bryophyllum anti-urolithiatic effect",
+    "effect": "Rat model only",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/34765518/",
+    "quality": "animal"
+   },
+   {
+    "finding": "Bryophyllum for stones in silico",
+    "effect": "Docking only",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42152638/",
+    "quality": "in silico"
+   },
+   {
+    "finding": "Bryophyllum human RCT (overactive bladder, not stones)",
+    "effect": "Not stone evidence",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/23218404/",
+    "quality": "RCT, other indication"
+   }
+  ],
+  "verdict": "Patharchatta dissolves stones: unsupported in humans. Kidney disease cured from the root: unsupported, potentially harmful. Fluids, normal-calcium low-salt diet, alpha blockers: supported.",
+  "verdict_grade": "unsupported",
+  "practical": "~2.5 L urine/day; normal dietary calcium; less salt and animal protein; stone analysis; urgent care for fever with flank pain, single kidney, vomiting or unrelenting pain; avoid long-term Bryophyllum and in pregnancy.",
+  "change_mind": "Human RCT showing Bryophyllum or another herb increases stone passage or reduces recurrence vs placebo."
+ }
+]

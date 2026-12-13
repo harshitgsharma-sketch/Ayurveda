@@ -486,7 +486,7 @@ async function viewEvidence(filter = 'all') {
 }
 
 /* ---------- router ---------- */
-const NAV = { '': 'today', quiz: 'quiz', result: 'quiz', learn: 'learn', evidence: 'evidence' };
+const NAV = { '': 'today', quiz: 'quiz', result: 'quiz', learn: 'learn', evidence: 'evidence', tools: 'tools', research: 'research' };
 
 async function route() {
   clearTimers();
@@ -500,6 +500,8 @@ async function route() {
     else if (page === 'learn' && a) await viewChapter(a, b);
     else if (page === 'learn') viewLearn();
     else if (page === 'evidence') await viewEvidence();
+    else if (page === 'research') await (await import('./research.js')).viewResearch(main, a, b);
+    else if (page === 'tools') await (await import('./tools.js')).viewTools(main, a, b);
     else await viewToday();
   } catch (err) {
     console.error(err);

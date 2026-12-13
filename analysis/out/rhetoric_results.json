@@ -189,9 +189,9 @@
  },
  "H4_dmra": {
   "cure_titles_naming_condition": 0.7566137566137566,
-  "cure_titles_naming_dmra_condition": 0.5251322751322751,
-  "n_cure_dmra_videos": 397,
-  "views_cure_dmra": 273467900,
+  "cure_titles_naming_dmra_condition": 0.3029100529100529,
+  "n_cure_dmra_videos": 229,
+  "views_cure_dmra": 160821123,
   "by_condition": [
    [
     "joints",
