@@ -55,8 +55,8 @@ Source: Suśruta Sū 6 and Aṣṭāṅga Hṛdaya Sū 12.24–26. Classically, 
 - **Lifestyle:** moonlight walks (traditional), cooling Abhyanga, keep the head cool.
 - **Classical:** a time for mild purgation (*virecana*, supervised) or simple bitters.
 
-### ❄️ Early & late winter (Hemanta & Śiśira), Vata, with Agni strongest
-*Cold and dry, so Vata rises. But Agni is strong, so this is the best season to build strength and Ojas.*
+### ❄️ Early & late winter (Hemanta & Śiśira): Agni strongest, Kapha builds up
+*Classically, Pitta settles in early winter and Kapha quietly accumulates through late winter, ready to flare in spring. Agni is at its strongest, so this is the best season to build strength and Ojas. Late winter's cold, dry wind can also raise Vata, especially if you under-eat. (Modern Western books call this "Vata season"; see 4.2.)*
 - **Food:** heavier, nourishing, oily, sweet, sour, salty. Soups, stews, ghee, nuts, sesame, jaggery, root vegetables, warm milk, *chyawanprash*. Don't under-eat: strong Agni without fuel "burns" your tissues.
 - **Lifestyle:** **daily warm Abhyanga with sesame oil**, warm clothes (cover your head and ears), strength training, steam or sauna, slightly more sleep.
 - **Best season for rasāyana** (rejuvenation). See [Ch. 6](06-long-term.md).

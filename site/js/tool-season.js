@@ -2,7 +2,7 @@
 import { bindTips } from './charts.js';
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const KEY = 'ayur:season:city';
+export const KEY = 'ayur:season:city';
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const CUM = [0, 31, 59, 90, 120, 151, 181, 212, 243, 273, 304, 334];
 const doy = (mmdd) => { const [m, d] = mmdd.split('-').map(Number); return CUM[m - 1] + d - 1; }; // 0..364
@@ -10,7 +10,7 @@ const fromDoy = (n) => { const x = ((n % 365) + 365) % 365; const m = CUM.findLa
 const todayDoy = () => { const t = new Date(); return Math.min(364, CUM[t.getMonth()] + t.getDate() - 1); };
 
 // What each ritu means, condensed from chapter 4 of the guide.
-const RITU = {
+export const RITU = {
   Shishira: { name: 'Śiśira', en: 'Late winter', tone: 'cold', dosha: 'Kapha builds up', agni: 'Digestion strong', food: 'Warm, nourishing and oily food; sweet, sour and salty tastes; sesame, jaggery, ghee, soups.', life: 'Daily warm sesame-oil massage, warm clothes, strength training, a little more sleep.' },
   Vasanta: { name: 'Vasanta', en: 'Spring', tone: 'kapha', dosha: 'Kapha flares', agni: 'Digestion dull', food: 'Light, warm and dry; bitter, pungent and astringent tastes; greens, barley, millets, ginger. Less dairy, sweets and fried food.', life: 'The year’s most vigorous exercise. Wake early, skip daytime naps.' },
   Grishma: { name: 'Grīṣma', en: 'Summer', tone: 'hot', dosha: 'Pitta high, Vata builds up', agni: 'Digestion weak', food: 'Cooling, sweet and liquid; fruit, cucumber, coconut water, rice, mung, buttermilk. Less chilli, sour and alcohol.', life: 'Light exercise only, early or late. Short midday rest is fine. Drink before you’re thirsty.' },
@@ -61,16 +61,19 @@ function climateTable(city) {
     </tbody></table></div></details>`;
 }
 
-function render(main, d, name) {
-  const city = d.cities.find((c) => c.name === name) || d.cities[0];
-  const t = todayDoy();
+// The ritu a city is in today, the next one, and whether today falls in a ritu-sandhi
+// (the last 7 days before a season starts or the first 7 after, AH Su 3.58). Used by the Today page too.
+export function cityNow(city, t = todayDoy()) {
   const now = ritusAt(city.ritus, t);
-  const R = RITU[now.ritu];
-  // Next change: first segment start after today (wrapping), skipping the wrap continuation of the same ritu.
   const starts = city.ritus.map((r) => ({ ritu: r.ritu, a: doy(r.from) }));
   const next = starts.map((s) => ({ ...s, dist: (s.a - t + 365) % 365 || 365 })).sort((p, q) => p.dist - q.dist)[0];
-  // Ritu-sandhi: the last 7 days before a season starts or the first 7 days after (AH Su 3.58).
   const inSandhi = next.dist <= 7 || starts.some((s) => (t - s.a + 365) % 365 < 7);
+  return { now, R: RITU[now.ritu], next, inSandhi, nextFrom: fromDoy(next.a) };
+}
+
+function render(main, d, name) {
+  const city = d.cities.find((c) => c.name === name) || d.cities[0];
+  const { now, R, next, inSandhi } = cityNow(city);
   const weak = city.tropical_mode || city.weak_thermal_seasonality;
   main.innerHTML = `
     <nav class="crumbs" aria-label="Breadcrumb"><a href="#/tools">Tools</a> <span aria-hidden="true">/</span> Your local seasons</nav>

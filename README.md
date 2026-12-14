@@ -23,7 +23,27 @@ Each chapter has **micro-fixes** (changes that take 1–15 minutes and can start
 
 ## The website: Ayurveda Daily
 
-The [`site/`](site/) folder holds an interactive companion built from these chapters: a body-type quiz, a "Today" dashboard (dosha clock, season, habit checklist, tongue check), lesson cards for every chapter, and an evidence explorer. It reads the markdown files directly, so **editing a chapter updates the site**. Quiz answers, ticks and progress stay in your browser.
+**Live at https://harshitgsharma-sketch.github.io/Ayurveda/site/**
+
+The [`site/`](site/) folder holds an interactive companion built from these chapters and the research in this repository:
+
+- **Today:** a dashboard with the dosha clock, your season (from the textbook calendar or your own city's climate), a habit checklist, a tongue check, a daily "myth or fact", your running self-experiment and herb alerts for your medicines.
+- **My type:** a body-type quiz.
+- **Learn:** lesson cards for every chapter. Each card shows where its rules come from in the classical texts.
+- **Evidence:** every practice with an honest evidence label, linked to full dossiers.
+- **Tools:**
+  - a herb safety checker (39 herbs × 17 kinds of medicine)
+  - "test it on yourself" randomised experiments
+  - your local seasons for 50 cities
+  - a six-taste meal planner with the classical bad-combination checker
+- **Research:**
+  - cure language in 8,677 YouTube titles
+  - 12 contested questions
+  - where the guide's rules come from
+  - whether AI chatbots repeat Ayurveda myths
+  - channels to study next
+
+It reads the markdown files directly, so **editing a chapter updates the site**. Research data is exported to `site/data/` with `python3 analysis/export_site.py`. Quiz answers, ticks, experiments and medicine choices stay in your browser.
 
 To run it locally, serve the repository root and open `/site/`:
 
@@ -31,7 +51,11 @@ To run it locally, serve the repository root and open `/site/`:
 python3 -m http.server 8000
 ```
 
-Then visit http://localhost:8000/site/. On GitHub Pages, publish from the repository root and the site lives at `/site/`.
+Then visit http://localhost:8000/site/. GitHub Pages publishes from the repository root, which redirects to `/site/`.
+
+## Research
+
+[`research/`](research/README.md) holds the studies behind the site, each with hypotheses, methods, results and limits. It also lists the corrections they led to in the guide.
 
 ## If you only read one page: the 10 highest-leverage habits
 

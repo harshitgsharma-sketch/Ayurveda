@@ -76,11 +76,11 @@ export const SEASON_MODES = {
       { name: 'Grīṣma · summer', start: [5, 15], dosha: 'p', col: 'Summer' },
       { name: 'Varṣā · monsoon', start: [7, 15], dosha: 'v', col: 'Monsoon' },
       { name: 'Śarad · autumn', start: [9, 15], dosha: 'p', col: 'Autumn' },
-      { name: 'Hemanta · early winter', start: [11, 15], dosha: 'v', col: 'Winter' },
+      { name: 'Hemanta · early winter', start: [11, 15], dosha: 'k', col: 'Winter' },
     ],
   },
   north: {
-    label: 'Temperate, northern',
+    label: 'Temperate north (modern scheme)',
     seasons: [
       { name: 'Kapha season · spring', start: [3, 1], dosha: 'k', col: 'Spring' },
       { name: 'Pitta season · summer', start: [7, 1], dosha: 'p', col: 'Summer' },
@@ -88,7 +88,7 @@ export const SEASON_MODES = {
     ],
   },
   south: {
-    label: 'Temperate, southern',
+    label: 'Temperate south (modern scheme)',
     seasons: [
       { name: 'Kapha season · spring', start: [9, 1], dosha: 'k', col: 'Spring' },
       { name: 'Pitta season · summer', start: [1, 1], dosha: 'p', col: 'Summer' },

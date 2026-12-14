@@ -90,7 +90,8 @@ function clockSVG(now = new Date()) {
 function renderClock(el) {
   const cur = currentBlock();
   el.innerHTML = `<div class="clock">${clockSVG()}</div>
-    <p class="now"><span class="pill ${cur.dosha}">${esc(cur.label)}</span> ${esc(cur.now)}</p>`;
+    <p class="now"><span class="pill ${cur.dosha}">${esc(cur.label)}</span> ${esc(cur.now)}</p>
+    <p class="muted small">The fixed 4-hour blocks are a modern scheme; the classics divide the day into thirds from sunrise. <a href="#/learn/02-daily-routine/1">Where this comes from</a></p>`;
 }
 
 function seasonNow(modeKey, now = new Date()) {
@@ -117,15 +118,32 @@ function exerciseWords(v) {
   return map[v.trim()] || v;
 }
 
+// The local-seasons tool's ritus, mapped to the Chapter 4 checklist columns and the dosha to watch.
+const RITU_COL = { Shishira: ['Winter', 'k'], Vasanta: ['Spring', 'k'], Grishma: ['Summer', 'p'], Varsha: ['Monsoon', 'v'], Sharad: ['Autumn', 'p'], Hemanta: ['Winter', 'k'] };
+async function citySeason() {
+  let name = null; try { name = localStorage.getItem('ayur:season:city'); } catch { /* ignore */ }
+  const [{ cityNow, RITU }, d] = await Promise.all([import('./tool-season.js'), fetch('data/cities.json').then((r) => r.json())]);
+  const city = d.cities.find((c) => c.name === name) || d.cities.find((c) => c.name === 'Delhi');
+  const n = cityNow(city);
+  const [col, dosha] = RITU_COL[n.now.ritu];
+  const days = n.next.dist;
+  return {
+    city: city.name,
+    cur: { name: `${n.R.name} · ${n.R.en.toLowerCase()}`, dosha, col },
+    next: { name: `${RITU[n.next.ritu].name} · ${RITU[n.next.ritu].en.toLowerCase()}` },
+    toNext: days, transition: n.inSandhi,
+  };
+}
+
 async function renderSeason(el) {
   const mode = store.get('seasonMode', 'india');
   const table = await getSeasonTable();
-  const s = seasonNow(mode);
+  const s = mode === 'city' ? await citySeason() : seasonNow(mode);
   const col = table[s.cur.col] || {};
   const rows = ['Main taste', 'Exercise', 'Oil', 'Avoid', 'Sleep']
     .filter((k) => col[k])
     .map((k) => `<div class="kv"><dt>${esc(k)}</dt><dd>${inline(k === 'Exercise' ? exerciseWords(col[k]) : col[k])}</dd></div>`).join('');
-  const options = Object.entries(SEASON_MODES)
+  const options = [['city', { label: 'My city (from its climate)' }], ...Object.entries(SEASON_MODES)]
     .map(([k, m]) => `<option value="${k}" ${k === mode ? 'selected' : ''}>${esc(m.label)}</option>`).join('');
   el.innerHTML = `
     <div class="card-head">
@@ -136,6 +154,7 @@ async function renderSeason(el) {
     <p class="muted small">${DOSHAS[s.cur.dosha].name} is the dosha to watch. Next: ${esc(s.next.name)} in ${s.toNext} day${s.toNext === 1 ? '' : 's'}.</p>
     ${s.transition ? `<p class="callout"><strong>Season transition.</strong> The two weeks between seasons are when people fall ill most. Change habits gradually and keep food light.</p>` : ''}
     <dl class="kvs">${rows}</dl>
+    ${mode === 'city' ? `<p class="muted small">Computed from ${esc(s.city)}’s climate. <a href="#/tools/season">Change city or see the year →</a></p>` : mode !== 'india' ? '<p class="muted small">This three-season scheme is modern, not classical. Try “My city” for seasons from your own climate.</p>' : ''}
     <a class="link" href="#/learn/04-seasons">Read the seasons chapter →</a>`;
   $('#season-mode', el).addEventListener('change', (e) => { store.set('seasonMode', e.target.value); renderSeason(el); });
 }
@@ -216,6 +235,7 @@ function renderTongue(el) {
 }
 
 async function viewToday() {
+  const extras = await import('./today-extras.js');
   const quiz = store.get('quiz', null);
   const now = new Date();
   const hello = now.getHours() < 12 ? 'Good morning' : now.getHours() < 17 ? 'Good afternoon' : 'Good evening';
@@ -232,14 +252,21 @@ async function viewToday() {
       <section class="card" id="clock-card" aria-live="polite"></section>
       <section class="card" id="checklist-card"></section>
       ${quiz ? focusCard(quiz) : ''}
+      <section class="card" id="experiment-card" hidden></section>
       <section class="card" id="season-card"></section>
       <section class="card" id="tongue-card"></section>
-    </div>`;
+      <section class="card" id="myth-card" hidden></section>
+      <section class="card" id="herb-card" hidden></section>
+    </div>
+    ${extras.exploreStrip()}`;
   const clockEl = $('#clock-card');
   renderClock(clockEl);
   timers.push(setInterval(() => renderClock(clockEl), 30000));
   renderTongue($('#tongue-card'));
-  await Promise.all([renderSeason($('#season-card')), renderChecklist($('#checklist-card'))]);
+  await Promise.all([
+    renderSeason($('#season-card')), renderChecklist($('#checklist-card')),
+    extras.renderExperiment($('#experiment-card')), extras.renderMyth($('#myth-card')), extras.renderHerbAlert($('#herb-card')),
+  ]);
 }
 
 /* ---------- Quiz ---------- */
@@ -406,6 +433,25 @@ function addGlossary(root) {
   }
 }
 
+// Classical-source tracing (research/notes/classical.md): rules whose guide location matches this card's section.
+const PROV_LABEL = { classical: ['Classical', 'green'], 'classical-adapted': ['Adapted', 'yellow'], 'modern-ayurveda': ['Modern', 'grey'], 'not-found': ['Not found', 'red'] };
+let classicalRows;
+async function sourcesFor(chapterId, cardTitle) {
+  const sec = (cardTitle.match(/^(\d+\.\d+)/) || [])[1];
+  if (!sec) return [];
+  classicalRows ||= fetch('data/classical.json').then((r) => (r.ok ? r.json() : []), () => []);
+  const ch = chapterId.slice(0, 2);
+  return (await classicalRows).filter((r) => [...r.guide_chapter.matchAll(/(\d\d) §(\d+\.\d+)/g)].some(([, c, x]) => c === ch && x === sec));
+}
+function sourcesPanel(rows) {
+  if (!rows.length) return '';
+  const counts = Object.keys(PROV_LABEL).map((k) => [k, rows.filter((r) => r.provenance === k).length]).filter(([, n]) => n);
+  return `<details class="sources-panel"><summary><strong>Where this comes from</strong> · ${counts.map(([k, n]) => `${n} ${PROV_LABEL[k][0].toLowerCase()}`).join(', ')}</summary>
+    <ul class="plain">${rows.map((r) => { const [l, t] = PROV_LABEL[r.provenance] || PROV_LABEL['not-found'];
+    return `<li class="small"><span class="badge ${t}">${l}</span> <strong>${esc(r.guide_rule)}</strong><br><span class="muted">${esc(r.source_text)}${r.locus ? `, ${esc(r.locus)}` : ''}. ${esc(r.notes || '')}</span></li>`; }).join('')}</ul>
+    <a class="link small" href="#/research/sources">How every rule was traced →</a></details>`;
+}
+
 function evidenceFor(title) {
   return CARD_EVIDENCE.find((e) => e.re.test(title));
 }
@@ -451,6 +497,7 @@ async function viewChapter(id, cardIdx) {
       </article>
     </div>`;
   const prose = $('.prose');
+  sourcesFor(id, card.title).then((rows) => { if (rows.length && $('.prose') === prose) prose.insertAdjacentHTML('afterend', sourcesPanel(rows)); });
   rewriteLinks(prose);
   wrapTables(prose);
   addGlossary(prose);
@@ -458,6 +505,10 @@ async function viewChapter(id, cardIdx) {
 }
 
 /* ---------- Evidence ---------- */
+// Evidence rows that have a full dossier under Research → Contested questions.
+const DOSSIER_FOR = [[/dairy|milk/i, 'dairy'], [/water after meals/i, 'water'], [/morning|walking after meals/i, 'walk_timing'], [/16:8/i, 'fasting_16_8'], [/earlier dinner|eating earlier/i, 'early_dinner']];
+const dossierLink = (practice) => { const hit = DOSSIER_FOR.find(([re]) => re.test(practice)); return hit ? `<a class="link small" href="#/research/questions/${hit[1]}">Read the evidence dossier →</a>` : ''; };
+
 async function viewEvidence(filter = 'all') {
   const items = await getEvidence();
   const counts = items.reduce((acc, x) => { acc[x.primary] = (acc[x.primary] || 0) + 1; return acc; }, {});
@@ -474,6 +525,7 @@ async function viewEvidence(filter = 'all') {
         <div class="ev-head"><h2>${inline(x.practice)}</h2>
           <span class="ev-badges">${x.ratings.map((r) => `<span class="badge ${r}">${RATING_LABEL[r]}</span>`).join('')}</span></div>
         <p>${inline(x.what)}</p>
+        ${dossierLink(x.practice)}
       </article>`).join('')}</div>
     <section class="card callout-card">
       <h2>Before taking any herb</h2>
@@ -482,7 +534,7 @@ async function viewEvidence(filter = 'all') {
         <li>Turmeric supplements (not turmeric in cooking), ashwagandha and giloy have rare reports of liver injury.</li>
         <li>Several herbs interact with blood thinners, thyroid, diabetes and blood-pressure medicines. Tell your doctor.</li>
       </ul>
-      <a class="link" href="#/learn/07-safety-and-evidence/2">Read the real risks →</a>
+      <a class="link" href="#/learn/07-safety-and-evidence/2">Read the real risks →</a> · <a class="link" href="#/tools/herbs">Check herbs against your medicines →</a>
     </section>`;
   main.querySelectorAll('.chip[data-f]').forEach((b) => b.addEventListener('click', () => {
     viewEvidence(b.dataset.f).then(() => $(`.chip[data-f="${b.dataset.f}"]`)?.focus());

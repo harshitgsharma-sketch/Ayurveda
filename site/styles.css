@@ -453,3 +453,24 @@ a.linkcard:hover { border-color: var(--ink); }
 .rule p { margin: 6px 0; }
 .sanskrit { font-style: italic; color: var(--muted); }
 table.data td.num, table.data th.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+/* ---- Today: new cards and explore strip ---- */
+.card[hidden] { display: none; }
+.quick-rate { display: grid; grid-template-columns: 1fr auto; gap: 6px 10px; align-items: center; margin: 10px 0; }
+.quick-rate > span { grid-column: 1 / -1; }
+.quick-rate input { width: 100%; accent-color: var(--kapha); }
+.quick-rate input.unset { opacity: .45; }
+.quick-rate output { font-weight: 700; font-variant-numeric: tabular-nums; min-width: 1.5em; text-align: right; }
+.explore { margin-top: 28px; }
+.explore .card-head { margin-top: 18px; }
+.explore-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.explore-tile { display: grid; gap: 4px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: inherit; text-decoration: none; transition: border-color .15s, transform .15s; }
+.explore-tile:hover { border-color: var(--ink); transform: translateY(-1px); }
+.explore-tile:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.explore-icon { font-size: 1.2rem; }
+.explore-title { font-weight: 600; }
+.ev-card .link { display: inline-block; margin-top: 8px; }
+.sources-panel { margin-top: 22px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface-2); }
+.sources-panel summary { cursor: pointer; }
+.sources-panel ul { margin: 10px 0; display: grid; gap: 10px; }
+@media (prefers-reduced-motion: reduce) { .explore-tile { transition: none; } .explore-tile:hover { transform: none; } }
