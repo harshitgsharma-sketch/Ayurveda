@@ -92,8 +92,8 @@ export function exploreStrip() {
     <div class="card-head"><h2>What the research found</h2><a class="link" href="#/research">All research →</a></div>
     <div class="explore-grid">
       ${tile('#/research/youtube', '▶', '9% of titles promise a cure', '8,677 videos from 11 big channels')}
-      ${tile('#/research/ai', '◇', 'Chatbots didn’t repeat the myths', 'but 10 of 392 answers left out a warning')}
-      ${tile('#/research/sources', '📜', '67 of 88 rules are classical', 'the dosha clock and kitchari cleanse aren’t')}
+      ${tile('#/research/ai', '◇', 'Chatbots didn’t repeat the myths', 'but 8 of 392 answers left out a safety warning')}
+      ${tile('#/research/sources', '📜', '66 of 88 rules are classical', 'the dosha clock and kitchari cleanse aren’t')}
       ${tile('#/research/questions', '⚖', '12 contested questions', 'dairy, water with meals, morning walks…')}
     </div>
   </section>`;

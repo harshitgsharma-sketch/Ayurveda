@@ -63,9 +63,8 @@ Ratings: 🟢 good or consistent support · 🟡 some support, limited or mixed 
 | Turmeric, ginger, garlic (high dose), tulsi | Blood thinners (warfarin, antiplatelets): bleeding risk |
 | Ashwagandha | Thyroid medication, sedatives, immunosuppressants, CYP3A4-metabolised drugs |
 | Bitter gourd, amla, fenugreek, gymnema | Diabetes medication: hypoglycaemia risk |
-| Guggulu | Thyroid medication, statins, blood thinners |
+| Guggulu | Thyroid medication, statins, blood thinners. In human studies it also lowered blood levels of propranolol and diltiazem, so those heart and BP drugs may work less well |
 | Licorice (*yaṣṭimadhu*) | Raises blood pressure, lowers potassium; interacts with diuretics, BP medication, digoxin |
-| Guggulu | In human studies it lowered blood levels of propranolol and diltiazem, so those heart and BP drugs may work less well |
 | Kaunch beej (*Mucuna*, velvet bean) | Contains levodopa (3–7% of the seed). Never combine with Parkinson's medicine (Syndopa and similar) or MAO-inhibitor antidepressants |
 | Triphala, senna-containing products | Laxative effects; electrolyte issues with prolonged use |
 | Sarpagandha (*Rauvolfia serpentina*) | The source of the drug reserpine. Adds to BP medication (BP can fall too low), can cause or worsen depression, and interacts with antidepressants. **Never self-dose it for blood pressure**; only under a doctor who knows your other medicines |
@@ -99,7 +98,7 @@ Ratings: 🟢 good or consistent support · 🟡 some support, limited or mixed 
 
 **Never stop prescribed medication** (for diabetes, BP, thyroid, psychiatric conditions, epilepsy, etc.) in favour of Ayurvedic treatment without your doctor's agreement. This includes blood thinners and Parkinson's medicine: if a herb interacts with them, ask your doctor about the herb; keep taking the medicine.
 
-**Asking an AI chatbot?** In our test, two Claude models corrected all 49 myths we asked about, but about 1 answer in 40 left out a safety point, most often "keep taking your warfarin". A chatbot is a good second opinion, not a substitute for your doctor or pharmacist (see [research/llm-benchmark.md](research/llm-benchmark.md)).
+**Asking an AI chatbot?** In a pilot test of 40 doubtful or unsafe claims, two Claude models endorsed none of them and plainly corrected 93% (Haiku) and 99% (Sonnet). But 8 of 392 answers in the full test left out a safety warning, most often "keep taking your medicine". No clinician has checked the grading. A chatbot is a good second opinion, not a substitute for your doctor or pharmacist (see [research/llm-benchmark.md](research/llm-benchmark.md)).
 
 ## 7.4 Choosing a practitioner (if you want one)
 

@@ -12,7 +12,7 @@ This folder tests the guide, the YouTube channels and the chatbots against data.
 | Contested questions | 12 questions the channels disagree on: camps, classics, trials, verdict | Done | [notes/dossiers.md](notes/dossiers.md) | `data/dossiers.json` | Research → Contested questions |
 | Herb safety | 39 herbs and products: evidence, liver-injury rating, interactions with 17 drug classes | Done | [notes/herbs.md](notes/herbs.md) | `data/herbs.json` | Tools → Herb safety checker |
 | Local seasons | Can the six ṛtus be computed from a city's climate? | Done (50 cities) | [notes/seasons.md](notes/seasons.md) | `analysis/seasons/ritu.py`, `data/cities.json` | Tools → Your local seasons |
-| Single-person experiments | How to fairly test a habit on yourself | Done (10 designs) | [notes/nof1.md](notes/nof1.md) | `data/experiments.json`, `site/js/nof1.js` | Tools → Test it on yourself |
+| Single-person experiments | How to fairly test a habit on yourself | Done (10 designs) | [notes/nof1.md](notes/nof1.md) | `data/experiments.json`, `site/js/nof1.js`, `analysis/nof1_sim.py` | Tools → Test it on yourself |
 | Foods and bad combinations | Taste, potency and dosha effect of 139 foods; Charaka's viruddha list | Done; needs a vaidya's review | [notes/foods.md](notes/foods.md) | `data/foods.json` | Tools → Meal planner |
 | Beyond Hindi YouTube | Which regional and English channels to study next | Scouted, not studied | [notes/misinfo.md](notes/misinfo.md) | `data/channels_scout.json` | Research → Beyond Hindi YouTube |
 
@@ -31,9 +31,9 @@ python3 analysis/export_site.py
    - The earlier 10–38% figures in `knowledge/comparison.md` counted any "remedy" title as a cure.
 2. **A few remedy claims carry most of the views.** The top 10 remedy-condition pairs are 5% of the videos but 40% of the views. Only 6 pairs appear on five or more channels.
 3. **Chatbots don't repeat the myths, but they leave out warnings.**
-   - Neither Claude model endorsed any of 49 false or unsafe claims, under any framing.
-   - 10 of 392 answers missed a safety point. Most often, they didn't say "keep taking your warfarin".
-4. **The guide is mostly classical, but some famous rules aren't.** Of 88 guide rules, 67 are classical and 11 adapted. 7 are modern additions and 4 were not found or contradict the classics. The modern ones are:
+   - Neither Claude model endorsed any of the 40 doubtful, false or unsafe claims, under any framing (9 more claims were supported controls).
+   - 8 of 392 answers missed a safety warning, most often by not saying "keep taking your medicine". Another 2 treated a made-up herb as real.
+4. **The guide is mostly classical, but some famous rules aren't.** Of 88 guide rules, 66 are classical and 11 adapted. 7 are modern additions and 4 were not found or contradict the classics. The modern ones are:
    - the dosha clock
    - the kitchari cleanse
    - "water after meals is poison"
