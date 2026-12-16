@@ -62,5 +62,5 @@ Studied 2026-12-06. The 10 largest channels whose main subject is Ayurveda, foun
    - Does it promise a cure?
    - Does it say to stop medication?
    - Are a dose and exclusions given?
-4. [Ch. 3](../03-food-and-digestion.md): the AfE rice method for diabetics (aged rice, washed, *peya*) as a classical option, and Satvic's plant-protein table.
+4. [Ch. 3](../03-food-and-digestion.md): rice advice for diabetes (aged, washed rice in a small portion; *peya* gruel only for illness, since it raises blood sugar faster), and a vegetarian protein table using standard approximate values.
 5. [Ch. 8.3](../08-roadmap.md): footstool squat for constipation.
