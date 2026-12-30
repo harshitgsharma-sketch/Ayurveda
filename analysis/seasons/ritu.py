@@ -36,7 +36,7 @@ CITIES = [
  ("Delhi","Delhi","IN"),("Mumbai","Mumbai","IN"),("Kolkata","Kolkata","IN"),("Chennai","Chennai","IN"),
  ("Bengaluru","Bengaluru","IN"),("Hyderabad","Hyderabad","IN"),("Pune","Pune","IN"),("Ahmedabad","Ahmedabad","IN"),
  ("Jaipur","Jaipur","IN"),("Lucknow","Lucknow","IN"),("Kochi","Kochi","IN"),("Guwahati","Guwahati","IN"),
- ("Shimla","Shimla","IN"),("Srinagar","Srinagar","IN"),("Varanasi","Varanasi","IN"),
+ ("Shimla","Shimla","IN"),("Srinagar","Srinagar","IN"),("Varanasi","Varanasi","IN"),("Udaipur","Udaipur","IN"),
  ("Kathmandu","Kathmandu","NP"),("Dhaka","Dhaka","BD"),("Colombo","Colombo","LK"),("Karachi","Karachi","PK"),
  ("Dubai","Dubai","AE"),("Singapore","Singapore","SG"),("Bangkok","Bangkok","TH"),("Tokyo","Tokyo","JP"),
  ("Beijing","Beijing","CN"),("Hong Kong","Hong Kong","HK"),

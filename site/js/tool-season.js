@@ -71,7 +71,63 @@ export function cityNow(city, t = todayDoy()) {
   return { now, R: RITU[now.ritu], next, inSandhi, nextFrom: fromDoy(next.a) };
 }
 
-function render(main, d, name) {
+const md = (mmdd) => (mmdd ? fromDoy(doy(mmdd)) : '—');
+
+// How far the season starts move when the same method is fed IMD station normals (analysis/seasons/imd_check.py).
+function imdLine(city, check) {
+  const c = check && check.cities[city.name];
+  if (!c) return '';
+  const diffs = c.boundaries.filter((b) => b.diff_days != null).map((b) => b.diff_days);
+  return `<details class="small"><summary>Checked against IMD station normals: ${c.within} of ${c.n} season starts within two weeks</summary>
+    <p class="muted">Same method, fed the India Meteorological Department’s normals for ${esc(c.station)} instead of NASA’s grid data. Largest shift: ${Math.max(...diffs)} days.</p>
+    <div class="table-wrap"><table class="data"><thead><tr><th>Season</th><th>IMD station</th><th>NASA grid (shown above)</th><th>Days apart</th></tr></thead><tbody>
+    ${c.boundaries.map((b) => `<tr><td>${RITU[b.ritu].name}</td><td>${md(b.a)}</td><td>${md(b.b)}</td><td>${b.diff_days ?? 'missing'}</td></tr>`).join('')}
+    </tbody></table></div></details>`;
+}
+
+// Udaipur: three sources side by side, and how much the start of the rains moves from year to year.
+function udaipurSection(city, { check, udaipur }) {
+  const imd = check && check.cities.Udaipur;
+  const era = check && check.H2.boundaries;
+  const gaps = city.ritus.flatMap((r) => [imd && imd.boundaries.find((b) => b.ritu === r.ritu), era && era.find((b) => b.ritu === r.ritu)])
+    .map((b) => (b && b.a ? Math.min((doy(b.a) - 0 - (doy(b.b)) + 365) % 365, (doy(b.b) - doy(b.a) + 365) % 365) : 0));
+  const maxGap = Math.max(...gaps);
+  const on = Object.entries(udaipur.varsha_onset_by_year).filter(([, v]) => v);
+  const sp = check && check.udaipur_varsha_onset_spread;
+  const w = 760; const pad = 40; const h = 150;
+  const x0 = doy('06-01'); const x1 = doy('07-31');
+  const x = (dd) => pad + ((dd - x0) / (x1 - x0)) * (w - 2 * pad);
+  const years = on.map(([y]) => +y); const ymin = Math.min(...years); const ymax = Math.max(...years);
+  const y = (yr) => 10 + ((yr - ymin) / (ymax - ymin)) * (h - 40);
+  const jj = Object.entries(udaipur.jjas_rain_mm_by_year).filter(([yr]) => +yr <= 2025).map(([, v]) => v).sort((a, b) => a - b);
+  const q = (p) => jj[Math.round((jj.length - 1) * p)];
+  return `<section class="card" id="udaipur">
+    <p class="eyebrow">City page</p>
+    <h2>Udaipur’s seasons in detail</h2>
+    <p>Udaipur sits in the Aravalli hills at about 570 m. Its days are as hot as Jaipur’s, but its nights are cooler. Its year has all six seasons. Winter is cold enough for Śiśira (January nights average about 7 °C at Dabok) and the rains are short: 89% of the year’s rain falls from June to September.</p>
+    <div class="table-wrap"><table class="data"><caption class="small muted">Start of each season from three independent climate sources, using the same method</caption>
+      <thead><tr><th>Season</th><th>NASA POWER grid (used by this tool)</th><th>IMD station, Dabok airport</th><th>ERA5 reanalysis, 1991–2020</th></tr></thead><tbody>
+      ${city.ritus.map((r) => { const i = imd && imd.boundaries.find((b) => b.ritu === r.ritu); const e = era && era.find((b) => b.ritu === r.ritu);
+        return `<tr><td>${RITU[r.ritu].name} <span class="muted">· ${esc(RITU[r.ritu].en.toLowerCase())}</span></td><td>${md(r.from)}</td><td>${md(i && i.a)}</td><td>${md(e && e.a)}</td></tr>`; }).join('')}
+    </tbody></table></div>
+    <p class="small">Both other sources put every season start within ${maxGap} days of the tool’s date, so the dates above are reasonably solid <em>as averages</em>. Any single year can differ, most of all for the rains.</p>
+    <h3>When do the rains actually start?</h3>
+    ${sp ? `<p class="small">Counting the rains as starting with the first five days after 1 June that bring 15 mm or more: in a typical year that’s about <strong>${esc(md(sp.median))}</strong>. In 8 years out of 10 it falls between <strong>${esc(md(sp.p10))}</strong> and <strong>${esc(md(sp.p90))}</strong>. The latest start in ${sp.years} years was ${esc(md(sp.latest))}.</p>` : ''}
+    <figure class="chart"><svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Start of the rains in Udaipur each year from ${ymin} to ${ymax}, mostly between early June and early July">
+      ${['06-01', '06-15', '07-01', '07-15', '07-31'].map((m) => `<line x1="${x(doy(m))}" x2="${x(doy(m))}" y1="4" y2="${h - 26}" class="grid"/><text x="${x(doy(m))}" y="${h - 10}" class="axis" text-anchor="middle">${md(m)}</text>`).join('')}
+      ${on.map(([yr, v]) => `<g class="hit" data-tip="${esc(`${yr}: rains from ${md(v)}`)}"><circle cx="${x(doy(v))}" cy="${y(+yr)}" r="3" class="mark"/></g>`).join('')}
+      <text x="2" y="14" class="axis">${ymin}</text><text x="2" y="${h - 30}" class="axis">${ymax}</text>
+    </svg><figcaption class="muted small">One dot per year, ${ymin} at the top to ${ymax} at the bottom. Source: ERA5 reanalysis (Open-Meteo), grid cell 24.5° N 73.75° E, from CURIOSITY-LAB’s data cache.</figcaption></figure>
+    <details class="chart-table"><summary>Show the start of the rains for every year</summary>
+      <div class="table-wrap"><table class="data"><thead><tr><th>Year</th><th>Rains from</th><th>June–Sept rain (mm)</th></tr></thead><tbody>
+      ${on.map(([yr, v]) => `<tr><td>${yr}</td><td>${md(v)}</td><td>${+yr <= 2025 ? Math.round(udaipur.jjas_rain_mm_by_year[yr]) : '—'}</td></tr>`).join('')}
+      </tbody></table></div><p class="muted small">2026 rain total left out: the latest season’s reanalysis numbers are still preliminary and don’t yet match other sources.</p></details>
+    <p class="small">June–September rain in that grid cell: half of the monsoons from 1950 to 2025 brought between about ${Math.round(q(0.25))} and ${Math.round(q(0.75))} mm. The wettest brought ${Math.round(jj[jj.length - 1])} mm and the driest ${Math.round(jj[0])} mm. For this year’s monsoon against normal, see CURIOSITY-LAB’s <em>Monsoon to Plate</em>, which uses a different rain series.</p>
+    <p class="small"><strong>What it means for routine.</strong> Follow the season card above. Since the rains here can start anywhere from early June to mid-July, switch to the Varṣā routine when the rains actually settle in, not by the calendar: freshly cooked, light food, and boiled or filtered water. Udaipur’s short, sharp rains and dry heat before them make the Grīṣma advice to drink before you’re thirsty especially relevant in May and June.</p>
+  </section>`;
+}
+
+function render(main, d, name, extra = {}) {
   const city = d.cities.find((c) => c.name === name) || d.cities[0];
   const { now, R, next, inSandhi } = cityNow(city);
   const weak = city.tropical_mode || city.weak_thermal_seasonality;
@@ -97,8 +153,10 @@ function render(main, d, name) {
       ${yearChart(city)}
       ${weak ? `<p class="small"><strong>Caution:</strong> ${esc(city.name)} has little difference between its warmest and coolest months (${city.amplitude_C.toFixed(1)} °C), so the seasons here are driven by rain and are less certain. Go by how the weather and your body feel.</p>` : ''}
       ${city.agreement_with_classical != null ? `<p class="muted small">This calendar matches the textbook dates on ${Math.round(city.agreement_with_classical * 100)}% of days.</p>` : ''}
+      ${imdLine(city, extra.check)}
       ${climateTable(city)}
     </section>
+    ${city.name === 'Udaipur' && extra.udaipur ? udaipurSection(city, extra) : ''}
     <section class="card note">
       <h2>How this is worked out</h2>
       <ul class="small">
@@ -106,15 +164,19 @@ function render(main, d, name) {
         <li>Rains (Varṣā) need at least about 100 mm a month, clearly more than the rest of the year, and warm weather. Cold-season rain doesn’t count.</li>
         <li>Śarad gets at least 30 days after the rains, seasons shorter than three weeks are merged, and the change-over is the last week of one season plus the first of the next (Aṣṭāṅga Hṛdaya Sū 3.58).</li>
         <li>Climate data: NASA POWER averages for 2001–2025 for the ~50 km grid cell around the city. Hill stations next to plains can differ a lot.</li>
+        ${extra.check ? `<li>Checked against the India Meteorological Department’s station normals for ${Object.keys(extra.check.cities).length} Indian cities (a pre-registered test): ${extra.check.H1.within_14d} of ${extra.check.H1.boundaries} season starts (${Math.round(extra.check.H1.share * 100)}%) land within two weeks of the dates shown here, a median of ${extra.check.H1.median_abs_diff_days} days apart. The worst fit is Kochi, where the seasons are driven by rain. <a href="../research/seasons-imd.md">Report</a></li>` : ''}
       </ul>
       <p class="muted small">The thresholds are a reasoned heuristic, checked against Delhi (79% agreement with the textbook), not a clinically validated rule. In temperate cities the method finds no rainy season and calls autumn Śarad, where Western Ayurveda books call it “Vata season”: the classics and modern practice disagree here. Code: <code>analysis/seasons/ritu.py</code>.</p>
     </section>`;
   bindTips(main);
-  main.querySelector('#city').addEventListener('change', (e) => { try { localStorage.setItem(KEY, e.target.value); } catch { /* ignore */ } render(main, d, e.target.value); });
+  main.querySelector('#city').addEventListener('change', (e) => { try { localStorage.setItem(KEY, e.target.value); } catch { /* ignore */ } render(main, d, e.target.value, extra); });
 }
 
-export default async function view(main) {
-  const d = await fetch('data/cities.json').then((r) => r.json());
+export default async function view(main, arg) {
+  const get = (f) => fetch(`data/${f}.json`).then((r) => (r.ok ? r.json() : null), () => null);
+  const [d, check, udaipur] = await Promise.all([fetch('data/cities.json').then((r) => r.json()), get('seasons_check'), get('udaipur')]);
+  const extra = { check, udaipur };
+  const fromUrl = arg && d.cities.find((c) => c.name.toLowerCase() === decodeURIComponent(arg).toLowerCase());
   let saved = null; try { saved = localStorage.getItem(KEY); } catch { /* ignore */ }
-  render(main, d, saved || 'Delhi');
+  render(main, d, fromUrl ? fromUrl.name : saved || 'Delhi', extra);
 }

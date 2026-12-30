@@ -104,5 +104,6 @@ if __name__ == '__main__':
                      ('data/cities.json', 'cities.json'), ('data/experiments.json', 'experiments.json'),
                      ('data/dossiers.json', 'dossiers.json'), ('data/classical.json', 'classical.json'),
                      ('analysis/llm_bench/results.json', 'bench.json'), ('analysis/llm_bench_v2/results.json', 'bench_v2.json'),
-                     ('data/channels_scout.json', 'channels.json'), ('data/reviews.json', 'reviews.json')]:
+                     ('data/channels_scout.json', 'channels.json'), ('data/reviews.json', 'reviews.json'),
+                     ('analysis/seasons/imd_check.json', 'seasons_check.json'), ('data/seasons/udaipur_era5.json', 'udaipur.json')]:
         passthrough(src, dst)
