@@ -42,7 +42,8 @@ Ratings: 🟢 good or consistent support · 🟡 some support, limited or mixed 
 ### A. Heavy metals in Ayurvedic products
 - A **2004 JAMA study** found that **20% of Ayurvedic products** bought in Boston stores contained lead, mercury and/or arsenic. Taking them as directed could push intake above regulatory limits. About half of the contaminated products were marketed for children.
 - A **2008 JAMA follow-up** found that about **one-fifth of products sold online**, whether US- or India-made, contained detectable lead, mercury or arsenic. **Rasa śāstra** products (deliberately containing metals or minerals) had a much higher prevalence (**40.6%** vs. 17.1%).
-- The CDC has reported cases of **lead poisoning** linked to Ayurvedic medicines.
+- The CDC has reported cases of **lead poisoning** linked to Ayurvedic medicines, including six pregnant women in New York (2011–12) whose medicines were up to 2.4% lead.
+- It happens in India too: at a Ludhiana hospital, **73 of 75 patients** found to have lead poisoning while being investigated for unexplained abdominal pain had taken Ayurvedic medicines, and the medicines tested held up to 34,950 ppm lead (Mehta 2017).
 
 **What to do:**
 - Prefer **culinary herbs and whole foods**.
@@ -54,7 +55,9 @@ Ratings: 🟢 good or consistent support · 🟡 some support, limited or mixed 
 ### B. Herb-induced liver injury
 - **Turmeric:** the US Drug-Induced Liver Injury Network (DILIN) reported 10 adjudicated cases (one death from acute liver failure), mostly with **high-bioavailability or piperine-containing supplements**. Onset was typically 1–4 months after starting, and there was a strong association with the HLA-B*35:01 gene variant. Estimated incidence is very rare (~1 in 10,000–100,000). **Culinary turmeric is not the concern.**
 - **Ashwagandha:** large short-term trials of standardised root extract show no liver-test changes, but **case reports exist**, mostly with non-standardised or multi-ingredient products.
-- **Guduchi/Giloy:** liver injury case series, often in people with autoimmune predisposition.
+- **Guduchi/Giloy:** liver injury case series, often in people with autoimmune predisposition. LiverTox now rates it a **well-established cause** (A).
+- **Neem oil:** swallowed by infants and young children it has caused toxic encephalopathy, liver failure and death (LiverTox C). Never give neem oil by mouth.
+- **Others with a LiverTox rating of "possible" or "probable" rare cause:** gotu kola (sometimes sold as brahmi), moringa, gymnema, cassia cinnamon in large amounts, senna.
 - **Warning signs:** dark urine, pale stools, yellow eyes or skin, itching, unusual fatigue, right-upper-abdominal pain. **Stop the product and seek medical care.**
 
 ### C. Drug interactions (common examples)
@@ -124,11 +127,14 @@ Most popular Ayurveda channels mix good routine advice with cure promises (see t
 - Ashwagandha for stress and anxiety, systematic review & meta-analysis (2024): https://pubmed.ncbi.nlm.nih.gov/39348746/
 - Saper et al., *Heavy metal content of Ayurvedic herbal medicine products*, JAMA 2004: https://stacks.cdc.gov/view/cdc/223634
 - Saper et al., *Lead, mercury, and arsenic in US- and Indian-manufactured Ayurvedic medicines sold via the Internet*, JAMA 2008: https://jamanetwork.com/journals/jama/fullarticle/1108395
+- Mehta et al., *Lead intoxication due to ayurvedic medications as a cause of abdominal pain in adults*, Clin Toxicol 2017: https://pubmed.ncbi.nlm.nih.gov/27957879/
+- CDC, *Lead poisoning in pregnant women who used Ayurvedic medications from India*, MMWR 2012: https://pubmed.ncbi.nlm.nih.gov/22914225/
+- LiverTox monographs (checked 2026-12-30): https://www.ncbi.nlm.nih.gov/books/NBK547852/
 - DILIN, *Liver injury associated with turmeric — a growing problem* (2023): https://pubmed.ncbi.nlm.nih.gov/36252717/
 - LiverTox, *Turmeric*: https://www.ncbi.nlm.nih.gov/books/NBK548561/
 - NCCIH, *Turmeric*: https://www.nccih.nih.gov/health/turmeric
 - Turmeric products for knee OA, network meta-analysis (2025): https://pubmed.ncbi.nlm.nih.gov/40731001/
-- Cochrane, *Turmeric or its active ingredients for osteoarthritis*: https://www.cochrane.org/evidence/CD014683_turmeric-or-its-active-ingredients-osteoarthritis
+- Cochrane, *Turmeric or its active ingredients for osteoarthritis*: https://www.cochrane.org/evidence/CD014683_what-are-benefits-and-risks-turmeric-curcuma-longa-supplements-people-osteoarthritis
 - Slow breathing and blood pressure, systematic review & meta-analysis (2019): https://pubmed.ncbi.nlm.nih.gov/31331557/
 - Pranayama for mental disorders, meta-analysis (2025): https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1616996/pdf
 - Pranayama systematic review: https://pubmed.ncbi.nlm.nih.gov/32669763/

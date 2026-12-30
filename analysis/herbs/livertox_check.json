@@ -1,0 +1,710 @@
+{
+ "source": "NIH LiverTox (NBK547852), NCBI Literature Archive open-access file livertox_NBK547852.tar.gz",
+ "archive_url": "https://ftp.ncbi.nlm.nih.gov/pub/litarch/29/31/livertox_NBK547852.tar.gz",
+ "archive_last_modified": "2026-12-01",
+ "accessed": "2026-12-30",
+ "n_monographs": 1394,
+ "herbs": {
+  "ashwagandha": {
+   "current": "B",
+   "monographs": [
+    {
+     "file": "Ashwagandha.nxml",
+     "title": "Ashwagandha",
+     "updated": "2024-12-03",
+     "likelihood": [
+      "B (likely cause of clinically apparent liver injury)"
+     ],
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK547852/ (archive file Ashwagandha.nxml)"
+    }
+   ],
+   "mentioned_in": {
+    "Withania somnifera": [
+     "Ashwagandha",
+     "Tinospora"
+    ],
+    "ashwagandha": [
+     "Ashwagandha",
+     "BlackCohosh",
+     "Boswellia",
+     "GlatiramerAcetate",
+     "HerbalDietarySuppl",
+     "Herbalife",
+     "Hydroxycut",
+     "Interferon",
+     "LionsMane",
+     "Natalizumab",
+     "PineBark",
+     "TOC",
+     "Teriflunomide",
+     "Tinospora",
+     "Turmeric",
+     "drugliverinjury"
+    ]
+   }
+  },
+  "turmeric": {
+   "current": "A (verify)",
+   "monographs": [
+    {
+     "file": "Turmeric.nxml",
+     "title": "Turmeric",
+     "updated": "2025-06-16",
+     "likelihood": [
+      "A (recently established as a well-documented cause of clinically apparent liver injury)"
+     ],
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK547852/ (archive file Turmeric.nxml)"
+    }
+   ],
+   "mentioned_in": {
+    "Curcuma longa": [
+     "MoveFree",
+     "Tinospora",
+     "Turmeric"
+    ],
+    "turmeric": [
+     "Apoaequorin",
+     "Berberine",
+     "BlackCohosh",
+     "CovidDrugs",
+     "HerbalDietarySuppl",
+     "Herbalife",
+     "LionsMane",
+     "PineBark",
+     "SLIMQUICK",
+     "TOC",
+     "Tinospora",
+     "Turmeric",
+     "YerbaMate",
+     "drugliverinjury"
+    ]
+   }
+  },
+  "amla": {
+   "current": "not listed",
+   "monographs": [],
+   "mentioned_in": {
+    "Phyllanthus emblica": [],
+    "Emblica officinalis": [],
+    "amla": [
+     "Herbalife",
+     "Hydroxycut"
+    ]
+   }
+  },
+  "triphala": {
+   "current": "not listed",
+   "monographs": [],
+   "mentioned_in": {
+    "triphala": []
+   }
+  },
+  "haritaki": {
+   "current": "not listed",
+   "monographs": [],
+   "mentioned_in": {
+    "Terminalia chebula": [],
+    "haritaki": []
+   }
+  },
+  "brahmi": {
+   "current": "not listed (Bacopa)",
+   "monographs": [
+    {
+     "file": "Bacopa.nxml",
+     "title": "Bacopa monnieri",
+     "updated": "2024-04-24",
+     "likelihood": [
+      "E (unlikely cause of clinically apparent liver injury)"
+     ],
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK547852/ (archive file Bacopa.nxml)"
+    },
+    {
+     "file": "Centella.nxml",
+     "title": "Centella asiatica",
+     "updated": "2024-04-24",
+     "likelihood": [
+      "C (probable rare cause of clinically apparent liver injury)"
+     ],
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK547852/ (archive file Centella.nxml)"
+    }
+   ],
+   "mentioned_in": {
+    "Bacopa monnieri": [
+     "Bacopa",
+     "OxyELITEPro",
+     "TOC"
+    ],
+    "Centella asiatica": [
+     "Centella",
+     "ChineseAndAsianHerbs",
+     "Germander",
+     "HerbalDietarySuppl",
+     "TOC",
+     "drugliverinjury"
+    ]
+   }
+  },
+  "shankhpushpi": {
+   "current": "not listed",
+   "monographs": [],
+   "mentioned_in": {
+    "Convolvulus pluricaulis": [],
+    "shankhpushpi": []
+   }
+  },
+  "tulsi": {
+   "current": "not listed",
+   "monographs": [],
+   "mentioned_in": {
+    "Ocimum sanctum": [],
+    "Ocimum tenuiflorum": [],
+    "holy basil": [],
+    "tulsi": []
+   }
+  },
+  "guduchi": {
+   "current": "A",
+   "monographs": [
+    {
+     "file": "Tinospora.nxml",
+     "title": "Tinospora",
+     "updated": "2025-06-27",
+     "likelihood": [
+      "A (well established cause of clinically apparent liver injury)"
+     ],
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK547852/ (archive file Tinospora.nxml)"
+    }
+   ],
+   "mentioned_in": {
+    "Tinospora cordifolia": [
+     "Tinospora"
+    ],
+    "giloy": [
+     "Tinospora"
+    ],
+    "guduchi": [
+     "Ashwagandha",
+     "Tinospora"
+    ]
+   }
+  },
+  "shatavari": {
+   "current": "not listed",
+   "monographs": [],
+   "mentioned_in": {
+    "Asparagus racemosus": [],
+    "shatavari": []
+   }
+  },
+  "ginger": {
+   "current": "not listed (verify)",
+   "monographs": [
+    {
+     "file": "Ginger.nxml",
+     "title": "Ginger",
+     "updated": "2024-02-10",
+     "likelihood": [
+      "E (unlikely cause of clinically apparent liver injury)"
+     ],
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK547852/ (archive file Ginger.nxml)"
+    }
+   ],
+   "mentioned_in": {
+    "Zingiber officinale": [
+     "Ginger"
+    ]
+   }
+  },
+  "licorice": {
+   "current": "not listed",
+   "monographs": [
+    {
+     "file": "Licorice.nxml",
+     "title": "Licorice",
+     "updated": "2023-03-20",
+     "likelihood": [
+      "E (unlikely cause of clinically apparent liver injury)"
+     ],
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK547852/ (archive file Licorice.nxml)"
+    }
+   ],
+   "mentioned_in": {
+    "Glycyrrhiza glabra": [
+     "Licorice"
+    ],
+    "licorice": [
+     "Gefitinib",
+     "HerbalDietarySuppl",
+     "Licorice",
+     "ShoSaikoTo",
+     "TOC",
+     "drugliverinjury"
+    ]
+   }
+  },
+  "guggulu": {
+   "current": "not listed (verify)",
+   "monographs": [],
+   "mentioned_in": {
+    "Commiphora wightii": [],
+    "Commiphora mukul": [],
+    "guggul": [
+     "Boswellia"
+    ]
+   }
+  },
+  "arjuna": {
+   "current": "not listed",
+   "monographs": [],
+   "mentioned_in": {
+    "Terminalia arjuna": []
+   }
+  },
+  "sarpagandha": {
+   "current": "not listed (reserpine: E)",
+   "monographs": [
+    {
+     "file": "Reserpine.nxml",
+     "title": "Reserpine",
+     "updated": "2018-05-21",
+     "likelihood": [
+      "E (unlikely cause of clinically apparent liver injury)"
+     ],
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK547852/ (archive file Reserpine.nxml)"
+    }
+   ],
+   "mentioned_in": {
+    "Rauwolfia serpentina": [
+     "Ajmaline"
+    ],
+    "Rauvolfia serpentina": [],
+    "reserpine": [
+     "Ajmaline",
+     "AntihypertensiveAgen",
+     "Reserpine",
+     "TOC",
+     "drugliverinjury"
+    ]
+   }
+  },
+  "shilajit": {
+   "current": "not listed",
+   "monographs": [],
+   "mentioned_in": {
+    "shilajit": [],
+    "mumijo": []
+   }
+  },
+  "neem": {
+   "current": "not listed (verify)",
+   "monographs": [
+    {
+     "file": "MargosaOil.nxml",
+     "title": "Margosa Oil",
+     "updated": "2020-02-05",
+     "likelihood": [
+      "C (known cytotoxic agent and probable rare cause of clinically apparent liver injury)"
+     ],
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK547852/ (archive file MargosaOil.nxml)"
+    }
+   ],
+   "mentioned_in": {
+    "Azadirachta indica": [
+     "MargosaOil"
+    ],
+    "neem": [
+     "MargosaOil"
+    ],
+    "margosa": [
+     "ChineseAndAsianHerbs",
+     "HerbalDietarySuppl",
+     "MargosaOil",
+     "TOC",
+     "drugliverinjury"
+    ]
+   }
+  },
+  "fenugreek": {
+   "current": "E",
+   "monographs": [
+    {
+     "file": "Fenugreek.nxml",
+     "title": "Fenugreek",
+     "updated": "2018-01-29",
+     "likelihood": [
+      "E (unlikely cause of clinically apparent liver injury)"
+     ],
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK547852/ (archive file Fenugreek.nxml)"
+    }
+   ],
+   "mentioned_in": {
+    "Trigonella foenum": [
+     "Fenugreek"
+    ]
+   }
+  },
+  "kalonji": {
+   "current": "not established (verify)",
+   "monographs": [
+    {
+     "file": "BlackCumin.nxml",
+     "title": "Black Cumin Seed",
+     "updated": "2023-04-27",
+     "likelihood": [
+      "E (unlikely cause of clinically apparent liver injury)"
+     ],
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK547852/ (archive file BlackCumin.nxml)"
+    }
+   ],
+   "mentioned_in": {
+    "Nigella sativa": [
+     "BlackCumin"
+    ]
+   }
+  },
+  "gymnema": {
+   "current": "D (verify)",
+   "monographs": [
+    {
+     "file": "Gymnema.nxml",
+     "title": "Gymnema",
+     "updated": "2024-10-28",
+     "likelihood": [
+      "D (possible rare cause of clinically apparent liver injury)"
+     ],
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK547852/ (archive file Gymnema.nxml)"
+    }
+   ],
+   "mentioned_in": {
+    "Gymnema sylvestre": [
+     "BitterMelon",
+     "GreenTea",
+     "Gymnema",
+     "Hydroxycut"
+    ]
+   }
+  },
+  "bitter_gourd": {
+   "current": "E",
+   "monographs": [
+    {
+     "file": "BitterMelon.nxml",
+     "title": "Bitter Melon",
+     "updated": "2023-03-20",
+     "likelihood": [
+      "E (unlikely cause of clinically apparent liver injury)"
+     ],
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK547852/ (archive file BitterMelon.nxml)"
+    }
+   ],
+   "mentioned_in": {
+    "Momordica charantia": [
+     "BitterMelon"
+    ]
+   }
+  },
+  "cinnamon": {
+   "current": "D",
+   "monographs": [
+    {
+     "file": "Cinnamon.nxml",
+     "title": "Cinnamon",
+     "updated": "2026-07-01",
+     "likelihood": [
+      "D (possible rare cause of clinically apparent liver injury)"
+     ],
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK547852/ (archive file Cinnamon.nxml)"
+    }
+   ],
+   "mentioned_in": {
+    "Cinnamomum": [
+     "BitterMelon",
+     "BlackCumin",
+     "Cinnamon"
+    ]
+   }
+  },
+  "garlic": {
+   "current": "not listed",
+   "monographs": [],
+   "mentioned_in": {
+    "Allium sativum": []
+   }
+  },
+  "black_pepper": {
+   "current": "not listed",
+   "monographs": [],
+   "mentioned_in": {
+    "Piper nigrum": [],
+    "piperine": [
+     "Ginseng",
+     "Turmeric"
+    ]
+   }
+  },
+  "pippali": {
+   "current": "not listed",
+   "monographs": [],
+   "mentioned_in": {
+    "Piper longum": []
+   }
+  },
+  "trikatu": {
+   "current": "not listed",
+   "monographs": [],
+   "mentioned_in": {
+    "trikatu": []
+   }
+  },
+  "punarnava": {
+   "current": "not listed",
+   "monographs": [],
+   "mentioned_in": {
+    "Boerhavia diffusa": [],
+    "Boerhaavia diffusa": []
+   }
+  },
+  "gokshura": {
+   "current": "not established (verify)",
+   "monographs": [
+    {
+     "file": "Tribulus.nxml",
+     "title": "Tribulus",
+     "updated": "2022-08-08",
+     "likelihood": [
+      "E* (unproven but possible rare cause of clinically apparent liver injury when taken in high doses or in persons with pre-existing liver disease)"
+     ],
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK547852/ (archive file Tribulus.nxml)"
+    }
+   ],
+   "mentioned_in": {
+    "Tribulus terrestris": [
+     "Licorice",
+     "Tribulus",
+     "Yohimbine"
+    ]
+   }
+  },
+  "moringa": {
+   "current": "not listed",
+   "monographs": [
+    {
+     "file": "Moringa.nxml",
+     "title": "Moringa",
+     "updated": "2024-07-15",
+     "likelihood": [
+      "D (possible rare cause of clinically apparent liver injury)"
+     ],
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK547852/ (archive file Moringa.nxml)"
+    }
+   ],
+   "mentioned_in": {
+    "Moringa oleifera": [
+     "Moringa"
+    ]
+   }
+  },
+  "aloe": {
+   "current": "B",
+   "monographs": [
+    {
+     "file": "AloeVera.nxml",
+     "title": "Aloe Vera",
+     "updated": "2022-05-24",
+     "likelihood": [
+      "B (likely but rare cause of clinically apparent liver injury)"
+     ],
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK547852/ (archive file AloeVera.nxml)"
+    }
+   ],
+   "mentioned_in": {
+    "Aloe vera": [
+     "AloeVera",
+     "AlphaLipoicAcid",
+     "Arecacatechu",
+     "ArnicaMontana",
+     "BitterMelon",
+     "BlackCumin",
+     "Buchu",
+     "Cascara",
+     "ChasteTree",
+     "ChineseAndAsianHerbs",
+     "CoQ10",
+     "Cordyceps",
+     "Cranberry",
+     "Dihydromyricetin",
+     "Dragonsbld",
+     "GrapeSeed",
+     "GreenTea",
+     "Guarana",
+     "Gymnema",
+     "Hawthorn",
+     "HerbalDietarySuppl",
+     "Herbalife",
+     "HornyGoatWeed",
+     "Horsetail",
+     "Kelp",
+     "... 21 more"
+    ],
+    "Aloe barbadensis": []
+   }
+  },
+  "senna": {
+   "current": "D",
+   "monographs": [
+    {
+     "file": "Senna.nxml",
+     "title": "Senna",
+     "updated": "2020-04-01",
+     "likelihood": [
+      "D (possible rare cause of clinically apparent liver injury)"
+     ],
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK547852/ (archive file Senna.nxml)"
+    }
+   ],
+   "mentioned_in": {
+    "Senna alexandrina": [],
+    "Cassia angustifolia": [
+     "BaJiaoLian",
+     "ChineseAndAsianHerbs",
+     "JinBuHuan",
+     "Senna",
+     "ShoSaikoTo",
+     "ShouWuPian"
+    ],
+    "senna": [
+     "BaJiaoLian",
+     "Cascara",
+     "ChineseAndAsianHerbs",
+     "Deuruxolitinib",
+     "Etrasimod",
+     "GastrointestinalAgen",
+     "HerbalDietarySuppl",
+     "JinBuHuan",
+     "Licorice",
+     "Oxacillin",
+     "Senna",
+     "ShoSaikoTo",
+     "TOC",
+     "drugliverinjury"
+    ]
+   }
+  },
+  "castor_oil": {
+   "current": "not listed",
+   "monographs": [],
+   "mentioned_in": {
+    "Ricinus communis": [],
+    "castor oil": [
+     "GastrointestinalAgen",
+     "drugliverinjury"
+    ]
+   }
+  },
+  "bryophyllum": {
+   "current": "not listed",
+   "monographs": [],
+   "mentioned_in": {
+    "Bryophyllum": [],
+    "Kalanchoe pinnata": []
+   }
+  },
+  "kutki": {
+   "current": "not listed",
+   "monographs": [],
+   "mentioned_in": {
+    "Picrorhiza kurroa": [],
+    "kutki": []
+   }
+  },
+  "chyawanprash": {
+   "current": "not listed",
+   "monographs": [],
+   "mentioned_in": {
+    "chyawanprash": [],
+    "chyavanprash": []
+   }
+  },
+  "safed_musli": {
+   "current": "not listed",
+   "monographs": [],
+   "mentioned_in": {
+    "Chlorophytum borivilianum": [],
+    "safed musli": []
+   }
+  },
+  "kaunch": {
+   "current": "not listed",
+   "monographs": [
+    {
+     "file": "LevodopaCarbodopa.nxml",
+     "title": "Levodopa",
+     "updated": "2021-10-25",
+     "likelihood": [
+      "E (unlikely cause of clinically apparent liver injury)"
+     ],
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK547852/ (archive file LevodopaCarbodopa.nxml)"
+    }
+   ],
+   "mentioned_in": {
+    "Mucuna pruriens": []
+   }
+  },
+  "bhringraj": {
+   "current": "not listed",
+   "monographs": [],
+   "mentioned_in": {
+    "Eclipta prostrata": [],
+    "Eclipta alba": [],
+    "bhringraj": []
+   }
+  },
+  "bhasmas": {
+   "current": "n/a",
+   "monographs": [
+    {
+     "file": "Arsenic.nxml",
+     "title": "Arsenic",
+     "updated": "2017-07-25",
+     "likelihood": [
+      "A[HD] (well known cause of chronic liver injury when given in high dosess)"
+     ],
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK547852/ (archive file Arsenic.nxml)"
+    },
+    {
+     "file": "HerbalDietarySuppl.nxml",
+     "title": "Herbal and Dietary Supplements",
+     "updated": "2025-07-01",
+     "likelihood": [],
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK547852/ (archive file HerbalDietarySuppl.nxml)"
+    }
+   ],
+   "mentioned_in": {
+    "Ayurvedic": [
+     "Arsenic",
+     "Ashwagandha",
+     "Bacopa",
+     "Berberine",
+     "Boswellia",
+     "Centella",
+     "ChineseAndAsianHerbs",
+     "Cinnamon",
+     "GarciniaCambogia",
+     "Givosiran",
+     "HerbalDietarySuppl",
+     "MargosaOil",
+     "NuxVomica",
+     "OxyELITEPro",
+     "Succimer",
+     "Sulfonamides",
+     "Tinospora",
+     "Tribulus",
+     "Turmeric"
+    ],
+    "rasa shastra": [],
+    "bhasma": []
+   }
+  }
+ }
+}
