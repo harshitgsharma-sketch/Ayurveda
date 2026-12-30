@@ -1,0 +1,101 @@
+diabetes
+sugar
+thyroid
+blood pressure
+cholesterol
+heart
+PCOD
+periods
+acidity
+gas
+constipation
+piles
+fatty liver
+kidney
+uric acid
+joint pain
+knee pain
+back pain
+weight loss
+obesity
+skin
+hair fall
+eyes
+sleep
+stress
+memory
+migraine
+cough
+cold
+asthma
+immunity
+cancer
+infertility
+sexual
+ashwagandha
+triphala
+giloy
+tulsi
+turmeric
+amla
+shilajit
+neem
+ghee
+milk
+honey
+water
+jaggery
+ayurveda
+dosha
+vata
+pitta
+kapha
+dinacharya
+morning routine
+dinner
+fasting
+detox
+panchakarma
+yoga
+pranayama
+diet
+home remedy
+nuskhe
+medicine
+சர்க்கரை
+நோய்
+நீரிழிவு
+இரத்த அழுத்தம்
+தைராய்டு
+கொலஸ்ட்ரால்
+இதயம்
+கல்லீரல்
+சிறுநீரகம்
+மூட்டு வலி
+உடல் எடை
+மலச்சிக்கல்
+வாயு
+மூலம்
+தோல்
+முடி உதிர்தல்
+கண்
+தூக்கம்
+சளி
+இருமல்
+மாதவிடாய்
+புற்றுநோய்
+நோய் எதிர்ப்பு
+மஞ்சள்
+இஞ்சி
+பூண்டு
+நெல்லிக்காய்
+வெந்தயம்
+சீரகம்
+துளசி
+வேப்பிலை
+கற்றாழை
+பாகற்காய்
+சித்த மருத்துவம்
+பாட்டி வைத்தியம்
+குணமாகும்
+நிரந்தர
