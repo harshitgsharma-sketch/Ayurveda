@@ -16,6 +16,8 @@ This folder tests the guide, the YouTube channels and the chatbots against data.
 | Foods and bad combinations | Taste, potency and dosha effect of 139 foods; Charaka's viruddha list | Done; needs a vaidya's review | [notes/foods.md](notes/foods.md) | `data/foods.json` | Tools → Meal planner |
 | Beyond Hindi YouTube | Which regional and English channels to study next | Scouted, not studied | [notes/misinfo.md](notes/misinfo.md) | `data/channels_scout.json` | Research → Beyond Hindi YouTube |
 
+Every dataset's URL, access date and last-checked date are in [`data/SOURCES.json`](../data/SOURCES.json). CI (`.github/workflows/ci.yml`) checks on every push that data files are well formed, every dataset is in that registry, every claim or rating carries a source, every relative link works and `site/data/` matches the export; external links are checked weekly (`links.yml`).
+
 To rebuild the site data after changing anything in `data/` or `analysis/`, run:
 
 ```bash
@@ -62,7 +64,7 @@ These corrections came from the studies above and were applied on 2026-12-13 aft
 
 ## Known gaps
 
-- **No clinician or vaidya has reviewed the work.** That covers the benchmark grades, the herb monographs' Ayurvedic properties and the food tables.
-- **Some sources were only partly verified.** Many LiverTox scores came from secondary sources and are marked "verify". Aṣṭāṅga Hṛdaya verse numbers are approximate.
+- **No clinician or vaidya has reviewed the work.** That covers the benchmark grades, the herb monographs' Ayurvedic properties and the food tables. An offline review kit with a sign-off form is ready in [`review/`](../review/README.md); the site shows "Unreviewed" until a sign-off is imported.
+- **Aṣṭāṅga Hṛdaya verse numbers are approximate.** (The LiverTox ratings were all re-checked against LiverTox itself on 2026-12-30; see [notes/herbs.md](notes/herbs.md).)
 - **The season thresholds are heuristic,** calibrated mainly on Delhi.
 - **The new channels aren't studied yet.** Idea 10 has only reached the scouting stage.

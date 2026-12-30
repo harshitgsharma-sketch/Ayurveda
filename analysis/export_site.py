@@ -9,7 +9,7 @@ import csv, json, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'analysis', 'out')
-SITE = os.path.join(ROOT, 'site', 'data')
+SITE = os.environ.get('AYUR_SITE_DATA') or os.path.join(ROOT, 'site', 'data')  # override for the export test
 DATA = os.path.join(ROOT, 'data')
 
 NAMES = {
@@ -90,11 +90,19 @@ def passthrough(src, dst):
     write(dst, json.load(open(p, encoding='utf-8')))
 
 
+def checked():
+    """Last-checked dates for the site footer and tool pages, from data/SOURCES.json."""
+    reg = json.load(open(os.path.join(DATA, 'SOURCES.json'), encoding='utf-8'))
+    by = {e['path']: e['checked'] for e in reg['datasets']}
+    write('checked.json', {'site': max(by.values()), 'datasets': by})
+
+
 if __name__ == '__main__':
     titles()
+    checked()
     for src, dst in [('data/herbs.json', 'herbs.json'), ('data/foods.json', 'foods.json'),
                      ('data/cities.json', 'cities.json'), ('data/experiments.json', 'experiments.json'),
                      ('data/dossiers.json', 'dossiers.json'), ('data/classical.json', 'classical.json'),
                      ('analysis/llm_bench/results.json', 'bench.json'),
-                     ('data/channels_scout.json', 'channels.json')]:
+                     ('data/channels_scout.json', 'channels.json'), ('data/reviews.json', 'reviews.json')]:
         passthrough(src, dst)
