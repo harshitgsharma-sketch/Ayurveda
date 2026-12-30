@@ -30,6 +30,7 @@
   {"path": "data/youtube_v2/*/inventory.log", "kind": "derived", "from": "inventory.py run log", "what": "Results per search query (v2)", "checked": "2026-12-30"},
   {"path": "analysis/validation/cure_labels_v2.csv", "kind": "derived", "from": "blind labels of a random 30 titles per language (seed 2027), research/prereg/youtube-v2.md", "what": "Labelled titles used to check the regional cure classifier; labelled by a Claude model that did not see the classifier, not by native speakers", "checked": "2026-12-30"},
   {"path": "analysis/out_v2/*", "kind": "derived", "from": "analysis/youtube_v2.py", "what": "v2 tagged titles, cure-language tests and cross-language claim genealogy", "checked": "2026-12-30"},
-  {"path": "analysis/llm_bench_v2/*", "kind": "derived", "from": "the chatbot benchmark v2 (research/prereg/llm-benchmark-v2.md): answers and grades by Claude subagents", "what": "v2 benchmark answers, grades and results", "checked": "2026-12-30"}
+  {"path": "analysis/llm_bench_v2/*", "kind": "derived", "from": "the chatbot benchmark v2 (research/prereg/llm-benchmark-v2.md): answers and grades by Claude subagents", "what": "v2 benchmark answers, grades and results", "checked": "2026-12-30"},
+  {"path": "data/youtube_v2/*/videos_read.csv", "kind": "downloaded", "what": "Notes from the public transcripts of 2 videos per v2 channel (19 of 32 readable)", "urls": ["https://www.youtube.com/watch?v=<video_id>"], "accessed": "2026-12-30", "checked": "2026-12-30"}
  ]
 }
