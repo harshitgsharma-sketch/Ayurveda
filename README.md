@@ -33,8 +33,8 @@ The [`site/`](site/) folder holds an interactive companion built from these chap
 - **Evidence:** every practice with an honest evidence label, linked to full dossiers.
 - **Tools:**
   - a herb safety checker (39 herbs × 17 kinds of medicine)
-  - "test it on yourself" randomised experiments
-  - your local seasons for 50 cities
+  - "test it on yourself" randomised experiments (11 habits; download and reload your data; how well each design can tell)
+  - your local seasons for 51 cities, checked against IMD station normals, with a detailed Udaipur page
   - a six-taste meal planner with the classical bad-combination checker
 - **Research:**
   - cure language in 8,677 YouTube titles
@@ -42,6 +42,7 @@ The [`site/`](site/) folder holds an interactive companion built from these chap
   - where the guide's rules come from
   - whether AI chatbots repeat Ayurveda myths
   - channels to study next
+- **हिंदी:** [`site/hi.html`](site/hi.html) has Today, the evidence labels and the herb safety checker in Hindi. [`site/workshop/cards.html`](site/workshop/cards.html) has 12 myth-or-fact cards in Hindi and English, to share on WhatsApp, download as images or print.
 
 It reads the markdown files directly, so **editing a chapter updates the site**. Research data is exported to `site/data/` with `python3 analysis/export_site.py`. Quiz answers, ticks, experiments and medicine choices stay in your browser.
 

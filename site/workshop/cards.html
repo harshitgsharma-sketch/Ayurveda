@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>मिथक या सच? साझा करने लायक़ कार्ड · आयुर्वेद डेली</title>
+<meta name="description" content="आयुर्वेद से जुड़े आम दावों पर 12 मिथक-या-सच कार्ड, हिंदी और अंग्रेज़ी में, हर एक गाइड के सबूत पर आधारित। WhatsApp पर भेजें, तस्वीर डाउनलोड करें या छापें।">
+<meta property="og:title" content="मिथक या सच? आयुर्वेद के 12 आम दावे">
+<meta property="og:description" content="दूध और बलगम, खाने के बाद पानी, शहद और डायबिटीज़, हल्दी और लिवर: सबूत क्या कहते हैं।">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="hi_IN">
+<meta property="og:image" content="https://harshitgsharma-sketch.github.io/Ayurveda/site/assets/og-hi.png">
+<meta property="og:url" content="https://harshitgsharma-sketch.github.io/Ayurveda/site/workshop/cards.html">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+<style>
+  @page { size: A4; margin: 10mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: #1f2a22; background: #f6f1e7; font-family: "Noto Sans Devanagari", "Kohinoor Devanagari", "Mangal", Inter, system-ui, sans-serif; line-height: 1.6; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .skip { position: absolute; left: -999px; } .skip:focus { left: 12px; top: 12px; background: #fff; padding: 8px 12px; z-index: 9; }
+  header, main, footer { max-width: 1040px; margin: 0 auto; padding: 0 18px; }
+  header h1 { margin: 24px 0 6px; line-height: 1.3; }
+  .lead { font-size: 1.05rem; } .muted { color: #5b6672; } .small { font-size: .9rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; margin: 18px 0; }
+  .card { background: #fff; border: 1px solid #d9cfbd; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 8px; break-inside: avoid; }
+  .tag { align-self: flex-start; font-weight: 700; border-radius: 999px; padding: 2px 12px; color: #fff; }
+  .myth .tag { background: #a83232; } .fact .tag { background: #2a6e46; } .partly .tag { background: #8a6a10; } .weak .tag { background: #55606b; }
+  .claim { font-size: 1.25rem; font-weight: 700; line-height: 1.4; margin: 0; }
+  .en { color: #4a5560; font-size: .92rem; }
+  .safety { border-left: 4px solid #a83232; padding-left: 10px; font-weight: 600; }
+  .src { font-size: .8rem; color: #5b6672; margin-top: auto; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn { font: inherit; font-size: .9rem; border: 1px solid #2f4a32; color: #2f4a32; background: #fff; border-radius: 999px; padding: 6px 14px; cursor: pointer; text-decoration: none; }
+  .btn:hover, .btn:focus-visible { background: #2f4a32; color: #fff; }
+  .btn:focus-visible, a:focus-visible { outline: 3px solid #1f5fbf; outline-offset: 2px; }
+  .note { background: #fff; border: 1px solid #d9cfbd; border-radius: 12px; padding: 12px 16px; }
+  @media print { body { background: #fff; } .actions, .no-print, header .lead + p { display: none; } .grid { grid-template-columns: 1fr 1fr; } .card { border: 1px dashed #888; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#cards">सीधे कार्ड पर जाएँ</a>
+<header>
+  <p class="small"><a href="../hi.html">← आयुर्वेद डेली (हिंदी)</a> · <a href="../index.html" lang="en">English site</a></p>
+  <h1>मिथक या सच?</h1>
+  <p class="lead">आयुर्वेद से जुड़े आम दावे, और सबूत उनके बारे में क्या कहते हैं। हर कार्ड गाइड के सबूत वाले अध्याय (अध्याय 7) या जाँचे गए दावों की सूची पर आधारित है; कोई नई बात नहीं जोड़ी गई।</p>
+  <p class="note small">WhatsApp बटन आपके अपने फ़ोन पर संदेश तैयार करता है; भेजना या न भेजना आपके हाथ में है। तस्वीर आपके ब्राउज़र में ही बनती है। <span id="machine"></span></p>
+  <p class="no-print"><button class="btn" type="button" onclick="window.print()">सभी कार्ड छापें</button></p>
+</header>
+<main id="cards" tabindex="-1"><p class="muted">लोड हो रहा है…</p></main>
+<footer><p class="small muted">शिक्षा के लिए, चिकित्सा सलाह नहीं। डॉक्टर की सहमति के बिना कोई चल रही दवा कभी बंद न करें।</p></footer>
+<script src="../assets/hi.js"></script>
+<script>
+(function () {
+  const T = window.HI;
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  document.getElementById('machine').textContent = T.ui.machine;
+  const COLORS = { myth: '#a83232', fact: '#2a6e46', partly: '#8a6a10', weak: '#55606b' };
+
+  // Share text: Hindi first, English below, safety line always included.
+  const text = (c) => [`*मिथक या सच?* ${c.claim_hi}`, `👉 ${T.verdict[c.verdict]}: ${c.fact_hi}`, c.safety_hi ? `⚠️ ${c.safety_hi}` : '',
+    '', `Myth or fact? ${c.claim_en}: ${c.fact_en}${c.safety_en ? ` ${c.safety_en}` : ''}`, '', '— आयुर्वेद डेली · शिक्षा के लिए, चिकित्सा सलाह नहीं', 'https://harshitgsharma-sketch.github.io/Ayurveda/site/hi.html'].filter((x, i, a) => x || a[i - 1]).join('\n');
+
+  // Draw a 1080x1080 card on a canvas, wrapping words to fit.
+  function wrap(ctx, s, x, y, max, lh) {
+    const words = s.split(' '); let line = '';
+    for (const w of words) {
+      const test = line ? `${line} ${w}` : w;
+      if (ctx.measureText(test).width > max && line) { ctx.fillText(line, x, y); y += lh; line = w; } else line = test;
+    }
+    if (line) { ctx.fillText(line, x, y); y += lh; }
+    return y;
+  }
+  window.cardImage = (c) => image(c);
+  function image(c) {
+    const cv = document.createElement('canvas'); cv.width = 1080; cv.height = 1080;
+    const ctx = cv.getContext('2d'); const F = '"Noto Sans Devanagari","Kohinoor Devanagari","Mangal",sans-serif';
+    ctx.fillStyle = '#f6f1e7'; ctx.fillRect(0, 0, 1080, 1080);
+    ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.roundRect(40, 40, 1000, 1000, 36); ctx.fill();
+    ctx.fillStyle = '#2f4a32'; ctx.font = `600 40px ${F}`; ctx.fillText('मिथक या सच?', 90, 125);
+    ctx.fillStyle = COLORS[c.verdict]; ctx.beginPath(); ctx.roundRect(90, 160, 30 + ctx.measureText(T.verdict[c.verdict]).width * 1.1, 64, 32); ctx.fill();
+    ctx.fillStyle = '#fff'; ctx.font = `700 38px ${F}`; ctx.fillText(T.verdict[c.verdict], 108, 206);
+    ctx.fillStyle = '#1f2a22'; ctx.font = `700 54px ${F}`; let y = wrap(ctx, c.claim_hi, 90, 310, 900, 72);
+    ctx.font = `400 36px ${F}`; ctx.fillStyle = '#334'; y = wrap(ctx, c.fact_hi, 90, y + 24, 900, 54);
+    if (c.safety_hi) { ctx.fillStyle = '#a83232'; ctx.font = `600 34px ${F}`; y = wrap(ctx, `⚠️ ${c.safety_hi}`, 90, y + 30, 900, 50); }
+    ctx.fillStyle = '#5b6672'; ctx.font = `400 26px ${F}`; ctx.fillText('आयुर्वेद डेली · शिक्षा के लिए, चिकित्सा सलाह नहीं', 90, 1000);
+    cv.dataset.bottom = y; // checked in tests: text must end above the footer line
+    return cv;
+  }
+
+  fetch('../data/myth_cards.json').then((r) => r.json()).then((d) => {
+    const main = document.getElementById('cards');
+    main.innerHTML = `<div class="grid">${d.cards.map((c, i) => `<article class="card ${c.verdict}" aria-labelledby="c${i}">
+      <span class="tag">${esc(T.verdict[c.verdict])}</span>
+      <h2 class="claim" id="c${i}">${esc(c.claim_hi)}</h2>
+      <p>${esc(c.fact_hi)}</p>
+      ${c.safety_hi ? `<p class="safety">${esc(c.safety_hi)}</p>` : ''}
+      <p class="en" lang="en"><strong>${esc(c.claim_en)}</strong>: ${esc(c.fact_en)} ${esc(c.safety_en)}</p>
+      <p class="src" lang="en">Source: ${esc(c.source)}</p>
+      <div class="actions">
+        <a class="btn" href="https://wa.me/?text=${encodeURIComponent(text(c))}" target="_blank" rel="noopener">${T.ui.share}<span class="sr-only"> (${esc(c.claim_hi)})</span></a>
+        <button class="btn" type="button" data-img="${i}">${T.ui.download}<span class="sr-only"> (${esc(c.claim_hi)})</span></button>
+      </div></article>`).join('')}</div>`;
+    main.querySelectorAll('[data-img]').forEach((b) => b.addEventListener('click', () => {
+      const c = d.cards[+b.dataset.img];
+      image(c).toBlob((blob) => {
+        const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: `myth-or-fact-${c.id}.png` });
+        document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      }, 'image/png');
+    }));
+  }).catch(() => { document.getElementById('cards').innerHTML = '<p>कार्ड लोड नहीं हो सके।</p>'; });
+})();
+</script>
+</body>
+</html>

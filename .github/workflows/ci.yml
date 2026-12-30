@@ -30,3 +30,7 @@ jobs:
           mkdir -p "$RUNNER_TEMP/js"
           for f in site/js/*.js; do cp "$f" "$RUNNER_TEMP/js/$(basename "$f" .js).mjs"; done
           for f in "$RUNNER_TEMP"/js/*.mjs; do node --check "$f" || exit 1; done
+          node --check site/assets/hi.js
+          # inline scripts of the static Hindi pages
+          python3 -I -c "import re,sys; [open(sys.argv[2]+'/inline%d.js'%i,'w').write(m) for i,m in enumerate(re.findall(r'<script>(.*?)</script>', open(sys.argv[1]).read()+open('site/workshop/cards.html').read(), re.S))]" site/hi.html "$RUNNER_TEMP"
+          for f in "$RUNNER_TEMP"/inline*.js; do node --check "$f" || exit 1; done
