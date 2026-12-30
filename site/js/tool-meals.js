@@ -162,4 +162,5 @@ function combo(main, d, pairs) {
 export default async function view(main) {
   const d = await fetch('data/foods.json').then((r) => r.json());
   render(main, d, pairsIndex(d));
+  (await import('./review.js')).mark(main, ['section:foods', 'section:viruddha'], 'Food properties and bad combinations.');
 }

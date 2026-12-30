@@ -1,0 +1,5 @@
+{
+ "about": "Reviewer sign-offs imported from the review kit (analysis/review/import_signoff.py). Append-only. Empty: no vaidya or clinician has reviewed the work yet.",
+ "imports": [],
+ "reviews": []
+}

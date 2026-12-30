@@ -126,5 +126,6 @@ export async function viewResearch(main, sub) {
   if (!sec) return hub(main);
   if (sub === 'youtube') return youtube(main);
   const mod = await import(`./research-${sub}.js`);
-  return mod.default(main, await getData(sec.data));
+  await mod.default(main, await getData(sec.data));
+  if (sub === 'ai') (await import('./review.js')).mark(main, ['section:bench'], 'The grades of these answers.');
 }

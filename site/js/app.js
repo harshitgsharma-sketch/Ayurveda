@@ -436,6 +436,7 @@ function addGlossary(root) {
 // Classical-source tracing (research/notes/classical.md): rules whose guide location matches this card's section.
 const PROV_LABEL = { classical: ['Classical', 'green'], 'classical-adapted': ['Adapted', 'yellow'], 'modern-ayurveda': ['Modern', 'grey'], 'not-found': ['Not found', 'red'] };
 let classicalRows;
+let reviewMod;
 async function sourcesFor(chapterId, cardTitle) {
   const sec = (cardTitle.match(/^(\d+\.\d+)/) || [])[1];
   if (!sec) return [];
@@ -443,12 +444,13 @@ async function sourcesFor(chapterId, cardTitle) {
   const ch = chapterId.slice(0, 2);
   return (await classicalRows).filter((r) => [...r.guide_chapter.matchAll(/(\d\d) §(\d+\.\d+)/g)].some(([, c, x]) => c === ch && x === sec));
 }
-function sourcesPanel(rows) {
+function sourcesPanel(rows, reviews, badge) {
   if (!rows.length) return '';
   const counts = Object.keys(PROV_LABEL).map((k) => [k, rows.filter((r) => r.provenance === k).length]).filter(([, n]) => n);
   return `<details class="sources-panel"><summary><strong>Where this comes from</strong> · ${counts.map(([k, n]) => `${n} ${PROV_LABEL[k][0].toLowerCase()}`).join(', ')}</summary>
     <ul class="plain">${rows.map((r) => { const [l, t] = PROV_LABEL[r.provenance] || PROV_LABEL['not-found'];
-    return `<li class="small"><span class="badge ${t}">${l}</span> <strong>${esc(r.guide_rule)}</strong><br><span class="muted">${esc(r.source_text)}${r.locus ? `, ${esc(r.locus)}` : ''}. ${esc(r.notes || '')}</span></li>`; }).join('')}</ul>
+    const rv = r.provenance === 'not-found' && badge ? ` ${badge(reviews, [`rule:${r.id}`, 'section:rules'])}` : '';
+    return `<li class="small"><span class="badge ${t}">${l}</span>${rv} <strong>${esc(r.guide_rule)}</strong><br><span class="muted">${esc(r.source_text)}${r.locus ? `, ${esc(r.locus)}` : ''}. ${esc(r.notes || '')}</span></li>`; }).join('')}</ul>
     <a class="link small" href="#/research/sources">How every rule was traced →</a></details>`;
 }
 
@@ -497,7 +499,12 @@ async function viewChapter(id, cardIdx) {
       </article>
     </div>`;
   const prose = $('.prose');
-  sourcesFor(id, card.title).then((rows) => { if (rows.length && $('.prose') === prose) prose.insertAdjacentHTML('afterend', sourcesPanel(rows)); });
+  sourcesFor(id, card.title).then(async (rows) => {
+    if (!rows.length || $('.prose') !== prose) return;
+    reviewMod ||= import('./review.js');
+    const { loadReviews, badge } = await reviewMod;
+    prose.insertAdjacentHTML('afterend', sourcesPanel(rows, await loadReviews(), badge));
+  });
   rewriteLinks(prose);
   wrapTables(prose);
   addGlossary(prose);
@@ -541,6 +548,26 @@ async function viewEvidence(filter = 'all') {
   }));
 }
 
+/* ---------- last-checked date (data/SOURCES.json via export_site.py) ---------- */
+const PAGE_DATA = [
+  [/^tools\/herbs/, 'data/herbs.json', 'Herb data'], [/^tools\/season/, 'data/cities.json', 'Climate data'],
+  [/^tools\/meals/, 'data/foods.json', 'Food tables'], [/^tools\/experiments/, 'data/experiments.json', 'Experiment designs'],
+  [/^research\/questions/, 'data/dossiers.json', 'Dossiers'], [/^research\/sources/, 'data/classical.json', 'Classical sources'],
+  [/^research\/ai/, 'analysis/llm_bench/*', 'Benchmark'], [/^research\/youtube/, 'analysis/out/*', 'YouTube data'],
+];
+let checkedData;
+async function showChecked(path) {
+  const el = $('#checked');
+  if (!el) return;
+  checkedData ||= fetch('data/checked.json').then((r) => (r.ok ? r.json() : null), () => null);
+  const c = await checkedData;
+  if (!c) { el.textContent = ''; return; }
+  const hit = PAGE_DATA.find(([re]) => re.test(path));
+  const iso = (hit && c.datasets[hit[1]]) || c.site;
+  const nice = new Date(`${iso}T00:00:00`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+  el.innerHTML = `${hit ? esc(hit[2]) : 'Data'} last checked against its sources on <time datetime="${iso}">${nice}</time>. <a href="../data/SOURCES.json">Sources and dates</a>`;
+}
+
 /* ---------- router ---------- */
 const NAV = { '': 'today', quiz: 'quiz', result: 'quiz', learn: 'learn', evidence: 'evidence', tools: 'tools', research: 'research' };
 
@@ -564,6 +591,7 @@ async function route() {
     errorView(err);
   }
   main.focus({ preventScroll: true });
+  showChecked([page, a, b].filter(Boolean).join('/'));
 }
 
 /* ---------- theme ---------- */
