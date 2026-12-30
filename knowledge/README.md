@@ -4,8 +4,19 @@ What health and Ayurveda channels teach, graded against this guide and [07-safet
 
 - `channels/<handle>.md`: framework, agreements, overreach, safety flags, takeaways
 - [`comparison.md`](comparison.md): the top 10 Ayurveda channels side by side
-- `claims.csv`: one row per claim, with guide view, evidence grade and risk
-- `../data/youtube/<handle>/`: queries, inventory, videos read
+- `claims.csv`: the claims ledger, one row per claim (ids `AY-0001`…), with guide view, evidence grade and risk. **Append-only**: see below
+- `creator-stances.csv`, `creator-grades.csv`: the ledger in the creator-ledger format shared with Asset-Classes and Time-Cycles (generated)
+- `sweeps/<YYYY-MM>.csv`: monthly candidates for the ledger (generated)
+- `../data/youtube/<handle>/`, `../data/youtube_v2/<handle>/`: queries, inventory, videos read
+
+## The claims ledger
+
+`claims.csv` only grows. CI (`analysis/checks/check_repo.py`, check `ledger`) fails if a locked row is edited, deleted or moved; `claims.lock` holds each locked row's hash. To correct a claim, append a new row with `supersedes` set to the old id.
+
+- **Monthly sweep:** `python3 -I analysis/claims/sweep.py` re-lists every studied channel from its public search page and writes `sweeps/<month>.csv` with the new titles that make a cure claim or name a remedy with a condition. A person reads each candidate, grades it against the guide and 07, appends the ones worth keeping, then runs `python3 -I analysis/claims/ledger.py lock`.
+- **Grading:** each claim carries the guide's evidence label (`green`, `yellow`, `red`, or `none` when the guide grades nothing for that use) and the guide's view (`agrees`, `new`, `goes-further`, `contradicts`). A claim counts as *supported* when the label is green or yellow and the guide agrees or adds nothing against it. It counts as *beyond the evidence* when the label is red or the guide view is goes-further or contradicts. Otherwise it is ungraded.
+- **Creator grades:** `python3 -I analysis/claims/ledger.py export` writes the two shared-format files. A stance is always `1` (the creator asserts the claim); `correct` is 1 for supported, 0 for beyond the evidence and blank when ungraded. There is no horizon or price benchmark; `benchmark` names the guide label instead. Ids are qualified as `ayurveda:AY-0001` across repositories.
+- The 61 claims that appear in three or more language groups ([youtube-v2.md](../research/youtube-v2.md), G2) are rows AY-0048 to AY-0108. They are graded by hand in `analysis/claims/g2_grades.csv`, and each row's source video is the most-viewed title naming the pair.
 
 ## Channels studied
 
