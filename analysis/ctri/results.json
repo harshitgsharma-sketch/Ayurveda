@@ -1,0 +1,46 @@
+{
+ "frame": 410,
+ "eligible_by_proxy": 353,
+ "sampled": 200,
+ "excluded_on_screening": {
+  "cosmetic (calamine baby lotion)": 1,
+  "cosmetic skin-safety test": 2,
+  "not Ayurveda (drinking water)": 1,
+  "not a treatment trial (taste test)": 1,
+  "yoga alone": 1,
+  "yoga alone (bandha)": 1
+ },
+ "included": 193,
+ "published": 16,
+ "published_share": 0.083,
+ "published_wilson95": [
+  0.052,
+  0.13
+ ],
+ "grey": 1,
+ "found_by": {
+  "ctri_number": 16
+ },
+ "direction_of_published": {
+  "null": 7,
+  "positive": 9
+ },
+ "years_registration_to_publication_median": 3,
+ "null_primary_but_favourable_conclusion": 5,
+ "direction_rater_agreement": {
+  "n": 16,
+  "direction_agree": 14,
+  "favourable_conclusion_agree": 16,
+  "disagreements": {
+   "CTRI/2015/01/005471": [
+    "positive",
+    "unclear"
+   ],
+   "CTRI/2020/05/025273": [
+    "positive",
+    "unclear"
+   ]
+  }
+ },
+ "Q2": "not testable: no CTRI results summaries could be read (CTRI search needs a CAPTCHA) and ICTRP lists none"
+}

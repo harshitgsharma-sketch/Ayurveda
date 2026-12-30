@@ -1,0 +1,1 @@
+{"version": "6.9", "hitCount": 0, "request": {"queryString": "(\"allergic\" AND \"dhoompan\" AND \"kshwathu\" AND \"rhinitis\") AND PUB_YEAR:[2019 TO 2026] AND (ayurved* OR herbal OR polyherbal)", "resultType": "lite", "cursorMark": "*", "pageSize": 3, "sort": "", "synonym": false}, "resultList": {"result": []}}
