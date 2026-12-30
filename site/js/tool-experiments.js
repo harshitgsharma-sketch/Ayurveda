@@ -8,10 +8,86 @@ const load = (id) => { try { return JSON.parse(localStorage.getItem(KEY(id))); }
 const save = (id, v) => { try { localStorage.setItem(KEY(id), JSON.stringify(v)); } catch { /* private mode */ } };
 const fmtDate = (s) => new Date(`${s}T12:00`).toLocaleDateString([], { weekday: 'short', day: 'numeric', month: 'short' });
 
-let DATA;
+let DATA; let POWER;
 async function data() {
   if (!DATA) DATA = await fetch('data/experiments.json').then((r) => r.json());
+  if (POWER === undefined) POWER = await fetch('data/nof1_power.json').then((r) => (r.ok ? r.json() : null), () => null);
   return DATA;
+}
+
+/* ---------- export / import: the file stays on the user's device ---------- */
+const FORMAT = 'ayur-nof1';
+function download(name, text, type) {
+  const url = URL.createObjectURL(new Blob([text], { type }));
+  const a = Object.assign(document.createElement('a'), { href: url, download: name });
+  document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+function exportJson(e, st) {
+  download(`ayur-experiment-${e.id}-${iso(new Date())}.json`,
+    JSON.stringify({ format: FORMAT, version: 1, experiment: e.id, exported: iso(new Date()), started: st.started, days: st.days }, null, 1), 'application/json');
+}
+function exportCsv(e, st, m) {
+  const q = (v) => `"${String(v).replace(/"/g, '""')}"`;
+  const rows = [['date', 'pair', 'block', 'arm', 'washout', 'value', 'raw', 'experiment', 'measure'].join(',')]
+    .concat(st.days.map((x) => [x.date, x.pair, x.block, x.arm === 'A' ? 'habit' : 'usual', x.washout ? 1 : 0, x.value ?? '', x.raw ?? '', e.id, q(`${m.label} (${m.min}-${m.max})`)].join(',')));
+  download(`ayur-experiment-${e.id}-${iso(new Date())}.csv`, `${rows.join('\n')}\n`, 'text/csv');
+}
+// Check an imported file thoroughly: it comes from outside the app.
+function parseImport(text, d) {
+  let o;
+  try { o = JSON.parse(text); } catch { throw new Error('This isn’t a saved experiment file (not valid JSON).'); }
+  if (!o || o.format !== FORMAT || o.version !== 1) throw new Error('This isn’t a file saved by “Test it on yourself”.');
+  const e = d.experiments.find((x) => x.id === o.experiment);
+  if (!e) throw new Error('This file is for an experiment this site doesn’t have.');
+  const m = d.measures[e.measure];
+  const lo = e.measure === 'bsfs' ? 0 : m.min; const hi = e.measure === 'bsfs' ? 3 : m.max;
+  if (!Array.isArray(o.days) || !o.days.length || o.days.length > 400) throw new Error('The file has no valid schedule.');
+  const days = o.days.map((x) => {
+    const ok = x && /^\d{4}-\d{2}-\d{2}$/.test(x.date) && Number.isInteger(x.pair) && Number.isInteger(x.block)
+      && (x.arm === 'A' || x.arm === 'B') && typeof x.washout === 'boolean'
+      && (x.value === undefined || x.value === null || (typeof x.value === 'number' && x.value >= lo && x.value <= hi))
+      && (x.raw === undefined || x.raw === null || (Number.isInteger(x.raw) && x.raw >= 1 && x.raw <= 7));
+    if (!ok) throw new Error('A day in the file is malformed, so nothing was imported.');
+    const day = { date: x.date, pair: x.pair, arm: x.arm, block: x.block, washout: x.washout };
+    if (typeof x.value === 'number') day.value = x.value;
+    if (Number.isInteger(x.raw)) day.raw = x.raw;
+    return day;
+  });
+  return { e, st: { started: /^\d{4}-\d{2}-\d{2}$/.test(o.started) ? o.started : days[0].date, days } };
+}
+function importBox(main, d, onDone) {
+  const box = main.querySelector('#import');
+  if (!box) return;
+  const status = box.querySelector('[role=status]');
+  box.querySelector('input[type=file]').addEventListener('change', async (ev) => {
+    const f = ev.target.files[0];
+    if (!f) return;
+    try {
+      if (f.size > 200000) throw new Error('That file is too large to be a saved experiment.');
+      const { e, st } = parseImport(await f.text(), d);
+      if (load(e.id) && !window.confirm(`You already have “${e.title}” in progress. Replace it with the file?`)) { status.textContent = 'Import cancelled.'; return; }
+      save(e.id, st);
+      location.hash = `#/tools/experiments/${e.id}`;
+      onDone?.(e);
+    } catch (err) { status.textContent = err.message; }
+  });
+}
+const importHtml = `<details class="small" id="import"><summary>Continue an experiment saved on another device</summary>
+  <label class="field"><span>Choose a file you downloaded from this tool (.json)</span><input type="file" accept="application/json,.json"></label>
+  <p class="muted" role="status" aria-live="polite"></p></details>`;
+
+// How often this design gives the right answer, from analysis/nof1/power.py (simulated with this page's own analysis).
+function powerLine(e, m) {
+  const p = POWER && POWER.designs[e.id];
+  if (!p) return '';
+  const tens = (x) => Math.round(x * 10);
+  const g1 = p.by_effect['1.0'].green; const g0 = p.by_effect['0.0'].green; const g2 = p.plus2pairs_at_1.green;
+  const carry = e.blockDays === 1 && p.carryover_half_at_1.green < g1 - 0.05;
+  return `<details class="small"><summary>How well can ${e.pairs} pairs tell?</summary>
+    <p>In simulations that use this page’s own analysis, if the habit really improves ${esc(m.label.toLowerCase())} by ${m.mcid} point${m.mcid === 1 ? '' : 's'}, the result reads “Likely helps” about <strong>${tens(g1)} times in 10</strong>. If it does nothing, it wrongly says so about <strong>${Math.max(1, tens(g0))} time${tens(g0) > 1 ? 's' : ''} in 10</strong>. Two more pairs raise the first to about ${tens(g2)} in 10. You can add them when the experiment ends.</p>
+    ${carry ? `<p>Because each block is a single day, an effect that lasts into the next day blurs the comparison. If half of it carries over, the chance of seeing it drops to about ${tens(p.carryover_half_at_1.green)} in 10.</p>` : ''}
+    <p class="muted">Assumes day-to-day noise of ${POWER.method.noise_sd_in_mcid}× that change and some carry-over of mood between days (${POWER.method.simulations} simulated runs per design). An “Unclear” result is common and honest.</p></details>`;
 }
 
 // Bristol type 1-7 is stored as distance from the ideal types 3-4 (0 = ideal, 3 = type 7).
@@ -41,7 +117,10 @@ function list(main, d) {
         <li>The result compares habit blocks with usual blocks within each pair. An exact randomisation test and a cautious Bayesian estimate tell you how sure you can be.</li>
       </ol>
       <p class="muted small">Based on the CENT 2015 guidance for N-of-1 trials. Self-ratings can’t be blinded, so expectation can colour them. Treat a result as a nudge, not proof.</p>
+      <p class="muted small">Your ratings are stored only in this browser. To move an experiment to another device, download it from the experiment page and load it here.</p>
+      ${importHtml}
     </section>`;
+  importBox(main, d);
 }
 
 function intro(main, d, e) {
@@ -61,6 +140,7 @@ function intro(main, d, e) {
       <section class="card"><h2>What to expect</h2>
         <p class="small">${esc(e.expected)}</p>
         <details><summary class="small">The evidence so far</summary><p class="small muted">${esc(e.evidence)}</p></details>
+        ${powerLine(e, m)}
       </section>
     </div>
     <section class="card">
@@ -146,7 +226,12 @@ function active(main, d, e) {
       <div class="log">${due.slice().reverse().map(input).join('') || '<p class="muted">Nothing to log yet.</p>'}</div>
       <details class="small"><summary>See the full schedule</summary>
         <ol class="plain schedule">${st.days.map((x) => `<li>${fmtDate(x.date)} · ${x.washout ? 'wash-out, ' : ''}${x.arm === 'A' ? 'habit' : 'usual'}</li>`).join('')}</ol></details>
-      <div class="actions"><button class="btn ghost" id="stop">Stop and delete this experiment</button></div>
+      ${finished ? `<p class="small">Result still unclear? <button class="btn ghost" id="extend">Add two more pairs</button> (${4 * (e.blockDays + e.washoutDays)} more days, starting tomorrow).</p>` : ''}
+      <div class="actions">
+        <button class="btn ghost" id="export-json">Download my data (.json)</button>
+        <button class="btn ghost" id="export-csv">Download as spreadsheet (.csv)</button>
+        <button class="btn ghost" id="stop">Stop and delete this experiment</button></div>
+      <p class="muted small">Downloads stay on your device. The .json file can be loaded back on the “Test it on yourself” page, on this or another device. Your ratings are personal health data: don’t post the file publicly.</p>
     </section>`;
   bindTips(main);
   const commit = (date, value, raw) => {
@@ -164,6 +249,18 @@ function active(main, d, e) {
     commit(sel.dataset.date, sel.value ? bristolToDistance(n) : undefined, sel.value ? n : undefined);
     active(main, d, e);
   }));
+  main.querySelector('#export-json').addEventListener('click', () => exportJson(e, load(e.id)));
+  main.querySelector('#export-csv').addEventListener('click', () => exportCsv(e, load(e.id), m));
+  main.querySelector('#extend')?.addEventListener('click', () => {
+    const s = load(e.id);
+    const start = new Date(); start.setDate(start.getDate() + 1);
+    const p0 = Math.max(...s.days.map((x) => x.pair)) + 1; const b0 = Math.max(...s.days.map((x) => x.block)) + 1;
+    const more = makeSchedule({ pairs: 2, blockDays: e.blockDays, washoutDays: e.washoutDays, start })
+      .map((x) => ({ ...x, pair: x.pair + p0, block: x.block + b0 }));
+    s.days = s.days.concat(more);
+    save(e.id, s);
+    active(main, d, e);
+  });
   main.querySelector('#stop').addEventListener('click', () => {
     if (window.confirm('Delete this experiment and all its ratings? This can’t be undone.')) { localStorage.removeItem(KEY(e.id)); intro(main, d, e); }
   });

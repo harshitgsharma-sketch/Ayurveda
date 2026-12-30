@@ -105,6 +105,31 @@
    "note": ""
   },
   {
+   "id": "early_light_dinner",
+   "title": "Early, light dinner → sleep",
+   "fullTitle": "Early, light dinner (a small meal finished at least 3 hours before bed) vs your usual dinner",
+   "habit": "Finish a small, plain dinner at least 3 hours before bed (no fried food, no second helping, no dessert)",
+   "usual": "Eat dinner at your usual time and in your usual amount",
+   "measure": "sleep_quality",
+   "blockDays": 4,
+   "washoutDays": 1,
+   "pairs": 5,
+   "evidence": "Untested as a package. Timing alone: Gu et al. 2020 (J Clin Endocrinol Metab, PMID 32525525), a randomised crossover in 20 healthy adults: dinner at 22:00 rather than 18:00 raised post-dinner glucose and lowered fat burning, but did not change measured sleep. A short gap between dinner and bed is linked with reflux disease (Fujiwara et al. 2005, Am J Gastroenterol, PMID 16393212, a case-control study, so not proof of cause), and night-time reflux can disturb sleep. Grade: weak (sleep). Protocol: research/protocols/early-light-dinner.md.",
+   "expected": "sleep quality 0 to +1 point/10; more hunger before breakfast is expected. A null result is quite possible and still useful.",
+   "exclusions": [
+    "diabetes treated with insulin or sulfonylureas (hypoglycaemia risk with a long, light evening): only with your doctor",
+    "eating disorder now or in the past",
+    "pregnancy or breastfeeding",
+    "under 18",
+    "underweight (BMI below 18.5) or unintended weight loss",
+    "shift workers (define 'before bed' from your own sleep time)",
+    "waking at night with heartburn, choking or chest pain: see a doctor first, don't self-test"
+   ],
+   "carryover": "one night; the first day of each block is a wash-out and isn't analysed",
+   "source": "Ch.3 rule 12; Ch.3 'shift calories earlier'; 8.1 Phase 1 habit 5; protocol research/protocols/early-light-dinner.md",
+   "note": "Log sleep on waking before checking your phone. Keep caffeine, alcohol and bedtime as usual in both arms; only dinner changes."
+  },
+  {
    "id": "post_meal_walk",
    "title": "10-15 min walk after lunch and dinner",
    "fullTitle": "10-15 min walk after lunch and dinner vs sitting",
