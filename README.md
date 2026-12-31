@@ -1,5 +1,7 @@
 # Living Better with Ayurveda
 
+> **Part 5 of 6 · [Is it actually true?](https://github.com/harshitgsharma-sketch)**, a series that tests popular beliefs with public data. ← [Automobiles](https://github.com/harshitgsharma-sketch/Automobiles) · [Politics](https://github.com/harshitgsharma-sketch/Politics) →
+
 A practical, holistic guide to improving your life using Ayurveda, India's traditional system of health (*Āyus* = life, *Veda* = knowledge). It links classical principles to modern evidence where evidence exists, and it says plainly where it doesn't.
 
 > **Ayurveda in one sentence:** health comes from living in rhythm with nature (the day, the seasons, the stages of life) and with your own constitution, with strong digestion, clear senses, a settled mind, and a sense of purpose.
