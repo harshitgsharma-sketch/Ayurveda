@@ -1,0 +1,62 @@
+remedy,condition,claim,guide_view,evidence,risk,why
+amla,hair,Amla for hair growth or greying,goes-further,none,low,No trial of amla for hair; data/herbs.json grades bhringraj (hair) red
+aloe,hair,Aloe vera for hair growth or dandruff,goes-further,none,low,No good trials for hair
+fenugreek,diabetes,Fenugreek seeds to lower blood sugar,agrees,yellow,medium,herbs.json fenugreek: blood glucose yellow; 07 lists fenugreek with diabetes medicines as a low-sugar risk
+turmeric,respiratory,"Turmeric for cough, cold or asthma",goes-further,none,low,Not graded for respiratory use; herbs.json grades turmeric only for knee OA and dyspepsia
+ashwagandha,mental,"Ashwagandha for stress, anxiety or sleep",agrees,yellow,medium,herbs.json: stress/anxiety and sleep yellow; LiverTox and thyroid cautions in 07
+milk,acidity,Cold milk for acidity,goes-further,none,low,Milk briefly buffers acid but can cause rebound; no trial evidence of benefit
+aloe,skin,"Aloe vera gel on the skin for burns, wounds or psoriasis",agrees,yellow,low,herbs.json aloe topical: yellow
+arjuna,heart,Arjuna bark for the heart,goes-further,yellow,medium,"herbs.json: chronic stable angina yellow, but heart failure, hypertension and lipids red; must not replace cardiac medicines"
+neem,skin,Neem for skin disease or acne,goes-further,red,low,herbs.json neem: skin disease red
+triphala,eyes,Triphala for eyesight or eye disease,goes-further,red,medium,herbs.json triphala: eye disease red; home eye washes risk infection
+triphala,weight,Triphala for weight loss,goes-further,red,low,herbs.json triphala: weight loss red
+ghee,mental,Ghee for memory or the brain,new,none,low,No trial evidence; the guide treats ghee as food
+turmeric,immunity,Turmeric to boost immunity,goes-further,none,low,No clinical evidence of immune benefit
+brahmi,mental,Brahmi for memory,agrees,yellow,low,"herbs.json brahmi: memory in healthy adults yellow; dementia, ADHD and anxiety red"
+milk,eyes,Milk (often with almonds or turmeric) for eyesight,goes-further,none,low,No evidence it improves vision
+honey,diabetes,Honey as safe or helpful in diabetes,contradicts,red,medium,Honey is sugar and raises blood glucose
+milk,respiratory,Turmeric or herbal milk for cough and cold,goes-further,none,low,Comforting; no evidence it treats infection
+amla,diabetes,Amla to lower blood sugar,agrees,yellow,low,herbs.json amla: lipids and glucose yellow
+turmeric,skin,"Turmeric for skin glow, acne or pigmentation",goes-further,none,low,Topical use untested; can stain or irritate
+bitter_gourd,diabetes,Karela (bitter gourd) juice to lower blood sugar,agrees,yellow,medium,herbs.json bitter gourd: type 2 diabetes yellow; must not replace diabetes medicine (07)
+castor,hair,Castor oil for hair growth,goes-further,none,low,No trial evidence for hair growth
+almonds,skin,Almonds or almond oil for skin,new,none,low,Food-level claim; no trials
+licorice,skin,Mulethi (licorice) for skin or pigmentation,new,none,low,Topical claim; herbs.json warns against long-term internal use
+neem,hair,Neem for dandruff or lice,goes-further,none,low,No good trials
+triphala,constipation,Triphala for constipation,agrees,yellow,low,herbs.json triphala: constipation yellow
+ghee,cholesterol,Ghee lowers cholesterol or is good for the heart,contradicts,none,medium,Ghee is mostly saturated fat; no evidence it lowers cholesterol
+milk,mental,"Milk (often warm, with nutmeg) for sleep or the mind",new,none,low,Traditional; no trial evidence
+amla,acidity,Amla for acidity,goes-further,none,low,No trial evidence; amla is sour
+isabgol,constipation,Isabgol (psyllium) for constipation,agrees,green,low,Psyllium is a well-established bulk laxative (not yet in data/herbs.json)
+barley,weight,Barley water for weight loss,goes-further,none,low,No evidence for weight loss
+ghee,skin,Ghee on or in the skin for glow and dryness,new,none,low,Moisturising use is low risk; no trials
+garlic,heart,Garlic for blood pressure and the heart,agrees,yellow,medium,"herbs.json garlic: high blood pressure green, cholesterol yellow; bleeding risk with warfarin (07)"
+isabgol,cholesterol,Isabgol (psyllium) to lower cholesterol,agrees,green,low,Soluble psyllium fibre lowers LDL modestly in meta-analyses (not yet in data/herbs.json)
+ghee,constipation,Ghee (often in warm milk) for constipation,new,none,low,Traditional; no trials
+neem,diabetes,Neem leaves to lower blood sugar,goes-further,red,medium,herbs.json neem: diabetes red
+honey,weight,Honey with warm water or lemon for weight loss,goes-further,none,low,No evidence; adds sugar
+amla,skin,Amla for skin glow,goes-further,none,low,No trial evidence
+turmeric,liver,Turmeric to protect or cleanse the liver,contradicts,red,medium,Turmeric and curcumin supplements are a known cause of liver injury (LiverTox; data/herbs.json)
+hing,acidity,Hing (asafoetida) for gas and acidity,new,none,low,Traditional digestive; no trials
+amla,respiratory,"Amla for cough, cold or immunity to infections",goes-further,none,low,"Vitamin C source (green), but no evidence it prevents or treats infection"
+jaggery,diabetes,Jaggery as safe sugar for diabetics,contradicts,red,medium,Jaggery is sugar; raises blood glucose like sugar
+ghee,weight,Ghee for weight loss,goes-further,none,low,No evidence; energy-dense
+turmeric,hair,Turmeric for hair,goes-further,none,low,No evidence
+ginger,respiratory,Ginger for cough and cold,goes-further,none,low,Soothing; no good evidence it shortens colds
+ghee,hair,Ghee for hair,new,none,low,No trials
+jaggery,respiratory,Jaggery (often with ginger) for cough and cold,new,none,low,Traditional; no trials
+triphala,piles,Triphala for piles,goes-further,none,low,Constipation relief (yellow) may help symptoms; no trials for piles
+ghee,diabetes,Ghee as good for diabetes,goes-further,none,low,No evidence
+castor,constipation,Castor oil for constipation,agrees,yellow,medium,"herbs.json castor oil: short-term constipation yellow; not in pregnancy, not for routine use"
+tulsi,skin,Tulsi for skin problems,goes-further,none,low,No trials
+milk,joints,Milk for joint pain,goes-further,none,low,"Calcium is for bones, not joint pain; no evidence"
+amla,immunity,Amla to boost immunity,goes-further,none,low,"Vitamin C source, but no clinical immune benefit shown"
+ginger,hair,Ginger for hair growth,goes-further,none,low,No evidence
+shilajit,sexual,Shilajit for sexual power or testosterone,goes-further,red,high,herbs.json shilajit: testosterone and male fertility red; heavy-metal contamination risk
+tulsi,immunity,Tulsi to boost immunity,goes-further,red,low,herbs.json tulsi: infections/immunity red
+honey,skin,Honey on the skin for wounds or acne,agrees,yellow,low,Medical-grade honey dressings have moderate evidence for some wounds; acne untested
+milk,constipation,"Milk (often warm, with ghee) for constipation",new,none,low,Traditional; no trials
+sesame,hair,Sesame oil for hair,new,none,low,Low risk; no trials
+amla,heart,Amla for the heart and cholesterol,goes-further,yellow,low,herbs.json amla: lipids yellow; no evidence for heart outcomes
+sarpagandha,bp,Sarpagandha to lower blood pressure,goes-further,yellow,high,"herbs.json sarpagandha: hypertension (as reserpine) yellow, but self-dosed root risks depression, very low BP and interactions (07)"
+coconut,diabetes,Coconut (water or oil) for diabetes,goes-further,none,low,No evidence

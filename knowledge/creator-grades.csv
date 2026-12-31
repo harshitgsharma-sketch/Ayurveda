@@ -1,0 +1,121 @@
+ledger_id,channel,item,date,stance,horizon_months,due,status,excess_pct,benchmark,correct
+AY-0001,Satvic Movement (@SatvicMovement),AY_one_plant_based_living_food_diet_can_cure_every,2018-12-06,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0002,Satvic Movement (@SatvicMovement),AY_all_disease_is_waste_stuck_in_the_body_no_diseas,2019-04-23,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0003,Satvic Movement (@SatvicMovement),AY_eat_raw_before_cooked_whole_coconut_not_coconut,2019-05-23,1,,,graded,,guide evidence label none; guide view contradicts,0
+AY-0004,Satvic Movement (@SatvicMovement),AY_gaze_at_the_sun_15_20_min_daily_at_sunrise_no_uv,2019-06-24,1,,,graded,,guide evidence label red; guide view contradicts,0
+AY-0005,Satvic Movement (@SatvicMovement),AY_30_min_morning_sunbath_daily,2019-06-24,1,,,graded,,guide evidence label yellow; guide view agrees,1
+AY-0006,Satvic Movement (@SatvicMovement),AY_reverse_diabetes_in_21_days_with_5_step_plan,2020-10-22,1,,,graded,,guide evidence label yellow; guide view goes-further,0
+AY-0007,Satvic Movement (@SatvicMovement),AY_eliminate_high_blood_pressure_in_21_days,2020-12-09,1,,,graded,,guide evidence label yellow; guide view goes-further,0
+AY-0008,Satvic Movement (@SatvicMovement),AY_reverse_thyroid_issues_in_3_months,2020-12-25,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0009,Satvic Movement (@SatvicMovement),AY_eliminate_pcod_in_3_months,2021-01-15,1,,,graded,,guide evidence label yellow; guide view goes-further,0
+AY-0010,Satvic Movement (@SatvicMovement),AY_16_hour_daily_fast_suits_everyone_digestion_uses,2021-08-13,1,,,graded,,guide evidence label yellow; guide view goes-further,0
+AY-0011,Satvic Movement (@SatvicMovement),AY_regular_home_enemas_for_healthy_and_sick_alike,2021-08-22,1,,,graded,,guide evidence label red; guide view contradicts,0
+AY-0012,Satvic Movement (@SatvicMovement),AY_tea_and_coffee_leach_calcium_and_cause_osteoporo,2021-11-05,1,,,graded,,guide evidence label red; guide view goes-further,0
+AY-0013,Satvic Movement (@SatvicMovement),AY_finish_dinner_by_7_pm_digestion_follows_the_sun,2025-06-20,1,,,graded,,guide evidence label yellow; guide view agrees,1
+AY-0014,Satvic Movement (@SatvicMovement),AY_footstool_squat_posture_eases_constipation,2025-07-04,1,,,graded,,guide evidence label yellow; guide view new,1
+AY-0015,Satvic Movement (@SatvicMovement),AY_vata_types_need_warm_oily_heavy_food_avoid_long,2025-08-01,1,,,no-evidence,,guide evidence label none; guide view agrees,
+AY-0016,Satvic Movement (@SatvicMovement),AY_dairy_is_mucus_forming_and_causes_acne_most_peop,2025-10-17,1,,,graded,,guide evidence label yellow; guide view contradicts,0
+AY-0017,Satvic Movement (@SatvicMovement),AY_plant_foods_can_meet_even_120_g_day_protein_need,2026-04-10,1,,,graded,,guide evidence label green; guide view new,1
+AY-0018,Satvic Movement (@SatvicMovement),AY_melamine_plates_leach_with_hot_food_use_steel_or,2026-11-27,1,,,graded,,guide evidence label yellow; guide view new,1
+AY-0019,Swami Ramdev (@SwamiRamdevOfficial),AY_kapalbhati_suits_everyone_including_those_with_t,2018-07-10,1,,,graded,,guide evidence label yellow; guide view goes-further,0
+AY-0020,Swami Ramdev (@SwamiRamdevOfficial),AY_thyroid_eliminated_from_the_root_with_ayurvedic,2020-02-25,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0021,Sanyasi Ayurveda (@Sanyasi_Ayurveda),AY_diabetes_starts_getting_cured_from_the_root_in_t,2021-07-06,1,,,graded,,guide evidence label none; guide view contradicts,0
+AY-0022,Sanyasi Ayurveda (@Sanyasi_Ayurveda),AY_a_juice_normalises_liver_tests_in_months_medicin,2021-03-22,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0023,Sanyasi Ayurveda (@Sanyasi_Ayurveda),AY_soaked_raisins_cure_low_bp_for_life_and_keep_dia,2023-04-07,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0024,Rajiv Dixit Ji Official (@RajivdixitjiOfficial),AY_water_right_after_a_meal_is_like_poison_all_dise,2022-12-25,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0025,Rajiv Dixit Ji Official (@RajivdixitjiOfficial),AY_heart_attacks_come_from_acidity_in_the_blood_arj,2018-01-05,1,,,graded,,guide evidence label red; guide view contradicts,0
+AY-0026,Rajiv Dixit Ji Official (@RajivdixitjiOfficial),AY_one_spoon_of_coriander_paste_in_warm_water_cover,2017-08-23,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0027,Rajiv Dixit Ji Official (@RajivdixitjiOfficial),AY_never_take_a_morning_walk_walk_2_h_after_dinner,2023-01-03,1,,,graded,,guide evidence label none; guide view contradicts,0
+AY-0028,Dr. Robin Sharma (@DrRobinSharma),AY_krishna_diabic_care_juice_resets_the_body_s_suga,2025-06-10,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0029,Dr. Robin Sharma (@DrRobinSharma),AY_vitamin_e_capsules_solve_skin_hair_immunity_horm,2025-04-03,1,,,graded,,guide evidence label yellow; guide view goes-further,0
+AY-0030,Ayurveda for Everyone (@AyurvedaforEveryoneOfficial),AY_diabetics_can_eat_aged_washed_rice_cooked_as_man,2020-10-31,1,,,no-evidence,,guide evidence label none; guide view agrees,
+AY-0031,Ayurveda for Everyone (@AyurvedaforEveryoneOfficial),AY_long_term_calcium_tablets_risk_kidney_stones_tak,2023-02-15,1,,,graded,,guide evidence label yellow; guide view goes-further,0
+AY-0032,Ayurveda for Everyone (@AyurvedaforEveryoneOfficial),AY_ashwagandha_suits_women_with_uterine_weakness_or,2020-11-17,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0033,MishraVeda / OJ Ayurveda (@Mishraveda),AY_ghee_is_the_world_s_number_1_medicine,2018-05-15,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0034,MishraVeda / OJ Ayurveda (@Mishraveda),AY_diabetics_must_eat_sweet_title,2018-06-16,1,,,graded,,guide evidence label none; guide view contradicts,0
+AY-0035,MishraVeda / OJ Ayurveda (@Mishraveda),AY_the_cheapest_and_most_effective_cancer_medicine,2017-12-23,1,,,graded,,guide evidence label none; guide view contradicts,0
+AY-0036,"Dr. Murali Manohar Chirumamilla, MD (Ayu) (@DrMuraliManoharChirumamilla)",AY_diabetes_test_fasting_sugar_and_hba1c_half_capac,2026-10-01,1,,,graded,,guide evidence label green; guide view agrees,1
+AY-0037,"Dr. Murali Manohar Chirumamilla, MD (Ayu) (@DrMuraliManoharChirumamilla)",AY_prameha_is_a_lifestyle_disease_to_manage_yapya_t,2025-05-15,1,,,graded,,guide evidence label green; guide view agrees,1
+AY-0038,Vidya Sagar Ayurveda (@VidyaSagarAyurveda),AY_simplest_treatment_for_cyst_lump_fibroid_cancer,2019-03-27,1,,,graded,,guide evidence label none; guide view contradicts,0
+AY-0039,Vidya Sagar Ayurveda (@VidyaSagarAyurveda),AY_cure_the_oldest_arthritis_from_the_root_title,2019-04-11,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0040,Vidya Sagar Ayurveda (@VidyaSagarAyurveda),AY_improve_eyesight_and_remove_glasses_title,2019-05-20,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0041,Nityanandam Ayurveda (@NityanandamAyurveda),AY_eat_home_purified_edible_lime_chuna_as_natural_c,2017-09-23,1,,,graded,,guide evidence label red; guide view contradicts,0
+AY-0042,Nityanandam Ayurveda (@NityanandamAyurveda),AY_discard_aloe_base_and_latex_before_eating_dilute,2017-09-25,1,,,graded,,guide evidence label yellow; guide view agrees,1
+AY-0043,Nityanandam Ayurveda (@NityanandamAyurveda),AY_bryophyllum_leaf_twice_daily_dissolves_kidney_an,2017-08-20,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0044,Goyal Sahab ke Nuskhe (@goyalsahabkenuskhe),AY_sarpagandha_arjuna_powder_lowers_bp_in_10_15_day,2026-01-06,1,,,graded,,guide evidence label yellow; guide view contradicts,0
+AY-0045,Goyal Sahab ke Nuskhe (@goyalsahabkenuskhe),AY_nothing_in_ayurveda_harms_the_body,2026-01-06,1,,,graded,,guide evidence label red; guide view contradicts,0
+AY-0046,Goyal Sahab ke Nuskhe (@goyalsahabkenuskhe),AY_diabetics_salad_then_fruit_then_meal_methi_and_k,2026-09-18,1,,,graded,,guide evidence label yellow; guide view agrees,1
+AY-0047,Goyal Sahab ke Nuskhe (@goyalsahabkenuskhe),AY_haritaki_triphala_and_eating_before_sunset_end_c,2025-05-27,1,,,graded,,guide evidence label yellow; guide view agrees,1
+AY-0048,Ayurveda for Everyone (@AyurvedaforEveryoneOfficial),AY_amla_for_hair,2024-01-01,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0049,Rajiv Dixit Ji Official (@RajivdixitjiOfficial),AY_aloe_for_hair,2023-01-01,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0050,Dr Aloke Debnath (@dr.alokedebnath7938),AY_fenugreek_for_diabetes,2023-01-01,1,,,graded,,guide evidence label yellow; guide view agrees,1
+AY-0051,Ayurveda for Everyone (@AyurvedaforEveryoneOfficial),AY_turmeric_for_respiratory,2025-01-01,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0052,Dr. Robin Sharma (@DrRobinSharma),AY_ashwagandha_for_mental,2022-01-01,1,,,graded,,guide evidence label yellow; guide view agrees,1
+AY-0053,MishraVeda / OJ Ayurveda (@Mishraveda),AY_milk_for_acidity,2021-01-01,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0054,Satvic Movement (@SatvicMovement),AY_aloe_for_skin,2022-01-01,1,,,graded,,guide evidence label yellow; guide view agrees,1
+AY-0055,Rajiv Dixit Ji Official (@RajivdixitjiOfficial),AY_arjuna_for_heart,2018-01-01,1,,,graded,,guide evidence label yellow; guide view goes-further,0
+AY-0056,MishraVeda / OJ Ayurveda (@Mishraveda),AY_neem_for_skin,2020-01-01,1,,,graded,,guide evidence label red; guide view goes-further,0
+AY-0057,Ayurveda for Everyone (@AyurvedaforEveryoneOfficial),AY_triphala_for_eyes,2023-01-01,1,,,graded,,guide evidence label red; guide view goes-further,0
+AY-0058,"Dr. Murali Manohar Chirumamilla, MD (Ayu) (@DrMuraliManoharChirumamilla)",AY_triphala_for_weight,2026-01-01,1,,,graded,,guide evidence label red; guide view goes-further,0
+AY-0059,Rajiv Dixit Ji Official (@RajivdixitjiOfficial),AY_ghee_for_mental,2017-01-01,1,,,no-evidence,,guide evidence label none; guide view new,
+AY-0060,Dr T L Xavier (@DrXavier),AY_turmeric_for_immunity,2022-01-01,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0061,Dr Vinayak Hebbar's Authentic Ayurveda (@drvinayakhebbar),AY_brahmi_for_mental,2022-01-01,1,,,graded,,guide evidence label yellow; guide view agrees,1
+AY-0062,Health Tips Gujarati (@healthtipsgujarati88),AY_milk_for_eyes,2021-01-01,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0063,Dr Vinayak Hebbar's Authentic Ayurveda (@drvinayakhebbar),AY_honey_for_diabetes,2024-01-01,1,,,graded,,guide evidence label red; guide view contradicts,0
+AY-0064,Rajiv Dixit Ji Official (@RajivdixitjiOfficial),AY_milk_for_respiratory,2023-01-01,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0065,Dr Aloke Debnath (@dr.alokedebnath7938),AY_amla_for_diabetes,2025-01-01,1,,,graded,,guide evidence label yellow; guide view agrees,1
+AY-0066,Rajiv Dixit Ji Official (@RajivdixitjiOfficial),AY_turmeric_for_skin,2026-01-01,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0067,Rajiv Dixit Ji Official (@RajivdixitjiOfficial),AY_bitter_gourd_for_diabetes,2023-01-01,1,,,graded,,guide evidence label yellow; guide view agrees,1
+AY-0068,Ayurveda for Everyone (@AyurvedaforEveryoneOfficial),AY_castor_for_hair,2024-01-01,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0069,Sanyasi Ayurveda (@Sanyasi_Ayurveda),AY_almonds_for_skin,2023-01-01,1,,,no-evidence,,guide evidence label none; guide view new,
+AY-0070,Dr T L Xavier (@DrXavier),AY_licorice_for_skin,2022-01-01,1,,,no-evidence,,guide evidence label none; guide view new,
+AY-0071,"Dr. Murali Manohar Chirumamilla, MD (Ayu) (@DrMuraliManoharChirumamilla)",AY_neem_for_hair,2024-01-01,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0072,Ayurveda for Everyone (@AyurvedaforEveryoneOfficial),AY_triphala_for_constipation,2024-01-01,1,,,graded,,guide evidence label yellow; guide view agrees,1
+AY-0073,Dr. Robin Sharma (@DrRobinSharma),AY_ghee_for_cholesterol,2026-01-01,1,,,graded,,guide evidence label none; guide view contradicts,0
+AY-0074,Ayurveda for Everyone (@AyurvedaforEveryoneOfficial),AY_milk_for_mental,2023-01-01,1,,,no-evidence,,guide evidence label none; guide view new,
+AY-0075,Ayurveda for Everyone (@AyurvedaforEveryoneOfficial),AY_amla_for_acidity,2020-01-01,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0076,Ayurveda for Everyone (@AyurvedaforEveryoneOfficial),AY_isabgol_for_constipation,2025-01-01,1,,,graded,,guide evidence label green; guide view agrees,1
+AY-0077,Dr Vinayak Hebbar's Authentic Ayurveda (@drvinayakhebbar),AY_barley_for_weight,2023-01-01,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0078,Jivan Sanjivani Health (@jivansanjivanihealth),AY_ghee_for_skin,2019-01-01,1,,,no-evidence,,guide evidence label none; guide view new,
+AY-0079,Ayurveda for Everyone (@AyurvedaforEveryoneOfficial),AY_garlic_for_heart,2025-01-01,1,,,graded,,guide evidence label yellow; guide view agrees,1
+AY-0080,Dr Aloke Debnath (@dr.alokedebnath7938),AY_isabgol_for_cholesterol,2024-01-01,1,,,graded,,guide evidence label green; guide view agrees,1
+AY-0081,Jivan Sanjivani Health (@jivansanjivanihealth),AY_ghee_for_constipation,2019-01-01,1,,,no-evidence,,guide evidence label none; guide view new,
+AY-0082,MishraVeda / OJ Ayurveda (@Mishraveda),AY_neem_for_diabetes,2020-01-01,1,,,graded,,guide evidence label red; guide view goes-further,0
+AY-0083,Ayurveda for Everyone (@AyurvedaforEveryoneOfficial),AY_honey_for_weight,2024-01-01,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0084,Ayurveda for Everyone (@AyurvedaforEveryoneOfficial),AY_amla_for_skin,2026-01-01,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0085,Ethnic Health Care (Dr B Yoga Vidhya) (@ethnichealthcaredr.b.yogav9240),AY_turmeric_for_liver,2020-01-01,1,,,graded,,guide evidence label red; guide view contradicts,0
+AY-0086,MishraVeda / OJ Ayurveda (@Mishraveda),AY_hing_for_acidity,2020-01-01,1,,,no-evidence,,guide evidence label none; guide view new,
+AY-0087,Dr. Robin Sharma (@DrRobinSharma),AY_amla_for_respiratory,2025-01-01,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0088,"Dr. Murali Manohar Chirumamilla, MD (Ayu) (@DrMuraliManoharChirumamilla)",AY_jaggery_for_diabetes,2020-01-01,1,,,graded,,guide evidence label red; guide view contradicts,0
+AY-0089,Sanyasi Ayurveda (@Sanyasi_Ayurveda),AY_ghee_for_weight,2025-01-01,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0090,Dr. Robin Sharma (@DrRobinSharma),AY_turmeric_for_hair,2023-01-01,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0091,Goyal Sahab ke Nuskhe (@goyalsahabkenuskhe),AY_ginger_for_respiratory,2026-01-01,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0092,Sanyasi Ayurveda (@Sanyasi_Ayurveda),AY_ghee_for_hair,2024-01-01,1,,,no-evidence,,guide evidence label none; guide view new,
+AY-0093,Rajiv Dixit Ji Official (@RajivdixitjiOfficial),AY_jaggery_for_respiratory,2023-01-01,1,,,no-evidence,,guide evidence label none; guide view new,
+AY-0094,Dr. Robin Sharma (@DrRobinSharma),AY_triphala_for_piles,2023-01-01,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0095,Dr Aloke Debnath (@dr.alokedebnath7938),AY_ghee_for_diabetes,2025-01-01,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0096,Arham Ayurved (Dr Smita Bora) (@arhamayurvedmarathi),AY_castor_for_constipation,2026-01-01,1,,,graded,,guide evidence label yellow; guide view agrees,1
+AY-0097,Swami Ramdev (@SwamiRamdevOfficial),AY_tulsi_for_skin,2023-01-01,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0098,"Dr. Murali Manohar Chirumamilla, MD (Ayu) (@DrMuraliManoharChirumamilla)",AY_milk_for_joints,2023-01-01,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0099,Swami Ramdev (@SwamiRamdevOfficial),AY_amla_for_immunity,2025-01-01,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0100,Dr. Robin Sharma (@DrRobinSharma),AY_ginger_for_hair,2023-01-01,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0101,Ethnic Health Care (Dr B Yoga Vidhya) (@ethnichealthcaredr.b.yogav9240),AY_shilajit_for_sexual,2022-01-01,1,,,graded,,guide evidence label red; guide view goes-further,0
+AY-0102,Dr. Robin Sharma (@DrRobinSharma),AY_tulsi_for_immunity,2026-01-01,1,,,graded,,guide evidence label red; guide view goes-further,0
+AY-0103,"Dr. Murali Manohar Chirumamilla, MD (Ayu) (@DrMuraliManoharChirumamilla)",AY_honey_for_skin,2021-01-01,1,,,graded,,guide evidence label yellow; guide view agrees,1
+AY-0104,Health Tips Gujarati (@healthtipsgujarati88),AY_milk_for_constipation,2022-01-01,1,,,no-evidence,,guide evidence label none; guide view new,
+AY-0105,Jivan Sanjivani Health (@jivansanjivanihealth),AY_sesame_for_hair,2023-01-01,1,,,no-evidence,,guide evidence label none; guide view new,
+AY-0106,Dr. Robin Sharma (@DrRobinSharma),AY_amla_for_heart,2023-01-01,1,,,graded,,guide evidence label yellow; guide view goes-further,0
+AY-0107,Easy Ayurveda (Dr J V Hebbar) (@EasyAyurvedaEnglish),AY_sarpagandha_for_bp,2021-01-01,1,,,graded,,guide evidence label yellow; guide view goes-further,0
+AY-0108,Dr Aloke Debnath (@dr.alokedebnath7938),AY_coconut_for_diabetes,2025-01-01,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0109,Easy Ayurveda (Dr J V Hebbar) (@EasyAyurvedaEnglish),AY_after_a_diabetes_reversal_course_an_ayurveda_doc,2022-12-20,1,,,graded,,guide evidence label none; guide view contradicts,0
+AY-0110,Arham Ayurved (Dr Smita Bora) (@arhamayurvedmarathi),AY_castor_oil_every_8_15_days_for_the_whole_family,2024-06-28,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0111,Village Tips (@villagetipsofficial),AY_vijaysar_venga_water_will_eradicate_diabetes_and,2026-02-03,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0112,Health Tips Gujarati (@healthtipsgujarati88),AY_two_foods_will_cure_all_urinary_diseases_includi,2024-01-09,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0113,Manhar D Patel (@Manhar.D.PatelOfficial),AY_a_4_step_eye_procedure_says_goodbye_forever_to_g,2019-09-27,1,,,graded,,guide evidence label none; guide view contradicts,0
+AY-0114,Jivan Sanjivani Health (@jivansanjivanihealth),AY_a_herb_throws_out_tooth_worms_in_seconds_and_end,2021-06-29,1,,,graded,,guide evidence label none; guide view contradicts,0
+AY-0115,Knowledge for Good Health (Amit Chowdhury) (@KnowledgeforGoodHealth),AY_antacids_only_release_gas_and_are_a_business_jee,2025-09-11,1,,,graded,,guide evidence label none; guide view contradicts,0
+AY-0116,Dr Aloke Debnath (@dr.alokedebnath7938),AY_gas_and_acidity_can_be_eliminated_forever_withou,2026-01-04,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0117,The Chopra Well (Deepak Chopra) (@TheChopraWell),AY_reframing_the_experience_of_time_can_reverse_bio,2020-01-12,1,,,graded,,guide evidence label none; guide view goes-further,0
+AY-0118,Dr Vinayak Hebbar's Authentic Ayurveda (@drvinayakhebbar),AY_tongue_scraping_oil_pulling_regular_sleep_and_no,2023-07-09,1,,,no-evidence,,guide evidence label none; guide view agrees,
+AY-0119,John Douillard's LifeSpa (@JohnDouillardsLifeSpa),AY_lying_on_the_left_side_after_meals_reduces_heart,2013-06-27,1,,,graded,,guide evidence label yellow; guide view new,1
+AY-0120,Banyan Botanicals (@banyanbotanicals),AY_daily_warm_oil_self_massage_abhyanga_is_groundin,2013-03-27,1,,,no-evidence,,guide evidence label none; guide view agrees,

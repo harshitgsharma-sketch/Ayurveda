@@ -236,8 +236,18 @@ def check_links(files):
                 err('links', f'{f}: broken link {t}')
 
 
+def check_ledger(files):
+    """knowledge/claims.csv is append-only: locked rows unchanged, ids in order (analysis/claims/ledger.py)."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('ledger', os.path.join(ROOT, 'analysis', 'claims', 'ledger.py'))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    for e in mod.verify():
+        err('ledger', e)
+
+
 CHECKS = {'well-formed': check_well_formed, 'provenance': check_provenance, 'sourced': check_sourced,
-          'links': check_links, 'checked': lambda files: check_checked()}
+          'links': check_links, 'checked': lambda files: check_checked(), 'ledger': check_ledger}
 
 
 def main(argv):

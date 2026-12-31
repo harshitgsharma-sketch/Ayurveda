@@ -1,0 +1,1 @@
+{"version": "6.9", "hitCount": 0, "request": {"queryString": "(\"amajirna\" AND \"kshara\" AND \"vajra\") AND PUB_YEAR:[2021 TO 2026] AND (ayurved* OR herbal OR polyherbal)", "resultType": "lite", "cursorMark": "*", "pageSize": 3, "sort": "", "synonym": false}, "resultList": {"result": []}}

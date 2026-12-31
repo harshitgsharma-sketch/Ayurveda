@@ -1,0 +1,1 @@
+{"version": "6.9", "hitCount": 0, "request": {"queryString": "\"CTRI/2018/01/011499\" OR \"CTRI/2018/01/11499\" OR \"CTRI/2018/1/011499\" OR \"CTRI/2018/1/11499\"", "resultType": "lite", "cursorMark": "*", "pageSize": 25, "sort": "", "synonym": false}, "resultList": {"result": []}}
