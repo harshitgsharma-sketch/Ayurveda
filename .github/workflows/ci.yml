@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Data well formed, provenance, sources, links, last-checked dates
+        run: python3 -I analysis/checks/check_repo.py
+      - name: Tests (site/data matches export_site.py, checks catch problems)
+        run: python3 -m unittest discover -s tests -v
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Site scripts parse
+        run: |
+          mkdir -p "$RUNNER_TEMP/js"
+          for f in site/js/*.js; do cp "$f" "$RUNNER_TEMP/js/$(basename "$f" .js).mjs"; done
+          for f in "$RUNNER_TEMP"/js/*.mjs; do node --check "$f" || exit 1; done

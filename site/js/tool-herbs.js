@@ -32,6 +32,20 @@ function chips(list, selected, name) {
   return list.map((c) => `<label class="chip"><input type="checkbox" name="${name}" value="${esc(c.id)}" ${selected.includes(c.id) ? 'checked' : ''}><span>${esc(c.label)}</span></label>`).join('');
 }
 
+// Metal-based (rasa shastra) products: published lab studies and India's pharmacovigilance totals.
+function metalsCard(d) {
+  const st = d.heavy_metal_studies || [];
+  if (!st.length) return '';
+  return `<section class="card callout-card"><h2>Metal-based medicines (rasa śāstra, bhasmas)</h2>
+    <p class="small">Some Ayurvedic medicines contain mercury, lead or arsenic on purpose. Lab studies keep finding toxic levels, and poisonings keep being reported. Don’t take a bhasma or “ras” product without a blood test plan and a doctor who knows you take it, and never in pregnancy or for children.</p>
+    <details><summary class="small"><strong>${st.length} published studies</strong></summary>
+      <ul class="plain">${st.map((x) => `<li class="small"><strong>${esc(x.setting)}.</strong> ${esc(x.finding)} <span class="muted">${esc(x.citation)} · ${links(x.source)}</span></li>`).join('')}</ul></details>
+    ${(d.pharmacovigilance || []).length ? `<details><summary class="small"><strong>India’s Ayush pharmacovigilance reports</strong></summary>
+      <ul class="plain">${d.pharmacovigilance.map((x) => `<li class="small">${esc(x.date)}: ${esc(x.finding)} <span class="muted">${links(x.source)}</span></li>`).join('')}</ul>
+      <p class="muted small">${esc(d.pharmacovigilance_note || '')}</p></details>` : ''}
+  </section>`;
+}
+
 function checker(main, d) {
   const prof = loadProfile();
   const results = d.herbs.map((h) => check(h, prof, d));
@@ -61,7 +75,8 @@ function checker(main, d) {
       <p class="muted small">No interaction is recorded for what you ticked. That isn’t proof of safety: most herbs have never been tested with most medicines.</p>
       <p class="small">${clear.map((r) => `<a href="#/tools/herbs/${r.herb.id}">${esc(r.herb.short)}</a>`).join(' · ')}</p></section>`}
     ${none ? `<section class="card"><h2>All herbs</h2><p class="small">${d.herbs.map((h) => `<a href="#/tools/herbs/${h.id}">${esc(h.short)}</a>`).join(' · ')}</p></section>` : ''}
-    <p class="muted small">Built from LiverTox, NIH ODS, MSKCC About Herbs and PubMed (December 2026). It covers interactions that have been reported, not every one that could happen. Never stop or change a prescribed medicine because of this page; show it to your doctor or pharmacist instead.</p>`;
+    ${metalsCard(d)}
+    <p class="muted small">Built from LiverTox, NIH ODS, MSKCC About Herbs and PubMed (December 2026). Liver ratings last checked against LiverTox itself on ${esc(d.meta.livertox_checked || 'an earlier date')}. It covers interactions that have been reported, not every one that could happen. Never stop or change a prescribed medicine because of this page; show it to your doctor or pharmacist instead.</p>`;
   main.querySelectorAll('input[type=checkbox]').forEach((cb) => cb.addEventListener('change', () => {
     const p = { drugs: [...main.querySelectorAll('input[name=drug]:checked')].map((x) => x.value), conds: [...main.querySelectorAll('input[name=cond]:checked')].map((x) => x.value) };
     saveProfile(p);
@@ -91,6 +106,8 @@ function monograph(main, d, h) {
         ${h.avoid.length ? `<p class="small"><strong>Avoid if:</strong> ${h.avoid.map((a) => esc(d.conditions.find((c) => c.id === a)?.label || a)).join('; ')}</p>` : ''}
         <p class="small">${esc(h.cautions)}</p>
         ${lt.category ? `<p class="small"><strong>Liver-injury rating (LiverTox): ${esc(lt.category)}</strong>. ${esc(lt.notes || '')}</p>` : ''}
+        ${lt.checked ? `<p class="muted small">Checked against LiverTox on ${esc(lt.checked.date)}${lt.checked.monographs?.length ? ` (${esc(lt.checked.monographs.join('; '))})` : ' (no monograph)'}. ${links(lt.source)}</p>` : ''}
+        ${h.heavy_metals ? `<p class="small"><strong>Heavy metals (${esc(h.heavy_metals.risk)} risk):</strong> ${esc(h.heavy_metals.summary)} ${h.heavy_metals.studies.map((x) => links(x.source)).join(' · ')}</p>` : ''}
         ${h.quality_note ? `<p class="small"><strong>Buying:</strong> ${esc(h.quality_note)}</p>` : ''}
         ${h.dose_note ? `<p class="small muted"><strong>Amounts used in studies:</strong> ${esc(h.dose_note)}</p>` : ''}
       </section>
@@ -110,5 +127,7 @@ function monograph(main, d, h) {
 export default async function view(main, id) {
   const d = await data();
   const h = d.herbs.find((x) => x.id === id);
-  return h ? monograph(main, d, h) : checker(main, d);
+  if (h) monograph(main, d, h); else checker(main, d);
+  const { mark } = await import('./review.js');
+  mark(main, h ? [`herb:${h.id}`, 'section:herbs'] : ['section:herbs'], h ? 'This monograph.' : 'The herb monographs.');
 }

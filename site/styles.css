@@ -474,3 +474,7 @@ table.data td.num, table.data th.num { text-align: right; font-variant-numeric: 
 .sources-panel summary { cursor: pointer; }
 .sources-panel ul { margin: 10px 0; display: grid; gap: 10px; }
 @media (prefers-reduced-motion: reduce) { .explore-tile { transition: none; } .explore-tile:hover { transform: none; } }
+
+/* review badges and last-checked line */
+.review-line { margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.footer .checked { margin-bottom: 6px; }

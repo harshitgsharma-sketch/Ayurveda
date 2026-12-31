@@ -6,14 +6,52 @@ Grading: green means meta-analysis support or NCCIH/ODS endorsement. Yellow mean
 
 ## How these were checked
 
-- **LiverTox scores.**
-  - NCBI Bookshelf blocked automated fetches.
-  - I confirmed ashwagandha (B, Dec 2024) and Tinospora (A, Sep 2024) from a mirror of the NCBI pages.
-  - Turmeric (A, upgraded from B around 2025), cinnamon (D), aloe (B), senna (D), fenugreek (E), bitter melon (E) and gymnema (D) come from search snippets or secondary tables. They are marked "verify" where relevant.
+- **LiverTox scores (re-checked 2026-12-30 against LiverTox itself).**
+  - The NCBI web pages sit behind a browser check, so the first pass (December 2026) used a mirror for ashwagandha and Tinospora and search snippets or secondary tables for the rest, marked "verify".
+  - On 2026-12-30 every herb was checked against the LiverTox book in NCBI's open-access Literature Archive (`livertox_NBK547852.tar.gz`, 1,394 monographs, last modified 2026-12-01), which NCBI offers for download. `analysis/herbs/livertox_check.py` reads each monograph's title, its "updated" date and the likelihood score verbatim, and searches every monograph for each herb's Latin and common names, so "not listed" now means checked. Results: `analysis/herbs/livertox_check.json`.
+  - No "verify" marks remain. Changes are in the table below.
 - **PubMed IDs.** All were checked against NCBI E-utilities.
 - **MSKCC links.** Confirmed live for ashwagandha, turmeric, triphala, ginger, licorice, guggul, neem, fenugreek, nigella-sativa, bitter-melon, cinnamon and garlic. Other MSKCC slugs could not be checked because the site rate-limited me, so I did not cite them.
 - **Drugs.com links.** Not verified, because the site returns 403 to bots.
 - **Rasa/guna/virya/vipaka.** Written from the API and Bhavaprakasha Nighantu (BPN) as commonly cited, not checked page by page. Shilajit, senna, bryophyllum, safed musli, punarnava and kalonji are marked uncertain. Check every entry against the API volume before publishing.
+
+### LiverTox ratings: before and after the 2026-12-30 check
+
+| Herb | Before | After (LiverTox, monograph date) | What changed |
+|---|---|---|---|
+| Turmeric | A (verify) | A (Turmeric, 16 Jun 2025) | Confirmed; "verify" cleared |
+| Brahmi | not listed (Bacopa) | Bacopa E; gotu kola (Centella) C (both 24 Apr 2024) | Both plants called "brahmi" have monographs; gotu kola is a probable rare cause |
+| Ginger | not listed (verify) | E (10 Feb 2024) | Monograph exists: unlikely cause |
+| Licorice | not listed | E (20 Mar 2023) | Monograph exists: unlikely cause (its blood-pressure and potassium warnings stay) |
+| Guggulu | not listed (verify) | not listed (confirmed) | Only mention is "salai guggul" as another name for Boswellia (E), a different plant |
+| Neem | not listed (verify) | C, neem oil (Margosa Oil, 5 Feb 2020) | **Stronger**: probable rare cause; deaths in young children who swallowed the oil |
+| Kalonji | not established (verify) | E (Black Cumin Seed, 27 Apr 2023) | Unlikely cause |
+| Gymnema | D (verify) | D (28 Oct 2024) | Confirmed |
+| Gokshura | not established (verify) | E* (Tribulus, 8 Aug 2022) | Unproven but possible at high doses or with liver disease |
+| Moringa | not listed | D (15 Jul 2024) | **Stronger**: possible rare cause (one published case) |
+| Kaunch (mucuna) | not listed | not listed (levodopa: E, 25 Oct 2021) | No Mucuna monograph; its active drug is rated E |
+| Bhasmas | n/a | n/a (arsenic: A at high doses, 25 Jul 2017) | No Ayurveda monograph; arsenic monograph cites Ayurvedic medicines |
+
+Unchanged and confirmed with dates: ashwagandha B (3 Dec 2024), guduchi A (27 Jun 2025), fenugreek E (29 Jan 2018), bitter melon E (20 Mar 2023), cinnamon D (1 Jul 2026), aloe B (24 May 2022), senna D (1 Apr 2020), sarpagandha "not listed" (reserpine E, 21 May 2018). The other 19 herbs have no monograph and are not named in any.
+
+### Heavy metals in metal-based (rasa śāstra) products
+
+Nine published studies are now in `herbs.json` (`heavy_metal_studies`) and shown on the herb checker. The core numbers:
+
+- **Saper 2008 (JAMA), 193 products bought online:** 20.7% held lead, mercury or arsenic; rasa śāstra products 40.6% against 17.1% for herbal-only ones. Every metal-containing product exceeded a daily-intake standard.
+- **Mikulski 2017, 252 samples from a US poisoning cluster:** lead in 65%, mercury in 38%, arsenic in 32%.
+- **Mehta 2017, Ludhiana:** 73 of 75 lead-poisoned patients with unexplained abdominal pain had taken Ayurvedic medicines; five medicines held 14–34,950 ppm lead.
+- **CDC 2012:** six pregnant women in New York with blood lead 16–64 µg/dL; medicines up to 2.4% lead.
+- Also Saper 2004, Breeher 2015, Hore 2022, Duggal 2023 (ras-family medicines up to about 4–10% Hg, Pb or As) and Bolan 2016 (added mineral lead is more bioavailable).
+
+### Ayush pharmacovigilance
+
+India's pharmacovigilance programme for Ayurveda, Siddha, Unani and Homoeopathy drugs publishes only totals, through Lok Sabha replies:
+
+- 38,539 misleading advertisements reported by August 2024 (PIB 2043756).
+- The Ayush Suraksha portal logged 10,269 misleading advertisements and 216 suspected adverse drug reactions from 30 May 2025 to March 2026 (PIB 2243077).
+
+Report-level adverse-reaction data are not public, so they cannot be analysed here. A 2015 hospital study (52 confirmed reactions, 1.14% of patients, 44% after Panchakarma) and a 2026 study of 2,005 misleading diabetes adverts are included as published sources.
 
 ## Hypothesis verdicts
 
