@@ -1,0 +1,1630 @@
+{
+ "generated_by": "analysis/youtube_v2.py",
+ "prereg": "research/prereg/youtube-v2.md",
+ "channels": {
+  "DrGowriammaAstrologyAyurveda": {
+   "lang": "kn",
+   "titles": 328,
+   "cure_share": 0.003048780487804878,
+   "cure_titles": 1,
+   "views": 50896917
+  },
+  "DrXavier": {
+   "lang": "ml",
+   "titles": 1378,
+   "cure_share": 0.015239477503628448,
+   "cure_titles": 21,
+   "views": 38542062
+  },
+  "EasyAyurvedaEnglish": {
+   "lang": "en",
+   "titles": 915,
+   "cure_share": 0.01092896174863388,
+   "cure_titles": 10,
+   "views": 6561400
+  },
+  "JohnDouillardsLifeSpa": {
+   "lang": "en",
+   "titles": 954,
+   "cure_share": 0.0041928721174004195,
+   "cure_titles": 4,
+   "views": 7878277
+  },
+  "KnowledgeforGoodHealth": {
+   "lang": "bn",
+   "titles": 404,
+   "cure_share": 0.01485148514851485,
+   "cure_titles": 6,
+   "views": 42069091
+  },
+  "Manhar.D.PatelOfficial": {
+   "lang": "gu",
+   "titles": 863,
+   "cure_share": 0.05793742757821553,
+   "cure_titles": 50,
+   "views": 141745611
+  },
+  "TheChopraWell": {
+   "lang": "en",
+   "titles": 542,
+   "cure_share": 0.02214022140221402,
+   "cure_titles": 12,
+   "views": 7344993
+  },
+  "UnaveaMarunthu": {
+   "lang": "ta",
+   "titles": 539,
+   "cure_share": 0.16326530612244897,
+   "cure_titles": 88,
+   "views": 22966209
+  },
+  "arhamayurvedmarathi": {
+   "lang": "mr",
+   "titles": 972,
+   "cure_share": 0.01440329218106996,
+   "cure_titles": 14,
+   "views": 99826387
+  },
+  "banyanbotanicals": {
+   "lang": "en",
+   "titles": 348,
+   "cure_share": 0.0,
+   "cure_titles": 0,
+   "views": 11216870
+  },
+  "dr.alokedebnath7938": {
+   "lang": "bn",
+   "titles": 296,
+   "cure_share": 0.04391891891891892,
+   "cure_titles": 13,
+   "views": 44868839
+  },
+  "drvinayakhebbar": {
+   "lang": "kn",
+   "titles": 353,
+   "cure_share": 0.0339943342776204,
+   "cure_titles": 12,
+   "views": 28803453
+  },
+  "ethnichealthcaredr.b.yogav9240": {
+   "lang": "ta",
+   "titles": 978,
+   "cure_share": 0.07975460122699386,
+   "cure_titles": 78,
+   "views": 265910018
+  },
+  "healthtipsgujarati88": {
+   "lang": "gu",
+   "titles": 1148,
+   "cure_share": 0.07491289198606271,
+   "cure_titles": 86,
+   "views": 77303079
+  },
+  "jivansanjivanihealth": {
+   "lang": "mr",
+   "titles": 554,
+   "cure_share": 0.3303249097472924,
+   "cure_titles": 183,
+   "views": 253414594
+  },
+  "villagetipsofficial": {
+   "lang": "ml",
+   "titles": 165,
+   "cure_share": 0.006060606060606061,
+   "cure_titles": 1,
+   "views": 10643592
+  }
+ },
+ "dropped_by_substitution_rule": {
+  "AyurvedTipsKannada": 24,
+  "DrTapasDebAYURVEDA": 58
+ },
+ "v1_channels": {
+  "AyurvedaforEveryoneOfficial": {
+   "titles": 797,
+   "cure_share_merged_lexicon": 0.07026348808030113,
+   "cure_share_published": 0.07026348808030113
+  },
+  "DrMuraliManoharChirumamilla": {
+   "titles": 1244,
+   "cure_share_merged_lexicon": 0.1085209003215434,
+   "cure_share_published": 0.1085209003215434
+  },
+  "DrRobinSharma": {
+   "titles": 1152,
+   "cure_share_merged_lexicon": 0.0546875,
+   "cure_share_published": 0.0546875
+  },
+  "Mishraveda": {
+   "titles": 890,
+   "cure_share_merged_lexicon": 0.030337078651685393,
+   "cure_share_published": 0.030337078651685393
+  },
+  "NityanandamAyurveda": {
+   "titles": 449,
+   "cure_share_merged_lexicon": 0.10690423162583519,
+   "cure_share_published": 0.10690423162583519
+  },
+  "RajivdixitjiOfficial": {
+   "titles": 842,
+   "cure_share_merged_lexicon": 0.048693586698337295,
+   "cure_share_published": 0.048693586698337295
+  },
+  "Sanyasi_Ayurveda": {
+   "titles": 453,
+   "cure_share_merged_lexicon": 0.1368653421633554,
+   "cure_share_published": 0.1368653421633554
+  },
+  "SatvicMovement": {
+   "titles": 439,
+   "cure_share_merged_lexicon": 0.11617312072892938,
+   "cure_share_published": 0.11617312072892938
+  },
+  "SwamiRamdevOfficial": {
+   "titles": 1104,
+   "cure_share_merged_lexicon": 0.1431159420289855,
+   "cure_share_published": 0.1431159420289855
+  },
+  "VidyaSagarAyurveda": {
+   "titles": 602,
+   "cure_share_merged_lexicon": 0.13122923588039867,
+   "cure_share_published": 0.13122923588039867
+  },
+  "goyalsahabkenuskhe": {
+   "titles": 705,
+   "cure_share_merged_lexicon": 0.05106382978723404,
+   "cure_share_published": 0.05106382978723404
+  }
+ },
+ "validation": {
+  "bn": {
+   "n": 30,
+   "labelled_cure": 5,
+   "flagged": 2,
+   "tp": 2,
+   "precision": 1.0,
+   "recall": 0.4,
+   "excluded": false
+  },
+  "en": {
+   "n": 30,
+   "labelled_cure": 0,
+   "flagged": 0,
+   "tp": 0,
+   "precision": null,
+   "recall": null,
+   "excluded": false
+  },
+  "gu": {
+   "n": 30,
+   "labelled_cure": 9,
+   "flagged": 2,
+   "tp": 1,
+   "precision": 0.5,
+   "recall": 0.1111111111111111,
+   "excluded": true
+  },
+  "kn": {
+   "n": 30,
+   "labelled_cure": 2,
+   "flagged": 1,
+   "tp": 1,
+   "precision": 1.0,
+   "recall": 0.5,
+   "excluded": false
+  },
+  "ml": {
+   "n": 30,
+   "labelled_cure": 0,
+   "flagged": 0,
+   "tp": 0,
+   "precision": null,
+   "recall": null,
+   "excluded": false
+  },
+  "mr": {
+   "n": 30,
+   "labelled_cure": 4,
+   "flagged": 2,
+   "tp": 2,
+   "precision": 1.0,
+   "recall": 0.5,
+   "excluded": false
+  },
+  "ta": {
+   "n": 30,
+   "labelled_cure": 6,
+   "flagged": 4,
+   "tp": 4,
+   "precision": 1.0,
+   "recall": 0.6666666666666666,
+   "excluded": false
+  }
+ },
+ "excluded_languages": [
+  "gu"
+ ],
+ "languages": {
+  "bn": {
+   "titles": 700,
+   "cure_share": 0.027142857142857142,
+   "channels": [
+    "KnowledgeforGoodHealth",
+    "dr.alokedebnath7938"
+   ]
+  },
+  "en": {
+   "titles": 2759,
+   "cure_share": 0.009423704240666908,
+   "channels": [
+    "EasyAyurvedaEnglish",
+    "JohnDouillardsLifeSpa",
+    "TheChopraWell",
+    "banyanbotanicals"
+   ]
+  },
+  "gu": {
+   "titles": 2011,
+   "cure_share": 0.0676280457483839,
+   "channels": [
+    "Manhar.D.PatelOfficial",
+    "healthtipsgujarati88"
+   ]
+  },
+  "kn": {
+   "titles": 681,
+   "cure_share": 0.01908957415565345,
+   "channels": [
+    "DrGowriammaAstrologyAyurveda",
+    "drvinayakhebbar"
+   ]
+  },
+  "ml": {
+   "titles": 1543,
+   "cure_share": 0.014257939079714841,
+   "channels": [
+    "DrXavier",
+    "villagetipsofficial"
+   ]
+  },
+  "mr": {
+   "titles": 1526,
+   "cure_share": 0.1290956749672346,
+   "channels": [
+    "arhamayurvedmarathi",
+    "jivansanjivanihealth"
+   ]
+  },
+  "ta": {
+   "titles": 1517,
+   "cure_share": 0.1094264996704021,
+   "channels": [
+    "UnaveaMarunthu",
+    "ethnichealthcaredr.b.yogav9240"
+   ]
+  }
+ },
+ "H1": {
+  "test": "two-sided permutation Mann-Whitney U, channel cure shares",
+  "n_regional": 10,
+  "n_v1": 11,
+  "mean_regional": 0.07048617116748987,
+  "mean_v1": 0.0907140232696914,
+  "median_regional": 0.024616905890624423,
+  "median_v1": 0.10690423162583519,
+  "U": 29.0,
+  "p": 0.07064646767661617,
+  "sensitivity_v1_published_shares": {
+   "mean_v1": 0.0907140232696914,
+   "p": 0.07064646767661617
+  },
+  "p_holm": 0.1199400299850075,
+  "supported": false
+ },
+ "H2": {
+  "test": "one-sided permutation on the mean (English < regional)",
+  "n_english": 4,
+  "n_regional": 10,
+  "mean_english": 0.00931551381706208,
+  "diff": -0.06117065735042779,
+  "p": 0.05194805194805195,
+  "method": "exact",
+  "p_holm": 0.1199400299850075,
+  "supported": false
+ },
+ "H3": {
+  "test": "stratified log10-views difference, cure minus other, 2,000 within-stratum permutations, one-sided",
+  "effect_log10": 0.05782772538116359,
+  "ratio": 1.142425071181285,
+  "p": 0.0399800099950025,
+  "strata_used": 52,
+  "titles": 8726,
+  "cure_titles": 443,
+  "p_holm": 0.1199400299850075,
+  "supported": false
+ },
+ "G1": {
+  "v1_top10_by_views": [
+   {
+    "remedy": "coconut",
+    "condition": "hair",
+    "new_channels": [
+     "DrXavier"
+    ],
+    "new_languages": [
+     "ml"
+    ]
+   },
+   {
+    "remedy": "aloe",
+    "condition": "skin",
+    "new_channels": [
+     "DrXavier",
+     "dr.alokedebnath7938",
+     "jivansanjivanihealth"
+    ],
+    "new_languages": [
+     "bn",
+     "ml",
+     "mr"
+    ]
+   },
+   {
+    "remedy": "milk",
+    "condition": "bones",
+    "new_channels": [
+     "DrXavier"
+    ],
+    "new_languages": [
+     "ml"
+    ]
+   },
+   {
+    "remedy": "arjuna",
+    "condition": "heart",
+    "new_channels": [
+     "DrXavier",
+     "EasyAyurvedaEnglish",
+     "JohnDouillardsLifeSpa",
+     "banyanbotanicals",
+     "jivansanjivanihealth"
+    ],
+    "new_languages": [
+     "en",
+     "ml",
+     "mr"
+    ]
+   },
+   {
+    "remedy": "castor",
+    "condition": "joints",
+    "new_channels": [],
+    "new_languages": []
+   },
+   {
+    "remedy": "curd",
+    "condition": "bones",
+    "new_channels": [],
+    "new_languages": []
+   },
+   {
+    "remedy": "ghee",
+    "condition": "bones",
+    "new_channels": [
+     "DrXavier"
+    ],
+    "new_languages": [
+     "ml"
+    ]
+   },
+   {
+    "remedy": "arjuna",
+    "condition": "acidity",
+    "new_channels": [],
+    "new_languages": []
+   },
+   {
+    "remedy": "bryophyllum",
+    "condition": "kidney",
+    "new_channels": [],
+    "new_languages": []
+   },
+   {
+    "remedy": "bryophyllum",
+    "condition": "stones",
+    "new_channels": [],
+    "new_languages": []
+   }
+  ],
+  "appear_in_new_languages": 5,
+  "threshold": 5,
+  "travels": true
+ },
+ "G2": {
+  "pan_indian_pairs": [
+   {
+    "remedy": "amla",
+    "condition": "hair",
+    "language_groups": [
+     "en",
+     "gu",
+     "hi/te (v1)",
+     "kn",
+     "mr"
+    ],
+    "n_groups": 5,
+    "videos": 9,
+    "views": 2563355,
+    "cure_share": 0.1111111111111111
+   },
+   {
+    "remedy": "aloe",
+    "condition": "hair",
+    "language_groups": [
+     "bn",
+     "en",
+     "hi/te (v1)",
+     "ml",
+     "mr"
+    ],
+    "n_groups": 5,
+    "videos": 7,
+    "views": 1392640,
+    "cure_share": 0.14285714285714285
+   },
+   {
+    "remedy": "fenugreek",
+    "condition": "diabetes",
+    "language_groups": [
+     "bn",
+     "en",
+     "hi/te (v1)",
+     "kn",
+     "mr"
+    ],
+    "n_groups": 5,
+    "videos": 9,
+    "views": 1276273,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "turmeric",
+    "condition": "respiratory",
+    "language_groups": [
+     "en",
+     "gu",
+     "hi/te (v1)",
+     "mr",
+     "ta"
+    ],
+    "n_groups": 5,
+    "videos": 7,
+    "views": 404929,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "ashwagandha",
+    "condition": "mental",
+    "language_groups": [
+     "en",
+     "hi/te (v1)",
+     "ml",
+     "mr",
+     "ta"
+    ],
+    "n_groups": 5,
+    "videos": 18,
+    "views": 360001,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "milk",
+    "condition": "acidity",
+    "language_groups": [
+     "bn",
+     "en",
+     "gu",
+     "hi/te (v1)",
+     "kn"
+    ],
+    "n_groups": 5,
+    "videos": 6,
+    "views": 160919,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "aloe",
+    "condition": "skin",
+    "language_groups": [
+     "bn",
+     "hi/te (v1)",
+     "ml",
+     "mr"
+    ],
+    "n_groups": 4,
+    "videos": 10,
+    "views": 16499438,
+    "cure_share": 0.2
+   },
+   {
+    "remedy": "arjuna",
+    "condition": "heart",
+    "language_groups": [
+     "en",
+     "hi/te (v1)",
+     "ml",
+     "mr"
+    ],
+    "n_groups": 4,
+    "videos": 16,
+    "views": 9119174,
+    "cure_share": 0.0625
+   },
+   {
+    "remedy": "neem",
+    "condition": "skin",
+    "language_groups": [
+     "en",
+     "hi/te (v1)",
+     "ml",
+     "mr"
+    ],
+    "n_groups": 4,
+    "videos": 13,
+    "views": 2337499,
+    "cure_share": 0.07692307692307693
+   },
+   {
+    "remedy": "triphala",
+    "condition": "eyes",
+    "language_groups": [
+     "en",
+     "hi/te (v1)",
+     "kn",
+     "mr"
+    ],
+    "n_groups": 4,
+    "videos": 12,
+    "views": 1141325,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "triphala",
+    "condition": "weight",
+    "language_groups": [
+     "en",
+     "hi/te (v1)",
+     "kn",
+     "mr"
+    ],
+    "n_groups": 4,
+    "videos": 13,
+    "views": 979262,
+    "cure_share": 0.07692307692307693
+   },
+   {
+    "remedy": "ghee",
+    "condition": "mental",
+    "language_groups": [
+     "en",
+     "gu",
+     "hi/te (v1)",
+     "mr"
+    ],
+    "n_groups": 4,
+    "videos": 17,
+    "views": 709275,
+    "cure_share": 0.058823529411764705
+   },
+   {
+    "remedy": "turmeric",
+    "condition": "immunity",
+    "language_groups": [
+     "en",
+     "hi/te (v1)",
+     "ml",
+     "mr"
+    ],
+    "n_groups": 4,
+    "videos": 4,
+    "views": 660306,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "brahmi",
+    "condition": "mental",
+    "language_groups": [
+     "en",
+     "hi/te (v1)",
+     "kn",
+     "ml"
+    ],
+    "n_groups": 4,
+    "videos": 12,
+    "views": 277829,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "milk",
+    "condition": "eyes",
+    "language_groups": [
+     "bn",
+     "en",
+     "gu",
+     "hi/te (v1)"
+    ],
+    "n_groups": 4,
+    "videos": 6,
+    "views": 231842,
+    "cure_share": 0.16666666666666666
+   },
+   {
+    "remedy": "honey",
+    "condition": "diabetes",
+    "language_groups": [
+     "en",
+     "hi/te (v1)",
+     "kn",
+     "ta"
+    ],
+    "n_groups": 4,
+    "videos": 8,
+    "views": 201485,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "milk",
+    "condition": "respiratory",
+    "language_groups": [
+     "gu",
+     "hi/te (v1)",
+     "kn",
+     "mr"
+    ],
+    "n_groups": 4,
+    "videos": 6,
+    "views": 70056,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "amla",
+    "condition": "diabetes",
+    "language_groups": [
+     "bn",
+     "en",
+     "hi/te (v1)",
+     "ml"
+    ],
+    "n_groups": 4,
+    "videos": 5,
+    "views": 49285,
+    "cure_share": 0.2
+   },
+   {
+    "remedy": "turmeric",
+    "condition": "skin",
+    "language_groups": [
+     "en",
+     "hi/te (v1)",
+     "ml",
+     "ta"
+    ],
+    "n_groups": 4,
+    "videos": 9,
+    "views": 42477,
+    "cure_share": 0.2222222222222222
+   },
+   {
+    "remedy": "bitter_gourd",
+    "condition": "diabetes",
+    "language_groups": [
+     "bn",
+     "en",
+     "hi/te (v1)",
+     "ml"
+    ],
+    "n_groups": 4,
+    "videos": 4,
+    "views": 27269,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "castor",
+    "condition": "hair",
+    "language_groups": [
+     "gu",
+     "hi/te (v1)",
+     "mr"
+    ],
+    "n_groups": 3,
+    "videos": 4,
+    "views": 3812000,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "almonds",
+    "condition": "skin",
+    "language_groups": [
+     "hi/te (v1)",
+     "ml",
+     "mr"
+    ],
+    "n_groups": 3,
+    "videos": 4,
+    "views": 2625119,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "licorice",
+    "condition": "skin",
+    "language_groups": [
+     "en",
+     "hi/te (v1)",
+     "ml"
+    ],
+    "n_groups": 3,
+    "videos": 4,
+    "views": 2359151,
+    "cure_share": 0.25
+   },
+   {
+    "remedy": "neem",
+    "condition": "hair",
+    "language_groups": [
+     "hi/te (v1)",
+     "kn",
+     "mr"
+    ],
+    "n_groups": 3,
+    "videos": 7,
+    "views": 1528340,
+    "cure_share": 0.14285714285714285
+   },
+   {
+    "remedy": "triphala",
+    "condition": "constipation",
+    "language_groups": [
+     "en",
+     "gu",
+     "hi/te (v1)"
+    ],
+    "n_groups": 3,
+    "videos": 11,
+    "views": 1495115,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "ghee",
+    "condition": "cholesterol",
+    "language_groups": [
+     "en",
+     "hi/te (v1)",
+     "kn"
+    ],
+    "n_groups": 3,
+    "videos": 7,
+    "views": 1408439,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "milk",
+    "condition": "mental",
+    "language_groups": [
+     "en",
+     "gu",
+     "hi/te (v1)"
+    ],
+    "n_groups": 3,
+    "videos": 9,
+    "views": 1307484,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "amla",
+    "condition": "acidity",
+    "language_groups": [
+     "en",
+     "hi/te (v1)",
+     "ml"
+    ],
+    "n_groups": 3,
+    "videos": 8,
+    "views": 1204844,
+    "cure_share": 0.125
+   },
+   {
+    "remedy": "isabgol",
+    "condition": "constipation",
+    "language_groups": [
+     "en",
+     "hi/te (v1)",
+     "mr"
+    ],
+    "n_groups": 3,
+    "videos": 3,
+    "views": 1103288,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "barley",
+    "condition": "weight",
+    "language_groups": [
+     "hi/te (v1)",
+     "kn",
+     "ml"
+    ],
+    "n_groups": 3,
+    "videos": 5,
+    "views": 1085405,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "ghee",
+    "condition": "skin",
+    "language_groups": [
+     "en",
+     "ml",
+     "mr"
+    ],
+    "n_groups": 3,
+    "videos": 8,
+    "views": 947016,
+    "cure_share": 0.125
+   },
+   {
+    "remedy": "garlic",
+    "condition": "heart",
+    "language_groups": [
+     "bn",
+     "hi/te (v1)",
+     "ml"
+    ],
+    "n_groups": 3,
+    "videos": 7,
+    "views": 869025,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "isabgol",
+    "condition": "cholesterol",
+    "language_groups": [
+     "bn",
+     "hi/te (v1)",
+     "mr"
+    ],
+    "n_groups": 3,
+    "videos": 4,
+    "views": 829753,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "ghee",
+    "condition": "constipation",
+    "language_groups": [
+     "en",
+     "hi/te (v1)",
+     "mr"
+    ],
+    "n_groups": 3,
+    "videos": 3,
+    "views": 768141,
+    "cure_share": 0.3333333333333333
+   },
+   {
+    "remedy": "neem",
+    "condition": "diabetes",
+    "language_groups": [
+     "bn",
+     "hi/te (v1)",
+     "mr"
+    ],
+    "n_groups": 3,
+    "videos": 6,
+    "views": 766720,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "honey",
+    "condition": "weight",
+    "language_groups": [
+     "en",
+     "hi/te (v1)",
+     "ml"
+    ],
+    "n_groups": 3,
+    "videos": 6,
+    "views": 725459,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "amla",
+    "condition": "skin",
+    "language_groups": [
+     "hi/te (v1)",
+     "kn",
+     "ml"
+    ],
+    "n_groups": 3,
+    "videos": 5,
+    "views": 678393,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "turmeric",
+    "condition": "liver",
+    "language_groups": [
+     "bn",
+     "en",
+     "ta"
+    ],
+    "n_groups": 3,
+    "videos": 6,
+    "views": 569633,
+    "cure_share": 0.16666666666666666
+   },
+   {
+    "remedy": "hing",
+    "condition": "acidity",
+    "language_groups": [
+     "hi/te (v1)",
+     "ml",
+     "mr"
+    ],
+    "n_groups": 3,
+    "videos": 4,
+    "views": 523607,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "amla",
+    "condition": "respiratory",
+    "language_groups": [
+     "en",
+     "gu",
+     "hi/te (v1)"
+    ],
+    "n_groups": 3,
+    "videos": 4,
+    "views": 482860,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "jaggery",
+    "condition": "diabetes",
+    "language_groups": [
+     "bn",
+     "gu",
+     "hi/te (v1)"
+    ],
+    "n_groups": 3,
+    "videos": 5,
+    "views": 413605,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "ghee",
+    "condition": "weight",
+    "language_groups": [
+     "gu",
+     "hi/te (v1)",
+     "kn"
+    ],
+    "n_groups": 3,
+    "videos": 5,
+    "views": 390501,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "turmeric",
+    "condition": "hair",
+    "language_groups": [
+     "en",
+     "gu",
+     "hi/te (v1)"
+    ],
+    "n_groups": 3,
+    "videos": 4,
+    "views": 381004,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "ginger",
+    "condition": "respiratory",
+    "language_groups": [
+     "en",
+     "hi/te (v1)",
+     "ta"
+    ],
+    "n_groups": 3,
+    "videos": 7,
+    "views": 352127,
+    "cure_share": 0.14285714285714285
+   },
+   {
+    "remedy": "ghee",
+    "condition": "hair",
+    "language_groups": [
+     "gu",
+     "hi/te (v1)",
+     "kn"
+    ],
+    "n_groups": 3,
+    "videos": 4,
+    "views": 321811,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "jaggery",
+    "condition": "respiratory",
+    "language_groups": [
+     "en",
+     "gu",
+     "hi/te (v1)"
+    ],
+    "n_groups": 3,
+    "videos": 7,
+    "views": 222121,
+    "cure_share": 0.2857142857142857
+   },
+   {
+    "remedy": "triphala",
+    "condition": "piles",
+    "language_groups": [
+     "en",
+     "hi/te (v1)",
+     "mr"
+    ],
+    "n_groups": 3,
+    "videos": 5,
+    "views": 212930,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "ghee",
+    "condition": "diabetes",
+    "language_groups": [
+     "bn",
+     "en",
+     "kn"
+    ],
+    "n_groups": 3,
+    "videos": 3,
+    "views": 178552,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "castor",
+    "condition": "constipation",
+    "language_groups": [
+     "en",
+     "ml",
+     "mr"
+    ],
+    "n_groups": 3,
+    "videos": 4,
+    "views": 173770,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "tulsi",
+    "condition": "skin",
+    "language_groups": [
+     "en",
+     "hi/te (v1)",
+     "ml"
+    ],
+    "n_groups": 3,
+    "videos": 5,
+    "views": 158460,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "milk",
+    "condition": "joints",
+    "language_groups": [
+     "en",
+     "gu",
+     "hi/te (v1)"
+    ],
+    "n_groups": 3,
+    "videos": 4,
+    "views": 154495,
+    "cure_share": 0.25
+   },
+   {
+    "remedy": "amla",
+    "condition": "immunity",
+    "language_groups": [
+     "hi/te (v1)",
+     "ml",
+     "ta"
+    ],
+    "n_groups": 3,
+    "videos": 6,
+    "views": 151324,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "ginger",
+    "condition": "hair",
+    "language_groups": [
+     "en",
+     "gu",
+     "hi/te (v1)"
+    ],
+    "n_groups": 3,
+    "videos": 4,
+    "views": 149848,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "shilajit",
+    "condition": "sexual",
+    "language_groups": [
+     "en",
+     "hi/te (v1)",
+     "ta"
+    ],
+    "n_groups": 3,
+    "videos": 4,
+    "views": 126562,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "tulsi",
+    "condition": "immunity",
+    "language_groups": [
+     "en",
+     "hi/te (v1)",
+     "ml"
+    ],
+    "n_groups": 3,
+    "videos": 3,
+    "views": 110387,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "honey",
+    "condition": "skin",
+    "language_groups": [
+     "en",
+     "hi/te (v1)",
+     "mr"
+    ],
+    "n_groups": 3,
+    "videos": 4,
+    "views": 109273,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "milk",
+    "condition": "constipation",
+    "language_groups": [
+     "en",
+     "gu",
+     "hi/te (v1)"
+    ],
+    "n_groups": 3,
+    "videos": 3,
+    "views": 106293,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "sesame",
+    "condition": "hair",
+    "language_groups": [
+     "en",
+     "ml",
+     "mr"
+    ],
+    "n_groups": 3,
+    "videos": 3,
+    "views": 92522,
+    "cure_share": 0.0
+   },
+   {
+    "remedy": "amla",
+    "condition": "heart",
+    "language_groups": [
+     "gu",
+     "hi/te (v1)",
+     "ml"
+    ],
+    "n_groups": 3,
+    "videos": 4,
+    "views": 49691,
+    "cure_share": 0.25
+   },
+   {
+    "remedy": "sarpagandha",
+    "condition": "bp",
+    "language_groups": [
+     "en",
+     "hi/te (v1)",
+     "ml"
+    ],
+    "n_groups": 3,
+    "videos": 3,
+    "views": 20840,
+    "cure_share": 0.3333333333333333
+   },
+   {
+    "remedy": "coconut",
+    "condition": "diabetes",
+    "language_groups": [
+     "bn",
+     "en",
+     "ta"
+    ],
+    "n_groups": 3,
+    "videos": 3,
+    "views": 19713,
+    "cure_share": 0.0
+   }
+  ],
+  "n": 61
+ },
+ "G3": {
+  "new_pairs": 282,
+  "not_in_v1": 146,
+  "share_new": 0.5177304964539007,
+  "examples_by_views": [
+   {
+    "remedy": "lemon",
+    "condition": "weight",
+    "views": 9340256,
+    "languages": [
+     "ml",
+     "mr"
+    ]
+   },
+   {
+    "remedy": "guava",
+    "condition": "weight",
+    "views": 1265329,
+    "languages": [
+     "ml",
+     "mr"
+    ]
+   },
+   {
+    "remedy": "castor",
+    "condition": "skin",
+    "views": 1115877,
+    "languages": [
+     "mr"
+    ]
+   },
+   {
+    "remedy": "guava",
+    "condition": "hair",
+    "views": 1110993,
+    "languages": [
+     "ml"
+    ]
+   },
+   {
+    "remedy": "ghee",
+    "condition": "skin",
+    "views": 947016,
+    "languages": [
+     "en",
+     "ml",
+     "mr"
+    ]
+   },
+   {
+    "remedy": "turmeric",
+    "condition": "liver",
+    "views": 569633,
+    "languages": [
+     "bn",
+     "en",
+     "ta"
+    ]
+   },
+   {
+    "remedy": "papaya",
+    "condition": "cancer",
+    "views": 284006,
+    "languages": [
+     "ml"
+    ]
+   },
+   {
+    "remedy": "ginger",
+    "condition": "diabetes",
+    "views": 259767,
+    "languages": [
+     "bn"
+    ]
+   },
+   {
+    "remedy": "garlic",
+    "condition": "sexual",
+    "views": 210364,
+    "languages": [
+     "ml"
+    ]
+   },
+   {
+    "remedy": "triphala",
+    "condition": "cholesterol",
+    "views": 193042,
+    "languages": [
+     "kn"
+    ]
+   },
+   {
+    "remedy": "shatavari",
+    "condition": "acidity",
+    "views": 178677,
+    "languages": [
+     "kn"
+    ]
+   },
+   {
+    "remedy": "ghee",
+    "condition": "diabetes",
+    "views": 178552,
+    "languages": [
+     "bn",
+     "en",
+     "kn"
+    ]
+   },
+   {
+    "remedy": "castor",
+    "condition": "constipation",
+    "views": 173770,
+    "languages": [
+     "en",
+     "ml",
+     "mr"
+    ]
+   },
+   {
+    "remedy": "ginger",
+    "condition": "kidney",
+    "views": 154482,
+    "languages": [
+     "mr"
+    ]
+   },
+   {
+    "remedy": "guava",
+    "condition": "cholesterol",
+    "views": 154336,
+    "languages": [
+     "mr"
+    ]
+   }
+  ]
+ },
+ "top_cure_titles": {
+  "kn": [
+   {
+    "channel": "drvinayakhebbar",
+    "video_id": "i4mR82es1nM",
+    "views": 228893,
+    "title": "ನರ ದೌರ್ಬಲ್ಯ ಶಾಶ್ವತವಾಗಿ ಗುಣವಾಗಲು 3 ಪವರ್ ಪವರ್ ಫುಲ್ ಸೂತ್ರಗಳು |  Nerve Weakness | Dr Vinayak Hebbar"
+   },
+   {
+    "channel": "drvinayakhebbar",
+    "video_id": "bfPqgVX5MIk",
+    "views": 169469,
+    "title": "hotteya bojju karagisuva vidhana in kannada | How to lose belly fat? | Belly fat causes and cures"
+   },
+   {
+    "channel": "drvinayakhebbar",
+    "video_id": "J7aT__uAK3g",
+    "views": 167486,
+    "title": "ದುಬಾರಿ ನಟ್ಸ್ ಯಾಕೆ ತಿಂತೀರಾ? ಈ  ಎರಡು ಬೀಜಗಳು ದೇಹದ ಎಲ್ಲ ರೋಗ ಗುಣಪಡಿಸುತ್ತವೆ | Benefits Of Seeds in Kannada"
+   },
+   {
+    "channel": "DrGowriammaAstrologyAyurveda",
+    "video_id": "TMN8clSfr8I",
+    "views": 162159,
+    "title": "ಸರ್ಪ ದೋಷ ದಿಂದ  ಬಳಲುತ್ತಿದ್ದೀರ, ಇಲ್ಲಿದೆ ಪರಿಹಾರ. ಇಲ್ಲಿದೆ ಶಾಶ್ವತ ಪರಿಹಾರ- Dr. Gowriamma"
+   },
+   {
+    "channel": "drvinayakhebbar",
+    "video_id": "T3AW1XXD7Ac",
+    "views": 159230,
+    "title": "ಶಾಶ್ವತ ಸೌಂದರ್ಯಕ್ಕೆ 10 ನೈಸರ್ಗಿಕ ಸೂತ್ರಗಳು | Natural Skin Care that you Must Try | Ayurveda Skin Care"
+   }
+  ],
+  "ml": [
+   {
+    "channel": "DrXavier",
+    "video_id": "hfU902qhzTw",
+    "views": 149330,
+    "title": "Inflammation - The Cause and Cure for Many Diseases || Dr T L Xavier"
+   },
+   {
+    "channel": "DrXavier",
+    "video_id": "Adq6vXmz7ho",
+    "views": 78301,
+    "title": "Unbelievable Uric Acid Cure: Doctor Reveals Little-Known Secret"
+   },
+   {
+    "channel": "DrXavier",
+    "video_id": "F9rKEMHT5Fw",
+    "views": 20971,
+    "title": "Chitamruth: Natural Cure for Prameham || Dr T L Xavier"
+   },
+   {
+    "channel": "villagetipsofficial",
+    "video_id": "eZETN4vdz_Q",
+    "views": 20892,
+    "title": "Diabetes and obesity will be eradicated! The amazing benefits of venga | Vijaysar Benefits . (🌿, ..."
+   },
+   {
+    "channel": "DrXavier",
+    "video_id": "UTNHKS_rnjQ",
+    "views": 11918,
+    "title": "Earache - Home Remedies | How to Cure an Earache? Dr. T. L. Xavier"
+   }
+  ],
+  "en": [
+   {
+    "channel": "TheChopraWell",
+    "video_id": "Ww89Zdc2d9U",
+    "views": 60010,
+    "title": "Curing disease without medicine | SPIRITUAL SOLUTIONS #27 - Deepak Chopra"
+   },
+   {
+    "channel": "TheChopraWell",
+    "video_id": "-w2vuWIMDeM",
+    "views": 15709,
+    "title": "Transcending time to reverse aging."
+   },
+   {
+    "channel": "EasyAyurvedaEnglish",
+    "video_id": "9KfC2iWwSQA",
+    "views": 12357,
+    "title": "Can Sarpagandha cure hypertension permanently?"
+   },
+   {
+    "channel": "TheChopraWell",
+    "video_id": "Y4A_VIV6dXo",
+    "views": 11545,
+    "title": "Julie learns about the Reversal of Aging | CHOPRA CENTERED Part 9 - Deepak Chopra"
+   },
+   {
+    "channel": "TheChopraWell",
+    "video_id": "-vMYpxUNCOI",
+    "views": 10865,
+    "title": "@RubinReport Why We Are on the Cusp of Curing Most Diseases & Living to 120 | Deepak Chopra"
+   }
+  ],
+  "bn": [
+   {
+    "channel": "dr.alokedebnath7938",
+    "video_id": "dPGdn2qxm7Y",
+    "views": 2199451,
+    "title": "✅👌 ৩টি উপায়ে দ্রুত বীর্যপাত থেকে মুক্তি । দ্রুত বীর্যপাতের স্থায়ী সমাধান । Premature Ejaculation ।"
+   },
+   {
+    "channel": "dr.alokedebnath7938",
+    "video_id": "2kjGXplV4_8",
+    "views": 552854,
+    "title": "মেছতা প্রতিরোধে প্রাকৃতিক চিকিৎসা  কাঁচা 🫚 হলুদের সঠিক ব্যবহার । How To Cure Melasma At Home ।"
+   },
+   {
+    "channel": "dr.alokedebnath7938",
+    "video_id": "t88yL1ykpS0",
+    "views": 342824,
+    "title": "মাত্র তিন দিনে অর্শ বা পাইলস থেকে চিরতরে মুক্তির উপায় । বিনা অপারেশনে পাইলসের চিকিৎসা ।"
+   },
+   {
+    "channel": "dr.alokedebnath7938",
+    "video_id": "bl7xqcah-oY",
+    "views": 286747,
+    "title": "ডায়াবেটিস থেকে মুক্তির উপায় । Cure from diabeties"
+   },
+   {
+    "channel": "dr.alokedebnath7938",
+    "video_id": "LInSlcVe-Uw",
+    "views": 266483,
+    "title": "✅ যে ৫টি খাবার বাত ব্যথা নির্মূল করে । 👌 বয়স্ক মানুষদের বাত ব্যথা থেকে বাঁচার উপায় ।"
+   }
+  ],
+  "gu": [
+   {
+    "channel": "Manhar.D.PatelOfficial",
+    "video_id": "x40OQKPpZeE",
+    "views": 1977705,
+    "title": "આંખો ના નંબર અને મોતીયા ને કાયમ માટે અલવીદા કરી દો ( 4 Step નેત્રપ્રયોગ || Manhar.D.Patel Offial"
+   },
+   {
+    "channel": "Manhar.D.PatelOfficial",
+    "video_id": "fhPcEq6YzBk",
+    "views": 1559620,
+    "title": "આ છે આંખ ના નંબર અને મોતિયા ને મૂળ માં થી ગાયબ કરનાર બ્રહ્માસ્ત્ર || Manhar.D.Patel"
+   },
+   {
+    "channel": "Manhar.D.PatelOfficial",
+    "video_id": "xCPRf3aGo0I",
+    "views": 1384746,
+    "title": "રોજ ની માત્ર ૧૫ મિનીટ કરી દેશે તમારા પેટ અને જાંઘ ની ચરબી ને ગાયબ || Manhar D Patel Official"
+   },
+   {
+    "channel": "Manhar.D.PatelOfficial",
+    "video_id": "s-gwRNK0QuA",
+    "views": 1302317,
+    "title": "ગણત્રી ની મિનિટો માં ગેસ ગાયબ કરો અને પાચનતંત્ર મજબૂત કરો || Manhar.D.Patel Official"
+   },
+   {
+    "channel": "Manhar.D.PatelOfficial",
+    "video_id": "xvJCGFETaM4",
+    "views": 1046057,
+    "title": "ઉંદર ભગાડવાનો દેશી ઉપાય એકજ વખત માં બધા ઉંદર ગાયબ || Manhar.D.Patel Official"
+   }
+  ],
+  "ta": [
+   {
+    "channel": "ethnichealthcaredr.b.yogav9240",
+    "video_id": "opkyqjxng3c",
+    "views": 4198777,
+    "title": "Piles Cure Natural Medicine Ethnic Health Care - Dr. B.Yoga Vidhya"
+   },
+   {
+    "channel": "ethnichealthcaredr.b.yogav9240",
+    "video_id": "85Be_QKesso",
+    "views": 2606722,
+    "title": "Top 5 Tips to cure PILES Permanently | 5 Tips to cure piles permanently #piles #pilestreatment"
+   },
+   {
+    "channel": "ethnichealthcaredr.b.yogav9240",
+    "video_id": "vkvK_RjqDeg",
+    "views": 2056774,
+    "title": "தைராய்டு குணப்படுத்த இந்த மூன்று விஷயங்களை Follow பண்ணுங்க ! Cure Thyroid Naturally ! #homeremedies"
+   },
+   {
+    "channel": "ethnichealthcaredr.b.yogav9240",
+    "video_id": "MiQST7sogZM",
+    "views": 1925189,
+    "title": "Simple Home Remedies to Cure Flatulence in Uterus | Home Remedies Flatulence in Uterus"
+   },
+   {
+    "channel": "UnaveaMarunthu",
+    "video_id": "AZLqLNe8zEM",
+    "views": 1219571,
+    "title": "நெஞ்சு சளி, தொண்டைசளி, நுரையீரல் சளியை குணமாக்கும் முப்பொருள் மூலிகை, குறட்டையை வராமல் தடுக்கும்"
+   }
+  ],
+  "mr": [
+   {
+    "channel": "jivansanjivanihealth",
+    "video_id": "flJ8qYD_uTs",
+    "views": 3113083,
+    "title": "दातातील कीड सेकंदात बाहेर फेका,दातदुखी कायमची बंद,दात काढण्याआधी करा हा साधा उपाय 1 पैसाभी खर्च नाही"
+   },
+   {
+    "channel": "jivansanjivanihealth",
+    "video_id": "nsSWnXnYfio",
+    "views": 2733048,
+    "title": "फक्त 50 पैशात मणक्यातील ग्याप गुडघेदुखी हातपायाला मुंग्या येणे हाडांमधील कटकट चुटकीत गायब लाखोवाचतील"
+   },
+   {
+    "channel": "jivansanjivanihealth",
+    "video_id": "fikecH34jVc",
+    "views": 2606354,
+    "title": "खोकला,सर्दी,कसलीही अलर्जी,एक मिनिटात गायब,Any type of Cough,Cold,goes in minute only"
+   },
+   {
+    "channel": "jivansanjivanihealth",
+    "video_id": "zqX5NksPqUg",
+    "views": 2464205,
+    "title": "जेवण केल्यानंतर 10 मिनिट असे झोपा अपचन पित्त पोटदुखणे पोटाचा घेर गायब ,Ayurved Doctor"
+   },
+   {
+    "channel": "jivansanjivanihealth",
+    "video_id": "BNkhKhcK7LA",
+    "views": 2209754,
+    "title": "दबलेली आखडलेली नस मोकळी,कंबरदुखी पाठदुखी स्पोंडेलीसीस सर्व चुटकीत गायब,फक्त 2 मिनिट येथे पाय दाबा,Dr"
+   }
+  ]
+ }
+}
