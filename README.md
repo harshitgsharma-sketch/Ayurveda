@@ -2,6 +2,17 @@
 
 > **Part 5 of 6 · [Is it actually true?](https://github.com/harshitgsharma-sketch)**, a series that tests popular beliefs with public data. ← [Automobiles](https://github.com/harshitgsharma-sketch/Automobiles) · [Politics](https://github.com/harshitgsharma-sketch/Politics) →
 
+**Like you're 10:** Ayurveda is a very old Indian guidebook for staying healthy: when to sleep, what to eat, how to calm your mind. This guide keeps the useful tips, checks each one against modern science, and tells you honestly which ones science backs, which are mixed and which haven't been tested.
+
+### What the research found
+
+- **The old texts often beat YouTube.** In 8 of 9 contested questions where the classical texts take a view, they were closer to the modern evidence than the YouTube channels.
+- **Cure promises are a minority.** About 9% of 8,677 YouTube titles promise a cure, and those titles get about 15% more views.
+- **Some famous "Ayurvedic" rules are modern.** The dosha clock, the kitchari cleanse and "water after meals is poison" aren't in the classical texts.
+- **The guide corrected itself.** The studies led to a dozen fixes in the chapters, listed in [research/README.md](research/README.md#changes-made-to-the-guide).
+
+---
+
 A practical, holistic guide to improving your life using Ayurveda, India's traditional system of health (*Āyus* = life, *Veda* = knowledge). It links classical principles to modern evidence where evidence exists, and it says plainly where it doesn't.
 
 > **Ayurveda in one sentence:** health comes from living in rhythm with nature (the day, the seasons, the stages of life) and with your own constitution, with strong digestion, clear senses, a settled mind, and a sense of purpose.
