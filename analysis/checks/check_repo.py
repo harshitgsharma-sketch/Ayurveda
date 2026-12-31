@@ -13,6 +13,8 @@ Offline checks (blocking):
                 experiments, YouTube claims and benchmark items
   links         every relative link in the markdown and the site points at a file that exists
   checked       data/SOURCES.json has a valid "last checked" date for every dataset, none in the future
+  ledger        knowledge/claims.csv is append-only
+  personal      no exported self-experiment results (ayur-experiment-*, personal/) are committed
 
 External links are checked by analysis/checks/check_links.py on a schedule (not blocking: many
 publishers refuse automated requests).
@@ -246,8 +248,25 @@ def check_ledger(files):
         err('ledger', e)
 
 
+PERSONAL_NAME = re.compile(r'(^|/)(ayur-experiment-[^/]*|personal/.*)$')
+
+
+def check_personal(files):
+    """No one's own self-experiment results in the repository: exports from the 'Test it on yourself' tool
+    (ayur-experiment-*.json/.csv, or any file in the ayur-nof1 format) and anything under personal/."""
+    for f in files:
+        if PERSONAL_NAME.search(f):
+            err('personal', f'{f}: personal experiment results must not be committed (see .gitignore)')
+        elif f.endswith(('.json', '.csv')) and os.path.getsize(os.path.join(ROOT, f)) < 300000:
+            with open(os.path.join(ROOT, f), encoding='utf-8', errors='replace') as fh:
+                head = fh.read(400)
+            if re.search(r'"format"\s*:\s*"ayur-nof1"', head):
+                err('personal', f'{f}: looks like an exported self-experiment; personal results must not be committed')
+
+
 CHECKS = {'well-formed': check_well_formed, 'provenance': check_provenance, 'sourced': check_sourced,
-          'links': check_links, 'checked': lambda files: check_checked(), 'ledger': check_ledger}
+          'links': check_links, 'checked': lambda files: check_checked(), 'ledger': check_ledger,
+          'personal': check_personal}
 
 
 def main(argv):

@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>आयुर्वेद डेली (हिंदी): आज, सबूत के निशान, जड़ी-बूटी सुरक्षा जाँच</title>
+  <meta name="description" content="रोज़ की आयुर्वेदिक दिनचर्या हिंदी में: आपके शहर की ऋतु, दिन की घड़ी, ईमानदार सबूत के निशान, और आपकी दवाओं के साथ जड़ी-बूटियों की सुरक्षा जाँच।">
+  <meta property="og:title" content="आयुर्वेद डेली (हिंदी)">
+  <meta property="og:description" content="आपके शहर की ऋतु, ईमानदार सबूत के निशान, और दवाओं के साथ जड़ी-बूटियों की सुरक्षा जाँच। शिक्षा के लिए, चिकित्सा सलाह नहीं।">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="hi_IN">
+  <meta property="og:image" content="https://harshitgsharma-sketch.github.io/Ayurveda/site/assets/og-hi.png">
+  <meta property="og:url" content="https://harshitgsharma-sketch.github.io/Ayurveda/site/hi.html">
+  <meta property="og:image:alt" content="आयुर्वेद डेली: हिंदी में">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body { font-family: "Noto Sans Devanagari", "Kohinoor Devanagari", "Mangal", Inter, system-ui, sans-serif; }
+    .wrap-hi { max-width: 980px; margin: 0 auto; padding: 0 18px 40px; }
+    .hi-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 18px; }
+    .hi-nav a { padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); text-decoration: none; }
+    .hi-nav a:focus-visible, .hi-nav a:hover { border-color: var(--accent); }
+    h1, h2 { line-height: 1.35; }
+    p, li, dd { line-height: 1.7; }
+    .en-note { font-size: .85rem; color: var(--muted); }
+    section[id] { scroll-margin-top: 16px; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">सीधे सामग्री पर जाएँ</a>
+  <header class="topbar">
+    <a class="brand" href="hi.html"><span aria-hidden="true">🌿</span> आयुर्वेद डेली</a>
+    <nav class="nav" aria-label="भाषा">
+      <a href="index.html" lang="en" hreflang="en">English</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1" class="wrap-hi">
+    <header class="page-head">
+      <p class="eyebrow" id="date"></p>
+      <h1 id="hello">आयुर्वेद डेली</h1>
+      <p class="lead">रोज़ की आयुर्वेदिक दिनचर्या, ईमानदार सबूत के साथ। यहाँ आज की ऋतु और समय, हर अभ्यास के सबूत, और आपकी दवाओं के साथ जड़ी-बूटियों की सुरक्षा जाँच है।</p>
+      <nav class="hi-nav" aria-label="इस पेज पर">
+        <a href="#today">आज</a><a href="#evidence">सबूत के निशान</a><a href="#herbs">जड़ी-बूटी सुरक्षा जाँच</a><a href="workshop/cards.html">मिथक या सच? कार्ड</a><a href="#red-flags">ख़तरे के संकेत</a>
+      </nav>
+      <p class="muted small" id="machine"></p>
+    </header>
+
+    <section id="today" aria-labelledby="today-h">
+      <h2 id="today-h">आज</h2>
+      <div class="grid">
+        <section class="card" id="season-card" aria-live="polite"><p class="muted">लोड हो रहा है…</p></section>
+        <section class="card" id="clock-card"></section>
+      </div>
+      <section class="card" id="path-card"></section>
+    </section>
+
+    <section id="evidence" aria-labelledby="ev-h">
+      <h2 id="ev-h">सबूत के निशान</h2>
+      <p id="ev-lead"></p>
+      <dl class="kvs" id="ev-legend"></dl>
+      <div class="evidence-list" id="ev-list"></div>
+    </section>
+
+    <section id="herbs" aria-labelledby="herbs-h">
+      <h2 id="herbs-h">जड़ी-बूटी सुरक्षा जाँच</h2>
+      <div id="herb-tool"><p class="muted">लोड हो रहा है…</p></div>
+    </section>
+
+    <section id="red-flags" class="card callout-card" aria-labelledby="rf-h">
+      <h2 id="rf-h"></h2>
+      <ul id="rf-list"></ul>
+      <p><strong id="never-stop"></strong></p>
+    </section>
+  </main>
+  <footer class="footer">
+    <p id="not-advice"></p>
+    <p><a href="index.html" lang="en">Read in English</a> · <a href="../data/SOURCES.json" lang="en">Sources and dates</a></p>
+  </footer>
+  <script src="assets/hi.js"></script>
+  <script>
+  (function () {
+    const T = window.HI;
+    const $ = (s, el = document) => el.querySelector(s);
+    const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const store = { get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : v; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, v); } catch { /* private mode */ } } };
+
+    // Static strings
+    $('#machine').textContent = T.ui.machine;
+    $('#ev-lead').textContent = T.ui.evLead;
+    $('#rf-h').textContent = T.ui.redFlags;
+    $('#rf-list').innerHTML = T.redFlags.map((x) => `<li>${esc(x)}</li>`).join('');
+    $('#never-stop').textContent = T.ui.neverStop;
+    $('#not-advice').textContent = T.ui.notAdvice;
+    const now = new Date();
+    $('#date').textContent = now.toLocaleDateString('hi-IN', { weekday: 'long', day: 'numeric', month: 'long' });
+    $('#hello').textContent = `${now.getHours() < 12 ? T.ui.morning : now.getHours() < 17 ? T.ui.afternoon : T.ui.evening}।`;
+
+    // ---------- Today: season for your city (same method and data as the English tool) ----------
+    const CUM = [0, 31, 59, 90, 120, 151, 181, 212, 243, 273, 304, 334];
+    const doy = (mmdd) => { const [m, d] = mmdd.split('-').map(Number); return CUM[m - 1] + d - 1; };
+    const fromDoy = (n) => { const x = ((n % 365) + 365) % 365; const m = CUM.findLastIndex((c) => c <= x); return new Date(2001, m, x - CUM[m] + 1).toLocaleDateString('hi-IN', { day: 'numeric', month: 'long' }); };
+    const todayDoy = Math.min(364, CUM[now.getMonth()] + now.getDate() - 1);
+    function cityNow(city) {
+      const ranges = [];
+      city.ritus.forEach((r) => { const a = doy(r.from); const b = doy(r.to); if (b >= a) ranges.push({ ...r, a, b }); else { ranges.push({ ...r, a, b: 364 }); ranges.push({ ...r, a: 0, b }); } });
+      const cur = ranges.find((r) => todayDoy >= r.a && todayDoy <= r.b);
+      const starts = city.ritus.map((r) => ({ ritu: r.ritu, a: doy(r.from) }));
+      const next = starts.map((s) => ({ ...s, dist: (s.a - todayDoy + 365) % 365 || 365 })).sort((p, q) => p.dist - q.dist)[0];
+      const sandhi = next.dist <= 7 || starts.some((s) => (todayDoy - s.a + 365) % 365 < 7);
+      return { cur, next, sandhi };
+    }
+    const HINDI_CITY = { Delhi: 'दिल्ली', Mumbai: 'मुंबई', Kolkata: 'कोलकाता', Chennai: 'चेन्नई', Bengaluru: 'बेंगलुरु', Hyderabad: 'हैदराबाद', Pune: 'पुणे', Ahmedabad: 'अहमदाबाद', Jaipur: 'जयपुर', Lucknow: 'लखनऊ', Kochi: 'कोच्चि', Guwahati: 'गुवाहाटी', Shimla: 'शिमला', Srinagar: 'श्रीनगर', Varanasi: 'वाराणसी', Udaipur: 'उदयपुर', Kathmandu: 'काठमांडू', Dhaka: 'ढाका', Colombo: 'कोलंबो', Karachi: 'कराची', Dubai: 'दुबई', Singapore: 'सिंगापुर', London: 'लंदन', 'New York': 'न्यूयॉर्क' };
+    const cname = (n) => HINDI_CITY[n] || n;
+    function renderSeason(d, name) {
+      const city = d.cities.find((c) => c.name === name) || d.cities.find((c) => c.name === 'Delhi');
+      const n = cityNow(city); const R = T.ritu[n.cur.ritu]; const N = T.ritu[n.next.ritu];
+      const opts = [...d.cities]
+        .sort((a, b) => (b.country === 'IN') - (a.country === 'IN') || cname(a.name).localeCompare(cname(b.name), 'hi'))
+        .map((c) => `<option value="${esc(c.name)}" ${c.name === city.name ? 'selected' : ''}>${esc(cname(c.name))}</option>`).join('');
+      $('#season-card').innerHTML = `
+        <div class="card-head"><h3>${T.ui.season}</h3>
+          <label class="select"><span class="sr-only">${T.ui.city}</span><select id="city">${opts}</select></label></div>
+        <p class="season-name">${esc(R.name)}: ${esc(R.en)}</p>
+        <p class="small"><span class="pill">${esc(R.dosha)}</span> <span class="pill">${esc(R.agni)}</span></p>
+        ${n.sandhi ? `<p class="callout">${esc(T.ui.sandhi)}</p>` : ''}
+        <dl class="kvs"><div class="kv"><dt>${T.ui.eat}</dt><dd>${esc(R.food)}</dd></div><div class="kv"><dt>${T.ui.live}</dt><dd>${esc(R.life)}</dd></div></dl>
+        <p class="muted small">${T.ui.next}: <strong>${esc(N.name)}</strong>, ${T.ui.from} ${esc(fromDoy(n.next.a))} से। ऋतुएँ ${esc(cname(city.name))} की अपनी जलवायु से निकाली गई हैं।
+          <a href="index.html#/tools/season/${encodeURIComponent(city.name)}" lang="en">See the whole year (English)</a></p>`;
+      $('#city').addEventListener('change', (e) => { store.set('ayur:season:city', e.target.value); renderSeason(d, e.target.value); $('#city').focus(); });
+    }
+    fetch('data/cities.json').then((r) => r.json()).then((d) => renderSeason(d, store.get('ayur:season:city', 'Delhi')))
+      .catch(() => { $('#season-card').innerHTML = '<p>ऋतु का डेटा लोड नहीं हो सका।</p>'; });
+
+    // ---------- Today: the day clock and the 12-week path ----------
+    const block = T.clock.find((b) => (now.getHours() - b.start + 24) % 24 < 4);
+    $('#clock-card').innerHTML = `<div class="card-head"><h3>${T.ui.clock}</h3><span class="pill ${block.dosha}">${esc(T.dosha[block.dosha])}</span></div>
+      <p class="season-name">${esc(block.label)}</p><p>${esc(block.now)}</p><p class="muted small">${esc(T.ui.clockNote)}</p>`;
+    $('#path-card').innerHTML = `<h3>${esc(T.ui.path)}</h3>
+      <ol class="plain">${T.habits.map((h) => `<li><strong>${T.ui.week} ${h.week}:</strong> ${esc(h.add)} <span class="muted small">(${T.ui.min}: ${esc(h.min)})</span></li>`).join('')}</ol>
+      <p class="muted small">${esc(T.ui.pathNote)}</p>`;
+
+    // ---------- Evidence labels (Chapter 7.1) ----------
+    $('#ev-legend').innerHTML = ['green', 'yellow', 'red', 'grey'].map((r) => `<div class="kv"><dt><span class="badge ${r}">${esc(T.rating[r])}</span></dt><dd>${esc(T.ratingNote[r])}</dd></div>`).join('');
+    $('#ev-list').innerHTML = T.evidence.map((x) => `<article class="ev-card ev-${x.r[0]}">
+      <div class="ev-head"><h3>${esc(x.p)}</h3><span class="ev-badges">${x.r.map((r) => `<span class="badge ${r}">${esc(T.rating[r])}</span>`).join('')}</span></div>
+      <p>${esc(x.w)}</p></article>`).join('');
+
+    // ---------- Herb safety checker (same data and rules as the English tool) ----------
+    const KEY = 'ayur:herbs:profile';
+    const SEV = { major: 3, moderate: 2, minor: 1 };
+    const TONE = { major: 'red', moderate: 'yellow', minor: 'grey' };
+    const loadP = () => { try { return JSON.parse(localStorage.getItem(KEY)) || { drugs: [], conds: [] }; } catch { return { drugs: [], conds: [] }; } };
+    const saveP = (p) => { try { localStorage.setItem(KEY, JSON.stringify(p)); } catch { /* private mode */ } };
+    const hname = (h) => T.herbs[h.id] || h.short;
+    function check(h, prof) {
+      const hits = [];
+      h.interactions.filter((i) => prof.drugs.includes(i.class)).forEach((i) => hits.push({ sev: i.severity, label: T.drugs[i.class] || i.class, en: i.mechanism, culinary: i.culinary_ok }));
+      h.avoid.filter((a) => prof.conds.includes(a)).forEach((a) => hits.push({ sev: 'major', label: T.conds[a] || a, hi: T.ui.condAvoid }));
+      hits.sort((a, b) => SEV[b.sev] - SEV[a.sev]);
+      return { h, hits, worst: hits[0] && hits[0].sev };
+    }
+    function renderHerbs(d) {
+      const el = $('#herb-tool'); const prof = loadP();
+      const none = !prof.drugs.length && !prof.conds.length;
+      const res = d.herbs.map((h) => check(h, prof));
+      const chip = (id, label, name, on, title) => `<label class="chip"${title ? ` title="${esc(title)}"` : ''}><input type="checkbox" name="${name}" value="${esc(id)}" ${on ? 'checked' : ''}><span>${esc(label)}</span></label>`;
+      el.innerHTML = `<p class="lead">${esc(T.ui.herbLead)}</p>
+        <section class="card"><h3>${T.ui.meds}</h3>
+          <div class="chips">${d.drug_classes.map((c) => chip(c.id, T.drugs[c.id] || c.label, 'drug', prof.drugs.includes(c.id), c.examples.join(', '))).join('')}</div>
+          <h3>${T.ui.about}</h3>
+          <div class="chips">${d.conditions.map((c) => chip(c.id, T.conds[c.id] || c.label, 'cond', prof.conds.includes(c.id))).join('')}</div>
+          ${none ? '' : `<div class="actions"><button class="btn ghost" id="clear">${T.ui.clear}</button></div>`}
+        </section>
+        <div aria-live="polite">${none ? `<section class="card note"><p>${T.ui.pick}</p></section>` : ['major', 'moderate', 'minor'].map((s) => {
+          const items = res.filter((r) => r.worst === s);
+          return items.length ? `<section class="card verdict ev-${TONE[s]}"><h3>${T.sev[s]} <span class="muted small">(${items.length})</span></h3>
+            <ul class="hits">${items.map((r) => `<li><strong>${esc(hname(r.h))}</strong> <span class="muted small" lang="en">${esc(r.h.short)}</span>
+              <ul>${r.hits.map((x) => `<li class="small"><span class="pill">${esc(x.label)}</span> <span class="pill ev-${TONE[x.sev]}">${T.sev[x.sev]}</span>
+                ${x.hi ? esc(x.hi) : `${T.ui.reasonEn} <span lang="en">${esc(x.en)}</span>${x.culinary && !/^n\/a/i.test(x.culinary) ? ` <em class="muted">${T.ui.cooking} <span lang="en">${esc(x.culinary)}</span></em>` : ''}`}</li>`).join('')}</ul></li>`).join('')}</ul></section>` : '';
+        }).join('') + `<section class="card"><h3>${T.ui.noHit} <span class="muted small">(${res.filter((r) => !r.worst).length})</span></h3>
+            <p class="muted small">${T.ui.noHitNote}</p><p class="small">${res.filter((r) => !r.worst).map((r) => esc(hname(r.h))).join(' · ')}</p></section>`}</div>
+        <section class="card callout-card"><h3>${T.ui.metalsTitle}</h3><p>${esc(T.ui.metals)}</p></section>
+        <p class="muted small">${esc(T.ui.herbFoot)}</p>`;
+      el.querySelectorAll('input[type=checkbox]').forEach((cb) => cb.addEventListener('change', () => {
+        saveP({ drugs: [...el.querySelectorAll('input[name=drug]:checked')].map((x) => x.value), conds: [...el.querySelectorAll('input[name=cond]:checked')].map((x) => x.value) });
+        renderHerbs(d);
+        el.querySelector(`input[name=${cb.name}][value="${cb.value}"]`)?.focus();
+      }));
+      $('#clear', el)?.addEventListener('click', () => { saveP({ drugs: [], conds: [] }); renderHerbs(d); });
+    }
+    fetch('data/herbs.json').then((r) => r.json()).then(renderHerbs)
+      .catch(() => { $('#herb-tool').innerHTML = '<p>जड़ी-बूटियों का डेटा लोड नहीं हो सका।</p>'; });
+  })();
+  </script>
+</body>
+</html>

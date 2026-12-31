@@ -4,6 +4,8 @@ Files:
 - `nof1.md` (this file)
 - `nof1_experiments.json`: 10 experiments, the measures, and the analysis defaults, ready for the app
 - `nof1_sim.py`: power simulation, Python stdlib
+- `analysis/nof1/power.py` (2026-12-30): a newer power simulation that reruns the site's own analysis and verdict, and gives per-design rates in `data/nof1_power.json`. It replaces the figures from `nof1_sim.py` on the site.
+- [`../protocols/early-light-dinner.md`](../protocols/early-light-dinner.md): protocol for the 11th experiment
 
 ## B1. Standards and design vocabulary
 

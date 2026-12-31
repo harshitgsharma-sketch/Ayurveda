@@ -1,0 +1,370 @@
+{
+ "method": {
+  "noise_sd_in_mcid": 1.5,
+  "lag1_autocorrelation": 0.4,
+  "simulations": 2000,
+  "seed": 2027,
+  "analysis": "port of analyse() and verdict() in site/js/nof1.js (prior SD = mcid)",
+  "effects_in_mcid": [
+   0.0,
+   1.0,
+   2.0
+  ],
+  "script": "analysis/nof1/power.py",
+  "reading": "green = share of runs ending \"Likely helps\"; red = \"Likely not helping\""
+ },
+ "designs": {
+  "early_dinner": {
+   "pairs": 4,
+   "blockDays": 4,
+   "washoutDays": 1,
+   "by_effect": {
+    "0.0": {
+     "green": 0.1,
+     "yellow": 0.804,
+     "red": 0.096
+    },
+    "1.0": {
+     "green": 0.37,
+     "yellow": 0.624,
+     "red": 0.006
+    },
+    "2.0": {
+     "green": 0.694,
+     "yellow": 0.306,
+     "red": 0.0
+    }
+   },
+   "plus2pairs_at_1": {
+    "green": 0.454,
+    "yellow": 0.54,
+    "red": 0.005
+   },
+   "carryover_half_at_1": {
+    "green": 0.387,
+    "yellow": 0.599,
+    "red": 0.015
+   }
+  },
+  "early_light_dinner": {
+   "pairs": 5,
+   "blockDays": 4,
+   "washoutDays": 1,
+   "by_effect": {
+    "0.0": {
+     "green": 0.099,
+     "yellow": 0.809,
+     "red": 0.091
+    },
+    "1.0": {
+     "green": 0.426,
+     "yellow": 0.569,
+     "red": 0.004
+    },
+    "2.0": {
+     "green": 0.752,
+     "yellow": 0.248,
+     "red": 0.0
+    }
+   },
+   "plus2pairs_at_1": {
+    "green": 0.515,
+    "yellow": 0.484,
+    "red": 0.001
+   },
+   "carryover_half_at_1": {
+    "green": 0.419,
+    "yellow": 0.578,
+    "red": 0.003
+   }
+  },
+  "post_meal_walk": {
+   "pairs": 7,
+   "blockDays": 1,
+   "washoutDays": 0,
+   "by_effect": {
+    "0.0": {
+     "green": 0.058,
+     "yellow": 0.883,
+     "red": 0.059
+    },
+    "1.0": {
+     "green": 0.411,
+     "yellow": 0.588,
+     "red": 0.002
+    },
+    "2.0": {
+     "green": 0.83,
+     "yellow": 0.171,
+     "red": 0.0
+    }
+   },
+   "plus2pairs_at_1": {
+    "green": 0.456,
+    "yellow": 0.543,
+    "red": 0.002
+   },
+   "carryover_half_at_1": {
+    "green": 0.245,
+    "yellow": 0.749,
+    "red": 0.006
+   }
+  },
+  "ccf_tea": {
+   "pairs": 4,
+   "blockDays": 4,
+   "washoutDays": 1,
+   "by_effect": {
+    "0.0": {
+     "green": 0.082,
+     "yellow": 0.815,
+     "red": 0.103
+    },
+    "1.0": {
+     "green": 0.356,
+     "yellow": 0.637,
+     "red": 0.006
+    },
+    "2.0": {
+     "green": 0.698,
+     "yellow": 0.302,
+     "red": 0.0
+    }
+   },
+   "plus2pairs_at_1": {
+    "green": 0.453,
+    "yellow": 0.547,
+    "red": 0.001
+   },
+   "carryover_half_at_1": {
+    "green": 0.404,
+    "yellow": 0.589,
+    "red": 0.008
+   }
+  },
+  "tongue_scraping": {
+   "pairs": 7,
+   "blockDays": 1,
+   "washoutDays": 0,
+   "by_effect": {
+    "0.0": {
+     "green": 0.061,
+     "yellow": 0.878,
+     "red": 0.06
+    },
+    "1.0": {
+     "green": 0.4,
+     "yellow": 0.599,
+     "red": 0.001
+    },
+    "2.0": {
+     "green": 0.825,
+     "yellow": 0.175,
+     "red": 0.0
+    }
+   },
+   "plus2pairs_at_1": {
+    "green": 0.47,
+    "yellow": 0.528,
+    "red": 0.001
+   },
+   "carryover_half_at_1": {
+    "green": 0.245,
+    "yellow": 0.748,
+    "red": 0.007
+   }
+  },
+  "abhyanga": {
+   "pairs": 3,
+   "blockDays": 5,
+   "washoutDays": 1,
+   "by_effect": {
+    "0.0": {
+     "green": 0.117,
+     "yellow": 0.761,
+     "red": 0.121
+    },
+    "1.0": {
+     "green": 0.391,
+     "yellow": 0.598,
+     "red": 0.011
+    },
+    "2.0": {
+     "green": 0.671,
+     "yellow": 0.329,
+     "red": 0.001
+    }
+   },
+   "plus2pairs_at_1": {
+    "green": 0.457,
+    "yellow": 0.54,
+    "red": 0.003
+   },
+   "carryover_half_at_1": {
+    "green": 0.407,
+    "yellow": 0.58,
+    "red": 0.013
+   }
+  },
+  "slow_breathing": {
+   "pairs": 7,
+   "blockDays": 1,
+   "washoutDays": 0,
+   "by_effect": {
+    "0.0": {
+     "green": 0.059,
+     "yellow": 0.888,
+     "red": 0.052
+    },
+    "1.0": {
+     "green": 0.391,
+     "yellow": 0.608,
+     "red": 0.002
+    },
+    "2.0": {
+     "green": 0.816,
+     "yellow": 0.184,
+     "red": 0.0
+    }
+   },
+   "plus2pairs_at_1": {
+    "green": 0.475,
+    "yellow": 0.524,
+    "red": 0.0
+   },
+   "carryover_half_at_1": {
+    "green": 0.261,
+    "yellow": 0.731,
+    "red": 0.009
+   }
+  },
+  "no_screens_meals": {
+   "pairs": 7,
+   "blockDays": 1,
+   "washoutDays": 0,
+   "by_effect": {
+    "0.0": {
+     "green": 0.058,
+     "yellow": 0.887,
+     "red": 0.055
+    },
+    "1.0": {
+     "green": 0.417,
+     "yellow": 0.581,
+     "red": 0.003
+    },
+    "2.0": {
+     "green": 0.822,
+     "yellow": 0.178,
+     "red": 0.0
+    }
+   },
+   "plus2pairs_at_1": {
+    "green": 0.456,
+    "yellow": 0.543,
+    "red": 0.001
+   },
+   "carryover_half_at_1": {
+    "green": 0.241,
+    "yellow": 0.752,
+    "red": 0.006
+   }
+  },
+  "warm_vs_cold_water": {
+   "pairs": 5,
+   "blockDays": 3,
+   "washoutDays": 0,
+   "by_effect": {
+    "0.0": {
+     "green": 0.079,
+     "yellow": 0.839,
+     "red": 0.083
+    },
+    "1.0": {
+     "green": 0.433,
+     "yellow": 0.563,
+     "red": 0.004
+    },
+    "2.0": {
+     "green": 0.746,
+     "yellow": 0.255,
+     "red": 0.0
+    }
+   },
+   "plus2pairs_at_1": {
+    "green": 0.482,
+    "yellow": 0.517,
+    "red": 0.001
+   },
+   "carryover_half_at_1": {
+    "green": 0.37,
+    "yellow": 0.626,
+    "red": 0.003
+   }
+  },
+  "triphala": {
+   "pairs": 3,
+   "blockDays": 7,
+   "washoutDays": 2,
+   "by_effect": {
+    "0.0": {
+     "green": 0.117,
+     "yellow": 0.751,
+     "red": 0.132
+    },
+    "1.0": {
+     "green": 0.421,
+     "yellow": 0.573,
+     "red": 0.006
+    },
+    "2.0": {
+     "green": 0.701,
+     "yellow": 0.299,
+     "red": 0.0
+    }
+   },
+   "plus2pairs_at_1": {
+    "green": 0.486,
+    "yellow": 0.512,
+    "red": 0.001
+   },
+   "carryover_half_at_1": {
+    "green": 0.401,
+    "yellow": 0.588,
+    "red": 0.012
+   }
+  },
+  "fixed_wake": {
+   "pairs": 2,
+   "blockDays": 14,
+   "washoutDays": 3,
+   "by_effect": {
+    "0.0": {
+     "green": 0.141,
+     "yellow": 0.715,
+     "red": 0.143
+    },
+    "1.0": {
+     "green": 0.491,
+     "yellow": 0.501,
+     "red": 0.008
+    },
+    "2.0": {
+     "green": 0.763,
+     "yellow": 0.237,
+     "red": 0.0
+    }
+   },
+   "plus2pairs_at_1": {
+    "green": 0.573,
+    "yellow": 0.427,
+    "red": 0.0
+   },
+   "carryover_half_at_1": {
+    "green": 0.505,
+    "yellow": 0.485,
+    "red": 0.01
+   }
+  }
+ }
+}

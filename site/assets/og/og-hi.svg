@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#f6f1e7"/>
+<rect x="40" y="40" width="1120" height="550" rx="32" fill="#ffffff" stroke="#d9cfbd" stroke-width="2"/>
+<text x="100" y="170" font-family="Kohinoor Devanagari, Devanagari Sangam MN, sans-serif" font-size="76" font-weight="700" fill="#2f4a32">आयुर्वेद डेली</text>
+<text x="100" y="260" font-family="Kohinoor Devanagari, Devanagari Sangam MN, sans-serif" font-size="40" fill="#3b4752">आपके शहर की ऋतु · सबूत के निशान</text>
+<text x="100" y="320" font-family="Kohinoor Devanagari, Devanagari Sangam MN, sans-serif" font-size="40" fill="#3b4752">दवाओं के साथ जड़ी-बूटी सुरक्षा जाँच</text>
+<rect x="100" y="400" width="210" height="64" rx="32" fill="#2e7d4f"/><text x="205" y="444" text-anchor="middle" font-family="Kohinoor Devanagari, sans-serif" font-size="32" fill="#fff">अच्छे सबूत</text>
+<rect x="330" y="400" width="190" height="64" rx="32" fill="#c99a1a"/><text x="425" y="444" text-anchor="middle" font-family="Kohinoor Devanagari, sans-serif" font-size="32" fill="#fff">कुछ सबूत</text>
+<rect x="540" y="400" width="250" height="64" rx="32" fill="#b23b3b"/><text x="665" y="444" text-anchor="middle" font-family="Kohinoor Devanagari, sans-serif" font-size="32" fill="#fff">कमज़ोर सबूत</text>
+<text x="100" y="540" font-family="Kohinoor Devanagari, sans-serif" font-size="28" fill="#6b7280">शिक्षा के लिए, चिकित्सा सलाह नहीं</text>
+<text x="1100" y="540" text-anchor="end" font-family="sans-serif" font-size="64">🌿</text>
+</svg>

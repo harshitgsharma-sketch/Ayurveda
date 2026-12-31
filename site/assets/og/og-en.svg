@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#f6f1e7"/>
+<rect x="40" y="40" width="1120" height="550" rx="32" fill="#ffffff" stroke="#d9cfbd" stroke-width="2"/>
+<text x="100" y="170" font-family="Helvetica Neue, Arial, sans-serif" font-size="76" font-weight="700" fill="#2f4a32">Ayurveda Daily</text>
+<text x="100" y="260" font-family="Helvetica Neue, Arial, sans-serif" font-size="40" fill="#3b4752">Your local seasons · honest evidence labels</text>
+<text x="100" y="320" font-family="Helvetica Neue, Arial, sans-serif" font-size="40" fill="#3b4752">A herb safety check against your medicines</text>
+<rect x="100" y="400" width="250" height="64" rx="32" fill="#2e7d4f"/><text x="225" y="444" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="32" fill="#fff">Good evidence</text>
+<rect x="370" y="400" width="240" height="64" rx="32" fill="#c99a1a"/><text x="490" y="444" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="32" fill="#fff">Some evidence</text>
+<rect x="630" y="400" width="250" height="64" rx="32" fill="#b23b3b"/><text x="755" y="444" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="32" fill="#fff">Weak evidence</text>
+<text x="100" y="540" font-family="Helvetica Neue, Arial, sans-serif" font-size="28" fill="#6b7280">Educational, not medical advice</text>
+<text x="1100" y="540" text-anchor="end" font-family="sans-serif" font-size="64">🌿</text>
+</svg>

@@ -591,6 +591,9 @@ async function route() {
     errorView(err);
   }
   main.focus({ preventScroll: true });
+  // Name each view in the tab title, so screen-reader users and tab lists can tell pages apart.
+  const h1 = main.querySelector('h1');
+  document.title = h1 && page ? `${h1.textContent.trim()} · Ayurveda Daily` : 'Ayurveda Daily';
   showChecked([page, a, b].filter(Boolean).join('/'));
 }
 

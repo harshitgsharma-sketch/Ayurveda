@@ -85,8 +85,8 @@ export function exploreStrip() {
     <div class="card-head"><h2>Put it to work</h2><a class="link" href="#/tools">All tools →</a></div>
     <div class="explore-grid">
       ${tile('#/tools/herbs', '🌿', 'Herb safety checker', '39 herbs × 17 kinds of medicine')}
-      ${tile('#/tools/experiments', '🧪', 'Test it on yourself', '10 habits, fair randomised tests')}
-      ${tile('#/tools/season', '🌦', 'Your local seasons', 'Six ṛtus for 50 cities’ real climate')}
+      ${tile('#/tools/experiments', '🧪', 'Test it on yourself', '11 habits, fair randomised tests')}
+      ${tile('#/tools/season', '🌦', 'Your local seasons', 'Six ṛtus for 51 cities’ real climate')}
       ${tile('#/tools/meals', '🍲', 'Six-taste meal planner', '139 foods, classical bad combinations')}
     </div>
     <div class="card-head"><h2>What the research found</h2><a class="link" href="#/research">All research →</a></div>
