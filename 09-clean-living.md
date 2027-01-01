@@ -184,7 +184,7 @@ Buy cold-pressed, food-grade oils in glass. Herbal *tailas* are usually fine on 
 |---|---|---|
 | **Mercury** (skin-lightening / "fairness" creams) | Kidney and nerve damage; FDA and WHO warnings | 🟢 |
 | **Lead** (kajal, kohl, surma, sindoor) | Lead poisoning, especially in children; FDA warnings and recalls | 🟢 |
-| **Formaldehyde and releasers** (DMDM hydantoin, quaternium-15, imidazolidinyl urea, "keratin" straighteners) | Allergen and carcinogen; FDA has proposed banning it in hair straighteners | 🟢 for straighteners, 🟡 for the rest |
+| **Formaldehyde and releasers** (DMDM hydantoin, quaternium-15, imidazolidinyl urea, "keratin" straighteners) | Allergen and carcinogen; FDA announced in 2023 that it would propose a ban in hair straighteners, but the proposal has not been published | 🟢 for straighteners, 🟡 for the rest |
 | **Chemical hair relaxers** (frequent use) | Linked to uterine cancer in the NIH Sister Study (2022) | 🟡 association, not proven cause |
 | **Triclosan** | Banned from soaps; possible hormone effects | 🟡 |
 | **Fragrance mixes** | Top cause of cosmetic allergy | 🟢 for allergy |
@@ -258,7 +258,7 @@ The food chapter's core rule is fresh, warm, home-cooked food ([Ch. 3](03-food-a
 - **Bottled water** is usually no cleaner than filtered tap water and has more microplastics.
 
 ### Utensils and small items
-- **Wooden or steel spoons and spatulas.** A 2024 study found flame retardants in some black plastic utensils made from recycled electronics (it overstated exposure through a calculation error, but swapping is still easy).
+- **Wooden or steel spoons and spatulas.** A 2024 study found flame retardants in some black plastic utensils made from recycled electronics (a later correction fixed a maths error that had made the exposure look close to the safety limit; it is about ten times below it, but swapping is still easy).
 - **Cutting boards:** wood or bamboo. Plastic boards shed microplastics.
 - **Tea:** avoid "silky" mesh tea bags (nylon or PET), which release billions of particles in hot water. Use loose leaf and a steel strainer.
 - **Sponges:** replace every 1–2 weeks, or use a cloth you boil.
@@ -360,22 +360,29 @@ Indoor air is often more polluted than outdoor air, mostly from cooking, product
 
 ## 9.6 Sources
 
-These are named so they can be looked up. Links will be added once each has been checked against the original.
+Checked against the original publications or the agency's own pages in January 2027.
 
-- US FDA, final rule on consumer antibacterial soaps (triclosan and 18 other ingredients), 2016
-- US FDA warnings on kohl/kajal/surma and sindoor (lead), and on mercury in skin-lightening creams; WHO, *Mercury in skin lightening products*
-- US FDA, proposed ban on formaldehyde in hair-straightening products
-- Chang et al., *Use of straighteners and other hair products and incident uterine cancer*, J Natl Cancer Inst, 2022 (NIH Sister Study)
-- Svanes et al., *Cleaning at home and at work in relation to lung function decline and airway obstruction*, Am J Respir Crit Care Med, 2018
-- Liu et al., *Mosquito coil emissions and health implications*, Environ Health Perspect, 2003
-- Hernandez et al., *Plastic teabags release billions of microparticles and nanoparticles into tea*, Environ Sci Technol, 2019
-- Li et al., *Microplastic release from the degradation of polypropylene feeding bottles during infant formula preparation*, Nature Food, 2020
-- Yadav et al., *Chopping boards as a source of microplastics*, Environ Sci Technol, 2023
-- Liu et al., *From e-waste to living space: flame retardants contaminating household items*, Chemosphere, 2024 (and its published correction)
-- Kovacs et al., *Effect of firmness of mattress on chronic non-specific low-back pain*, Lancet, 2003
-- Ridge et al., *Foot bone marrow edema after a 10-wk transition to minimalist running shoes*, Med Sci Sports Exerc, 2013
-- US FDA and manufacturer recalls of aerosol antiperspirants and dry shampoos for benzene, 2021–22
-- Charaka Saṃhitā, Sūtrasthāna 5 (daily conduct, including footwear)
+**Regulators**
+- US FDA, [final rule on consumer antibacterial soaps](https://www.fda.gov/media/100063/download) (2016): 19 ingredients, including triclosan and triclocarban, removed from rinse-off consumer washes. Hand sanitisers and wipes were not covered.
+- US FDA, [Kohl, kajal, al-kahal, surma, tiro, tozali or kwalli: by any name, beware of lead poisoning](https://www.fda.gov/cosmetics/products/kohl-kajal-al-kahal-surma-tiro-tozali-or-kwalli-any-name-beware-lead-poisoning)
+- CDC, [recalls of children's products, foods, cosmetics and medicines due to lead](https://www.cdc.gov/nceh/lead/docs/recalls-due-to-lead-hazards.html), which includes the 2007–08 FDA warning and recall of Swad brand sindoor; NYC Health, [lead in sindoor](https://www.nyc.gov/assets/doh/downloads/pdf/lead/lead-in-sindoor.pdf)
+- US FDA, [skin products containing mercury and/or hydroquinone](https://www.fda.gov/consumers/health-fraud-scams/skin-products-containing-mercury-andor-hydroquinone); WHO, [Mercury in skin lightening products](https://www.who.int/publications/i/item/WHO-CED-PHE-EPE-19.13) (2019)
+- NPR, [FDA misses its deadline again to propose a ban on formaldehyde in hair products](https://www.npr.org/2024/07/20/g-s1-12400/fda-misses-formaldehyde-hair-relaxers-ban-deadline) (2024). No proposed rule had been published when this chapter was checked.
+- US FDA recall notices for benzene from the propellant in aerosol antiperspirants: [Sure and Brut](https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/tcp-hot-acquisition-llc-dba-hrb-brands-issues-voluntary-nationwide-recall-sure-and-brut-aerosol) and [Suave](https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/unilever-issues-voluntary-nationwide-recall-suave-24-hour-protection-aerosol-antiperspirant-powder) (2022), following Procter & Gamble's late-2021 aerosol recalls
+
+**Studies**
+- Chang et al., [Use of straighteners and other hair products and incident uterine cancer](https://pmc.ncbi.nlm.nih.gov/articles/PMC9949582), J Natl Cancer Inst, 2022 (NIH Sister Study, 33,497 women). An association; the study did not record brands or ingredients.
+- Svanes et al., [Cleaning at home and at work in relation to lung function decline and airway obstruction](https://doi.org/10.1164/rccm.201706-1311OC), Am J Respir Crit Care Med, 2018. Faster decline in women, not men.
+- Liu et al., [Mosquito coil emissions and health implications](https://pmc.ncbi.nlm.nih.gov/articles/PMC1241646), Environ Health Perspect, 2003
+- Hernandez et al., [Plastic teabags release billions of microparticles and nanoparticles into tea](https://pubmed.ncbi.nlm.nih.gov/31552738/), Environ Sci Technol, 2019
+- Li et al., [Microplastic release from the degradation of polypropylene feeding bottles during infant formula preparation](https://www.nature.com/articles/s43016-020-00171-y), Nature Food, 2020
+- Yadav et al., [Cutting boards: an overlooked source of microplastics in human food?](https://pubmed.ncbi.nlm.nih.gov/37220346/), Environ Sci Technol, 2023. A small study.
+- Liu, Brandsma and Schreder, [From e-waste to living space: flame retardants contaminating household items](https://research.vu.nl/en/publications/from-e-waste-to-living-space-flame-retardants-contaminating-house/), Chemosphere, 2024, and its [corrigendum](https://research.vu.nl/en/publications/corrigendum-to-from-e-waste-to-living-space-flame-retardants-cont/) (2025). A second corrigendum was published later in 2025.
+- Kovacs et al., [Effect of firmness of mattress on chronic non-specific low-back pain](https://pubmed.ncbi.nlm.nih.gov/14630439/), Lancet, 2003 (313 adults, medium-firm beat firm)
+- Ridge et al., [Foot bone marrow edema after a 10-wk transition to minimalist running shoes](https://pubmed.ncbi.nlm.nih.gov/23439417/), Med Sci Sports Exerc, 2013 (36 runners)
+
+**Classical**
+- Charaka Saṃhitā, Sūtrasthāna 5, [Mātrāśitīya Adhyāya](https://www.carakasamhitaonline.com/index.php/Matrashiteeya_Adhyaya): the benefits of wearing footwear appear among the daily-conduct verses (around 5.96–5.97; numbering differs between editions).
 
 ---
 
