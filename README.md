@@ -33,6 +33,7 @@ Each chapter has **micro-fixes** (changes that take 1–15 minutes and can start
 | 6 | [Long-Term Path](06-long-term.md) | Life stages, Rasāyana (rejuvenation), cleansing, herbs, the four aims of life |
 | 7 | [Safety & Evidence](07-safety-and-evidence.md) | What science supports, what it doesn't, and real risks |
 | 8 | [Roadmap & Trackers](08-roadmap.md) | A 12-week build-up plan, a habit ladder, and daily, weekly and seasonal check-ins |
+| 9 | [Clean Living](09-clean-living.md) | Clothes and footwear, bedding, personal care, kitchen and cookware, cleaning and indoor air: what to replace first and what to avoid |
 
 ## The website: Ayurveda Daily
 
