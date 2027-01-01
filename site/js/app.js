@@ -371,7 +371,7 @@ function viewLearn() {
   const progress = store.get('learned', {});
   main.innerHTML = `
     <header class="page-head"><p class="eyebrow">Learn</p><h1>The guide, one card at a time</h1>
-      <p class="lead">Nine short chapters. Each card takes a few minutes and ends with something to try.</p></header>
+      <p class="lead">Ten short chapters. Each card takes a few minutes and ends with something to try.</p></header>
     <div class="chapters">${CHAPTERS.map((c, i) => {
     const p = progress[c.id];
     const pct = p ? Math.round(((p.max + 1) / p.total) * 100) : 0;

@@ -34,7 +34,7 @@ Ayurveda counts "cleanliness of body, home and clothes" as part of good conduct 
 
 **Labels worth trusting:** GOTS (organic fibre plus limits on processing chemicals) and OEKO-TEX Standard 100 (the finished item is tested for harmful substances).
 
-**Habits:** wash new clothes before wearing them; use a fragrance-free detergent with no fabric softener ([9.5](09-clean-living.md#95-cleaning-and-air-in-the-home)); change out of sweaty clothes promptly.
+**Habits:** wash new clothes before wearing them; use a fragrance-free detergent with no fabric softener (see 9.5); change out of sweaty clothes promptly.
 
 ### Dressing by season and dosha
 - **Summer / Pitta:** loose linen and cotton in light, cool colours (white, blue, green).
@@ -96,7 +96,7 @@ Avoid "wrinkle-free", "easy-care" or "non-iron" sheets (formaldehyde-releasing r
 - **Dark:** blackout curtains or an eye mask; turn off LEDs and standby lights.
 - **Cool:** about 18–20 °C (65–68 °F). Vata types may prefer warmer bedding rather than a warmer room.
 - **Quiet:** earplugs or steady white noise.
-- **Air:** air the room daily. In a polluted city, use a HEPA purifier in the bedroom ([9.5](09-clean-living.md#95-cleaning-and-air-in-the-home)).
+- **Air:** air the room daily. In a polluted city, use a HEPA purifier in the bedroom (see 9.5).
 - **No screens in bed**, phone out of reach.
 - **Smell:** no plug-in fresheners or scented candles. A little lavender oil on a cloth is fine (🟡 modest evidence, low risk).
 - **Clean:** vacuum the floor and under the bed to control dust mites.
@@ -338,7 +338,7 @@ Indoor air is often more polluted than outdoor air, mostly from cooking, product
   - **Mosquito coils:** one study (Liu et al., 2003) found one coil released as much fine particulate matter as about 75–137 cigarettes. Use screens, nets, or an electric liquid vaporiser in a ventilated room.
   - **Incense, *dhoop*, *agarbatti*, ghee *diyas*, *havan*:** burn briefly, near an open window, and not in the bedroom.
   - **Air fresheners and plug-ins:** fragrance chemicals such as limonene react with ozone indoors to form formaldehyde.
-  - **Gas stoves:** extractor fan or open window ([9.4](09-clean-living.md#94-kitchen-and-cookware)).
+  - **Gas stoves:** extractor fan or open window (see 9.4).
 - **Ventilate** 10–15 minutes daily with a cross-breeze; use bathroom and kitchen fans. In polluted cities (much of North India in winter), air the house when outdoor AQI is lowest, often early to mid-afternoon rather than early morning or night.
 - **Humidity 40–60%:** too damp grows mould; too dry irritates airways and adds Vata dryness. A cheap hygrometer tells you which.
 - **Dust:** take shoes off at the door (it cuts tracked-in lead, pesticides and dirt); damp-dust; use a HEPA vacuum.
