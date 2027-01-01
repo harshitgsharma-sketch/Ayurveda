@@ -107,4 +107,4 @@ Ayurveda works by **rhythm and accumulation**. Don't try to change everything at
 
 ---
 
-*Back to the [start](README.md).*
+**Next:** [Clean Living →](09-clean-living.md)

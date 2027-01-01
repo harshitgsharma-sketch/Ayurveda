@@ -14,6 +14,7 @@ export const CHAPTERS = [
   { id: '06-long-term', title: 'Long-term path', icon: '🌳', blurb: 'Life stages, rejuvenation, cleansing and herbs.' },
   { id: '07-safety-and-evidence', title: 'Safety & evidence', icon: '🔬', blurb: 'What science supports, and the real risks.' },
   { id: '08-roadmap', title: 'Roadmap', icon: '🗺️', blurb: 'The 12-week plan, quick fixes and trackers.' },
+  { id: '09-clean-living', title: 'Clean living', icon: '🧺', blurb: 'Clothes, bedding, personal care, kitchen and home air: what to replace first.' },
 ];
 
 export const DOSHAS = {

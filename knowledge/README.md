@@ -7,6 +7,7 @@ What health and Ayurveda channels teach, graded against this guide and [07-safet
 - `claims.csv`: the claims ledger, one row per claim (ids `AY-0001`…), with guide view, evidence grade and risk. **Append-only**: see below
 - `creator-stances.csv`, `creator-grades.csv`: the ledger in the creator-ledger format shared with Asset-Classes and Time-Cycles (generated)
 - `sweeps/<YYYY-MM>.csv`: monthly candidates for the ledger (generated)
+- [`clean-living-products-india-2027.md`](clean-living-products-india-2027.md): product picks for India for [Chapter 9](../09-clean-living.md) (not from YouTube)
 - `../data/youtube/<handle>/`, `../data/youtube_v2/<handle>/`: queries, inventory, videos read
 
 ## The claims ledger
