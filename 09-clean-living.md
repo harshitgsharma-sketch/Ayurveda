@@ -4,6 +4,8 @@ Ayurveda counts "cleanliness of body, home and clothes" as part of good conduct 
 
 **The one rule for the whole chapter:** don't throw everything out at once. Replace things as they wear out, starting with what touches your skin, food, water or air most, and for longest. Fewer, better things beat a cabinet full of "clean" products.
 
+**Buying in India?** [Top picks for India](knowledge/clean-living-products-india-2027.md) ranks the best mid-range products for every item in this chapter's buying orders (checked January 2027).
+
 > **Evidence labels** follow [Ch. 7](07-safety-and-evidence.md): 🟢 strong, 🟡 mixed or modest, 🔴 weak or none. "Natural", "eco", "non-toxic" and "chemical-free" are marketing words. Trust specific certifications and ingredient lists instead.
 
 ---
@@ -355,6 +357,8 @@ Indoor air is often more polluted than outdoor air, mostly from cooking, product
 5. Window screens or nets; gel baits for pests
 6. A hygrometer and, if AQI is often poor, a HEPA purifier for the bedroom
 7. A HEPA vacuum when the current one wears out
+
+For specific brands and prices in India, see [Top picks for India](knowledge/clean-living-products-india-2027.md).
 
 ---
 
